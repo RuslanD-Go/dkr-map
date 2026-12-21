@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Детский Кубок России по шахматам 2027 — карта турниров</title>
+  <meta name="description" content="37 этапов и финал Детского Кубка России по шахматам. Выберите месяц, найдите город и посмотрите даты приезда и отъезда по календарю ФШР.">
+  <meta name="theme-color" content="#115746">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Шахматный атлас">
+  <meta property="og:title" content="Детский Кубок России по шахматам 2027">
+  <meta property="og:description" content="37 этапов и финал на одной карте. Поиск по городам, турнирам и месяцам.">
+  <meta property="og:image" content="https://dkr.chessmania.ru/assets/cover.png">
+  <meta property="og:image:alt" content="Карта турниров Детского Кубка России по шахматам 2027">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="./assets/knight.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./events.js" defer></script>
+  <script src="./assets/geography.js" defer></script>
+  <script src="./atlas.js" defer></script>
+</head>
+<body>
+<svg xmlns="http://www.w3.org/2000/svg" aria-hidden="true" width="0" height="0" style="position:absolute">
+  <defs>
+    <symbol id="i-share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><circle cx="6" cy="12" r="3"/><path d="m8.6 10.5 6.8-4M8.6 13.5l6.8 4"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9.5"/><path d="M12 16v-5m0-3.5v-.1"/></symbol>
+    <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+    <symbol id="i-x" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24"><path d="M5 12h14M12 5v14"/></symbol>
+    <symbol id="i-minus" viewBox="0 0 24 24"><path d="M5 12h14"/></symbol>
+    <symbol id="i-fit" viewBox="0 0 24 24"><path d="M8 4H4v4m12-4h4v4m0 8v4h-4M4 16v4h4"/><circle cx="12" cy="12" r="2.8"/></symbol>
+    <symbol id="i-marker" viewBox="0 0 24 24"><path d="M12 22S4.5 15 4.5 9.5a7.5 7.5 0 1 1 15 0C19.5 15 12 22 12 22Z"/><circle cx="12" cy="9.5" r="2.7"/></symbol>
+    <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2.5"/><path d="M4.5 15H4a1 1 0 0 1-1-1V5q0-2 2-2h9q2 0 2 2"/></symbol>
+  </defs>
+</svg>
+<header>
+  <div class="wrap mast">
+    <a class="brand" href="./" id="brand"><img alt="" src="./assets/knight.svg" width="38" height="38">Шахматный атлас</a>
+    <div class="actions">
+      <button id="about" class="btn quiet" aria-label="О календаре"><svg class="icon"><use href="#i-info"/></svg><span>О календаре</span></button>
+      <button id="share" class="btn primary" aria-label="Поделиться картой"><svg class="icon"><use href="#i-share"/></svg><span>Поделиться</span></button>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="intro">
+    <h1>Детский Кубок России <em>2027</em></h1>
+    <p id="subtitle">37 этапов и финал в 25 регионах</p>
+  </section>
+  <nav id="periods" aria-label="Месяц проведения турнира"></nav>
+  <div class="flex">
+    <section id="map-panel" aria-label="Карта турниров по регионам России">
+      <div id="canvas">
+        <svg id="map" xmlns="http://www.w3.org/2000/svg" aria-label="Карта России. Выберите метку турнира или группу турниров." role="group">
+          <g id="land">
+            <path id="grid"/><path id="shore" fill-rule="evenodd"/>
+            <g id="regions"></g><path id="borders"/><path id="water" fill-rule="evenodd"/>
+          </g>
+          <g id="lines"></g><g id="nodes"></g>
+        </svg>
+        <div id="compass" aria-hidden="true"><span>С</span><svg width="26" height="32" viewBox="0 0 28 36"><path d="M14 1 22 28 14 23 6 28Z" fill="#35685f"/><path d="M14 5 20.2 25.7 14 21.8Z" fill="#e1eeec"/></svg></div>
+        <div id="map-actions">
+          <button id="plus" class="map-btn" title="Приблизить" aria-label="Приблизить"><svg class="icon"><use href="#i-plus"/></svg></button>
+          <button id="minus" class="map-btn" title="Отдалить" aria-label="Отдалить"><svg class="icon"><use href="#i-minus"/></svg></button>
+          <button id="fit" class="map-btn" title="Показать всю Россию" aria-label="Показать всю Россию"><svg class="icon"><use href="#i-fit"/></svg></button>
+        </div>
+        <button id="all" class="btn small" hidden>Вся Россия<svg class="icon"><use href="#i-x"/></svg></button>
+        <div id="tip" role="tooltip" hidden></div>
+        <div id="mapempty" hidden></div>
+      </div>
+      <div class="legend">
+        <span><i class="single"></i>Этап</span>
+        <span><i class="group">3</i>Группа турниров</span>
+        <span><i class="gold"></i>Финал</span>
+      </div>
+    </section>
+    <aside id="calendar">
+      <div class="head">
+        <div class="heading"><h2 id="period-title">Все турниры</h2><output id="quantity" aria-live="polite"></output></div>
+        <div class="search"><svg class="icon"><use href="#i-search"/></svg><input id="query" type="search" placeholder="Город или турнир" aria-label="Город, регион или название турнира" autocomplete="off" maxlength="100"><button id="clear" class="btn quiet" aria-label="Очистить поиск" hidden><svg class="icon"><use href="#i-x"/></svg></button></div>
+      </div>
+      <div id="results" role="region" aria-label="Турниры по датам приезда"></div>
+    </aside>
+  </div>
+  <footer>
+    <span>Даты включают дни приезда и отъезда.</span>
+    <button id="source">Календарь ФШР, версия 4</button>
+  </footer>
+  <noscript>Включите JavaScript в браузере, чтобы увидеть интерактивную карту и список турниров.</noscript>
+</main>
+<dialog id="modal" aria-labelledby="modalHeading"><button id="close" class="close" aria-label="Закрыть"><svg class="icon"><use href="#i-x"/></svg></button><div id="contents"></div></dialog>
+
+</body>
+</html>
