@@ -6,7 +6,7 @@
   const short=['Год','Янв','Фев','Мар','Апр','Май','Июн','Июл','Авг','Сен','Окт','Ноя','Дек'];
   const gen=['','января','февраля','марта','апреля','мая','июня','июля','августа','сентября','октября','ноября','декабря'];
   const sm=['','янв','фев','мар','апр','мая','июн','июл','авг','сен','окт','ноя','дек'];
-  const regs={KHA:'Хабаровский край',KOS:'Костромская область',SVE:'Свердловская область',KAM:'Камчатский край',NIZ:'Нижегородская область',TA:'Республика Татарстан',VOR:'Воронежская область',STA:'Ставропольский край',ALT:'Алтайский край',AST:'Астраханская область',MOW:'Московская область',CHE:'Челябинская область',AL:'Республика Алтай',KDA:'Краснодарский край',UD:'Удмуртская Республика',KGD:'Калининградская область',NVS:'Новосибирская область',PER:'Пермский край',AMU:'Амурская область',TOM:'Томская область',OMS:'Омская область',CU:'Чувашская Республика',SAR:'Саратовская область',KEM:'Кемеровская область',LEN:'Ленинградская область',CR:'Республика Крым'};
+  const regs={KHA:'Хабаровский край',KOS:'Костромская область',SVE:'Свердловская область',KAM:'Камчатский край',NIZ:'Нижегородская область',TA:'Республика Татарстан',VOR:'Воронежская область',STA:'Ставропольский край',ALT:'Алтайский край',AST:'Астраханская область',MOW:'Московская область',CHE:'Челябинская область',AL:'Республика Алтай',KDA:'Краснодарский край',UD:'Удмуртская Республика',KGD:'Калининградская область',NVS:'Новосибирская область',PER:'Пермский край',AMU:'Амурская область',TOM:'Томская область',OMS:'Омская область',CU:'Чувашская Республика',SAR:'Саратовская область',KEM:'Кемеровская область',LEN:'Ленинградская область'};
   const places=new Map(geo.points.map(p=>[p.name,p])),pos=e=>places.get(e.city);
   const area=e=>e.city==='Чувашия'||e.city==='Одинцовский район';
   const locationName=e=>e.city==='Чувашия'?'Чувашская Республика':(e.city==='Майма'?'Село Майма':e.city==='Северская'?'Станица Северская':e.city==='Кольцово'?'Р. п. Кольцово':e.city)+', '+regs[pos(e).reg];
@@ -93,7 +93,7 @@
     id('period-title').textContent=zoom?(zoom.size===1?[...zoom][0]:regionSet.size===1?regs[[...regionSet][0]]:'Выбор на карте'):query.value?'Результаты':month?months[month]:'Все турниры';
     id('quantity').textContent=shown.length;
     id('clear').hidden=!query.value;
-    const activeReg=new Set([...regionSet,'CR']);
+    const activeReg=regionSet;
     paths.forEach((p,c)=>{p.style.display=activeReg.has(c)?'':'none';p.classList.remove('hot')});
     id('mapempty').hidden=!!shown.length;
     id('mapempty').textContent=query.value?'Ничего не найдено':'В этом месяце нет турниров ДКР';
@@ -452,7 +452,8 @@
       '<p>Число на метке показывает, сколько турниров находится рядом. В оранжевой группе есть финал. Нажмите на группу, чтобы увидеть места проведения.</p>'+
       '<p>Для «Подмосковной весны» указан Одинцовский район, для «Шоколадного кубка» — Чувашская Республика. Ромбами отмечены примерные места проведения.</p>'+
       '<p>Сайт независимый. Данные не обновляются автоматически. Перед поездкой проверьте положение турнира на <a href="https://ruchess.ru/" target="_blank" rel="noopener noreferrer">сайте ФШР</a> или у организаторов.</p>'+
-      '<p class="footnote">Карта на основе <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
+      '<p><a href="./assets/Karta-RF.svg" target="_blank" rel="noopener noreferrer">Карта регионов с увеличенным фрагментом ↗</a></p>'+
+      '<p class="footnote">Географическая основа — <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
   };
   fromLink();
   document.fonts.ready.then(()=>fitView(false));
