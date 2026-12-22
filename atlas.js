@@ -332,7 +332,7 @@
     W=svg.clientWidth;H=svg.clientHeight;
     if(W<24||H<24)return;
     svg.setAttribute('viewBox','0 0 '+W+' '+H);
-    const margin=W<500?23:W<800?33:43;
+    const margin=W<500?14:W<800?28:43;
     base=Math.min((W-2*margin)/geo.w,(H-36)/geo.h);
     let k=base,cx=geo.w/2,cy=geo.h/2,mid=H/2-(onPhone()?6:0);
     if(zoom&&shown.length){

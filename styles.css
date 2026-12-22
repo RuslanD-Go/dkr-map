@@ -155,6 +155,8 @@ dialog a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
   footer{flex-direction:column;align-items:flex-start;gap:6px}
   .legend{font-size:.82rem;gap:14px;padding:8px 6px 13px}.legend span{gap:5px}
   #map-panel{height:clamp(350px,76vw,475px)}
+  header{padding-top:env(safe-area-inset-top)}
+  footer{padding-bottom:calc(25px + env(safe-area-inset-bottom))}
   #compass{top:12px;right:12px}#compass svg{width:20px;height:25px}
   #map-actions{left:10px;bottom:6px;flex-direction:row;border-radius:10px}
   .map-btn+.map-btn{border-top:0;border-left:1px solid #e6ece9}
@@ -167,18 +169,42 @@ dialog a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 }
 @media(max-width:520px){
   .intro h1{max-width:100%;text-wrap:balance}
-  .head{display:grid;grid-template-columns:1fr}.search{max-width:none}
-  #periods button{font-size:.875rem}
+  .head{display:grid;grid-template-columns:1fr;position:sticky;top:0;z-index:5;background:#fff;box-shadow:0 5px 14px #173a3010}
+  .search{max-width:none}
+  #periods button{font-size:.875rem;min-width:0;overflow:hidden;text-overflow:ellipsis}
   #periods button:first-child{padding:2px 5px}
   .intro p{font-size:.92rem}
-  #map-panel{height:365px}
-  .event{gap:13px}.event-name{font-size:.88rem}
+  #map-panel{height:clamp(230px,64vw,280px)}
+  .map-btn{width:44px;min-height:44px}
+  #map-actions{bottom:8px;left:8px}
+  .dkr-label{font-size:.78rem}.mark .number{font-size:.8rem}
+  .legend{gap:10px;font-size:.79rem;padding:8px 4px 12px}
+  .event{gap:13px;padding:13px 14px}.event-name{font-size:.9rem}.day{min-width:62px}
+  dialog{width:calc(100% - 16px);max-height:calc(100dvh - 16px);padding:24px 18px;border-radius:18px}
+  .close{top:12px;right:12px;width:44px;height:44px;min-height:44px}
+  .detail-dates{padding:14px 12px;gap:8px}
   .dialog-actions .btn{flex:1 1 100%}
 }
 @media(max-width:365px){
   #periods button{font-size:.8125rem}.brand{font-size:.98rem}
   .legend{gap:9px;font-size:.78rem}.legend span{gap:4px}
   .mast .actions{gap:0}h1{font-size:1.62rem}
+}
+@media(max-height:520px) and (orientation:landscape) and (min-width:560px){
+  .wrap{width:96%}
+  .mast{padding:6px 0}.brand img{width:30px;height:30px}
+  .intro{margin:10px 0 12px;gap:8px}h1{font-size:1.7rem}.intro p{font-size:.85rem}
+  #periods{margin-bottom:10px;padding:4px;gap:3px}
+  #periods button{padding:6px 0;font-size:.8rem;line-height:1.25}
+  .flex{height:calc(100dvh - 158px);min-height:210px;grid-template-columns:minmax(0,1fr) minmax(260px,38%);grid-template-rows:minmax(0,1fr);gap:10px}
+  #map-panel,#calendar{min-height:0}
+  #map-panel{height:auto}
+  #calendar{overflow:hidden}
+  .head{padding:11px 14px}.heading{margin-bottom:8px}
+  #results{overflow-y:auto}.month-heading,.event{padding-inline:14px}
+  .event{padding-block:11px;gap:12px}
+  .legend{padding:6px 8px 9px;gap:14px;font-size:.8rem}
+  footer{padding:8px 0}
 }
 @media(prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 dialog a.btn{text-decoration:none;color:white}
