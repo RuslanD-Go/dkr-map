@@ -732,7 +732,8 @@
     const chips=cats.map(c=>'<button type="button" class="stats-chip" data-cat="'+esc(c.id)+'" aria-pressed="'+(c.id===statsCategory)+'" aria-label="'+esc(c.label)+'"><span class="full">'+esc(c.label)+'</span><span class="short">'+esc(shortCat(c))+'</span></button>').join('');
     const genderChips=genders.map(g=>'<button type="button" class="stats-chip" data-gender="'+esc(g.id)+'" aria-pressed="'+(g.id===statsGender)+'">'+esc(g.label)+'</button>').join('');
     const filterLabel=statsCategoryLabel(statsCategory)+(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'');
-    const notes=(data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
+    const seriesSource=series.source||data.meta.source||'';
+    const notes=(series.notes||data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
     statsBody.innerHTML='<div class="stats-controls">'+
       '<div class="stats-control-group"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
       '<div class="stats-control-group"><div class="stats-controls-label">Пол</div><div class="stats-chips" role="group" aria-label="Пол">'+genderChips+'</div></div>'+
@@ -742,7 +743,7 @@
       '<div class="stats-card"><div class="stats-card-head"><h3>Рейтинг по годам</h3><span class="stats-card-note">медиана, среднее и диапазон P25–P75</span></div><div class="chart-box" id="chartRating"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Структура рейтингов</h3><span class="stats-card-note">доля участников по корзинам рейтинга</span></div><div id="chartBands"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг'+esc(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'')+'</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
-      '<div class="stats-notes"><p><b>Источник:</b> '+esc(data.meta.source||'')+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
+      '<div class="stats-notes"><p><b>Источник:</b> '+esc(seriesSource)+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
       '<div class="stats-tip" id="statsTip" role="status" hidden></div>';
     statsBody.querySelectorAll('[data-cat]').forEach(b=>{b.onclick=()=>{statsCategory=b.getAttribute('data-cat');renderStats()}});
     statsBody.querySelectorAll('[data-gender]').forEach(b=>{b.onclick=()=>{statsGender=b.getAttribute('data-gender');renderStats()}});
