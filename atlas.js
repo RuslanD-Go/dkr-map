@@ -720,12 +720,10 @@
       const sum=sumYears.reduce((s,y)=>{const f=factMap.get(y+'|'+statsCategory);return s+(f?f.participants:0)},0);
       kpis+='<div class="stats-kpi"><span>Участников за завершённые годы</span><b>'+statsNum(sum)+'</b><small>'+sumYears[0]+'–'+sumYears[sumYears.length-1]+' · суммарно</small></div>';
     }
-    const tabs=Object.values(data.series).map(s=>'<button type="button" class="stats-tab" data-series="'+esc(s.id)+'" aria-pressed="'+(s.id===statsSeries)+'">'+esc(s.title)+'</button>').join('');
     const shortCat=c=>c.id==='all'?'Все':c.label.replace(' лет','');
     const chips=cats.map(c=>'<button type="button" class="stats-chip" data-cat="'+esc(c.id)+'" aria-pressed="'+(c.id===statsCategory)+'" aria-label="'+esc(c.label)+'"><span class="full">'+esc(c.label)+'</span><span class="short">'+esc(shortCat(c))+'</span></button>').join('');
     const notes=(data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
-    statsBody.innerHTML='<div class="stats-tabs" role="group" aria-label="Серия турниров">'+tabs+'</div>'+
-      '<div class="stats-controls"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
+    statsBody.innerHTML='<div class="stats-controls"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
       '<div class="stats-kpis">'+kpis+'</div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Участники по годам</h3><span class="stats-card-note">'+esc(statsCategoryLabel(statsCategory))+'</span></div><div class="chart-box" id="chartParticipants"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Рейтинг по годам</h3><span class="stats-card-note">медиана, среднее и диапазон P25–P75</span></div><div class="chart-box" id="chartRating"></div></div>'+
@@ -733,7 +731,6 @@
       '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
       '<div class="stats-notes"><p><b>Источник:</b> '+esc(data.meta.source||'')+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
       '<div class="stats-tip" id="statsTip" role="status" hidden></div>';
-    statsBody.querySelectorAll('[data-series]').forEach(b=>{b.onclick=()=>{statsSeries=b.getAttribute('data-series');renderStats();sync()}});
     statsBody.querySelectorAll('[data-cat]').forEach(b=>{b.onclick=()=>{statsCategory=b.getAttribute('data-cat');renderStats()}});
     renderParticipantsChart(id('chartParticipants'),series,statsCategory);
     renderRatingChart(id('chartRating'),series,statsCategory);
