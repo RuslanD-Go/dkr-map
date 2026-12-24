@@ -19,6 +19,7 @@
   <link rel="icon" href="./assets/knight.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
   <script src="./events.js" defer></script>
+  <script src="./stats.js" defer></script>
   <script src="./assets/geography.js" defer></script>
   <script src="./atlas.js" defer></script>
   <!-- Yandex.Metrika counter -->
@@ -49,6 +50,8 @@
     <symbol id="i-calendar" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M7 3v4m10-4v4M3 10h18m-9 3v5m-2.5-2.5h5"/></symbol>
     <symbol id="i-copy" viewBox="0 0 24 24"><rect x="8" y="8" width="12.5" height="13" rx="2.5"/><path d="M4.5 15H4a1 1 0 0 1-1-1V5q0-2 2-2h9q2 0 2 2"/></symbol>
   <symbol id="i-link" viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M10 5H6a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-4"/></symbol>
+  <symbol id="i-chart" viewBox="0 0 24 24"><path d="M4 20V10M10 20V4M16 20v-7M22 20H2"/></symbol>
+  <symbol id="i-arrow-left" viewBox="0 0 24 24"><path d="M19 12H5m6-6-6 6 6 6"/></symbol>
   </defs>
 </svg>
 <header>
@@ -107,6 +110,20 @@
   <noscript>Включите JavaScript в браузере, чтобы увидеть интерактивную карту и список турниров.</noscript>
 </main>
 <dialog id="modal" aria-labelledby="modalHeading"><button id="close" class="close" aria-label="Закрыть"><svg class="icon"><use href="#i-x"/></svg></button><div id="contents"></div></dialog>
+<dialog id="statswin" class="stats-dialog" aria-labelledby="statsTitle">
+  <div class="stats-head">
+    <div class="stats-heading">
+      <div class="eyebrow">Статистика серии</div>
+      <h2 id="statsTitle">Статистика</h2>
+      <div class="stats-sub" id="statsSub"></div>
+    </div>
+    <div class="stats-head-actions">
+      <button id="statsBack" class="btn secondary stats-back" hidden><svg class="icon"><use href="#i-arrow-left"/></svg><span>К турниру</span></button>
+      <button id="statsClose" class="close stats-close" aria-label="Закрыть статистику"><svg class="icon"><use href="#i-x"/></svg></button>
+    </div>
+  </div>
+  <div id="statsBody" class="stats-body"></div>
+</dialog>
 
 </body>
 </html>

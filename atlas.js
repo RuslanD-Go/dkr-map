@@ -24,6 +24,7 @@
   const icon=n=>'<svg class="icon" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
   const svg=id('map'),land=id('land'),nodes=id('nodes'),lines=id('lines'),regionLayer=id('regions');
   const results=id('results'),modal=id('modal'),contents=id('contents'),query=id('query'),tip=id('tip');
+  const statswin=id('statswin'),statsBody=id('statsBody');
   const html=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=cls;if(txt!=null)a.textContent=txt;return a};
   function draw(parent,type,attrs,txt){
     const el=document.createElementNS(svg.namespaceURI,type);
@@ -33,6 +34,7 @@
   }
   let month=0,zoom=null,active=null,shown=[],filtered=[],W=0,H=0,base=1,scale=1,dx=0,dy=0;
   let pan=null,animation=null,suppress=false;
+  let statsSeries=null,statsCategory='all',statsReturn=null,statsBackRequested=false;
   const rows=new Map();
   const onPhone=()=>matchMedia('(max-width:740px)').matches;
   for(let [key,d] of Object.entries({shore:geo.outer,borders:geo.inside,grid:geo.grid,water:geo.water}))id(key).setAttribute('d',d);
@@ -49,6 +51,7 @@
   const seasonSummary=()=>{const n=events.filter(e=>!e.final).length;return n+' этапов и финал в '+new Set(events.map(e=>pos(e).reg)).size+' регионах'};
   id('subtitle').textContent=seasonSummary();
   function hash(){
+    if(statsSeries)return '#stats='+encodeURIComponent(statsSeries);
     const a=new URLSearchParams();
     if(month)a.set('month',month);
     if(active)a.set('event',active.id);
@@ -64,6 +67,17 @@
   }
   function fromLink(){
     const s=new URLSearchParams(location.hash.slice(1));
+    const statsId=s.get('stats');
+    if(statsId&&window.DKR_STATS&&DKR_STATS.series[statsId]){
+      active=null;
+      if(modal.open)modal.close();
+      statsReturn=null;statsBackRequested=false;statsSeries=statsId;statsCategory='all';
+      id('statsBack').hidden=true;
+      if(!statswin.open)statswin.showModal();
+      renderStats();
+      return;
+    }
+    if(statswin.open){statsReturn=null;statsBackRequested=false;statsSeries=null;statswin.close()}
     active=null;
     if(modal.open)modal.close();
     const m=Number(s.get('month'));
@@ -407,14 +421,17 @@
     const links=eventLinks(e);
     const linksHtml=links.length?'<div class="detail-links"><div class="detail-links-title">Информация о турнире</div>'+
       links.map(l=>'<a class="detail-link" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+icon('link')+'<span>'+esc(l.title||l.url)+'</span></a>').join('')+'</div>':'';
+    const series=window.DKR_STATS&&e.series&&window.DKR_STATS.series[e.series];
+    const statsHtml=series?'<button type="button" class="stats-open" id="seriesStats">'+icon('chart')+'<span><b>Статистика серии</b><small>'+series.years[0]+'–'+series.years[series.years.length-1]+' · участники и рейтинги по годам</small></span></button>':'';
     dialog('<div class="eyebrow">'+(e.final?'Финал':'Этап')+' ДКР 2027</div>'+
       '<h2 id="modalHeading">'+e.title+'</h2><div class="info-line">'+icon('marker')+locationName(e)+'</div>'+
       '<div class="detail-dates"><div><span>Приезд</span><b>'+fullDate(e.s)+'</b></div><div><span>Отъезд</span><b>'+fullDate(e.e)+'</b></div></div>'+
-      (e.fest?'<p>Этап Всероссийского шахматного фестиваля «'+e.fest+'».</p>':'')+note+linksHtml+
+      (e.fest?'<p>Этап Всероссийского шахматного фестиваля «'+e.fest+'».</p>':'')+note+statsHtml+linksHtml+
       '<p class="footnote">№ '+e.id+' в календаре ФШР, лист «Дети»'+(e.note?' · '+e.note:'')+'</p>'+
       '<div class="dialog-actions"><a class="btn primary" id="ics">'+icon('calendar')+'В календарь</a><button class="btn secondary" id="eventlink">'+icon('share')+'Поделиться</button></div>');
     const link=id('ics');link.download='DKR-2027-'+e.id+'.ics';link.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(calendarFile(e));
     id('eventlink').onclick=sharing;
+    if(id('seriesStats'))id('seriesStats').onclick=()=>openStats(e.series,e);
   }
   function calendarFile(e){
     const fmt=(a,plus=0)=>new Date(Date.UTC(2027,a[0]-1,a[1]+plus)).toISOString().slice(0,10).replace(/-/g,'');
@@ -459,9 +476,318 @@
       '<p>Число на метке показывает, сколько турниров находится рядом. В оранжевой группе есть финал. Нажмите на группу, чтобы увидеть места проведения.</p>'+
       '<p>Для «Подмосковной весны» указан Одинцовский район, для «Шоколадного кубка» — Чувашская Республика. Ромбами отмечены примерные места проведения.</p>'+
       '<p>В карточках этапов собраны ссылки на сайты турниров, положения и другие материалы организаторов, если они уже опубликованы. Значок ссылки в списке показывает, что в карточке турнира есть дополнительные материалы.</p>'+
+      '<p>Для «Снежной королевы» и «Кубка Снегурочки» в карточке этапа открывается статистика серии: участники, рейтинги и возрастные группы по годам.</p>'+
       '<p>Сайт независимый. Данные не обновляются автоматически. Перед поездкой проверьте положение турнира на <a href="https://ruchess.ru/" target="_blank" rel="noopener noreferrer">сайте ФШР</a> или у организаторов.</p>'+
       '<p class="footnote">Географическая основа — <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
   };
+  // --- Статистика серии ---
+  const statsSVGNS='http://www.w3.org/2000/svg';
+  const statColors={u9:'#9cc8b5',u11:'#6aae93',u13:'#3d9176',u15:'#115746',all:'#137157'};
+  const statBandColors=['#c8d6cf','#b3cdc1','#8cc0aa','#61a78d','#2f886b','#bf651c'];
+  let statsResizeTimer=null;
+  const statsNum=n=>Number(n).toLocaleString('ru-RU');
+  const statsInt=v=>v==null?'—':Math.round(v).toLocaleString('ru-RU');
+  const statsRating=v=>v==null?'—':(Math.round(v*10)/10).toLocaleString('ru-RU');
+  const statsSvg=(width,height,label)=>{
+    const svg=document.createElementNS(statsSVGNS,'svg');
+    svg.setAttribute('viewBox','0 0 '+width+' '+height);
+    svg.setAttribute('width',width);svg.setAttribute('height',height);
+    svg.setAttribute('role','img');svg.setAttribute('aria-label',label||'График');
+    return svg;
+  };
+  const statEl=(tag,attrs={},text)=>{
+    const el=document.createElementNS(statsSVGNS,tag);
+    for(const k in attrs)el.setAttribute(k,attrs[k]);
+    if(text!=null)el.textContent=text;
+    return el;
+  };
+  const statsFactMap=series=>{
+    const map=new Map();
+    for(const f of series.facts)map.set(f.year+'|'+f.category,f);
+    return map;
+  };
+  const statsCategoryLabel=catId=>{
+    const c=(window.DKR_STATS.categories||[]).find(x=>x.id===catId);
+    return c?c.label:catId;
+  };
+  const statsTicks=(max,count=4)=>{
+    if(!isFinite(max)||max<=0)return [0,1];
+    const rough=max/count,mag=Math.pow(10,Math.floor(Math.log10(rough))),norm=rough/mag;
+    let step=(norm<=1?1:norm<=2?2:norm<=2.5?2.5:norm<=5?5:10)*mag;
+    if(step<1)step=1;
+    const top=Math.ceil(max/step)*step,arr=[];
+    for(let v=0;v<=top+1e-9;v+=step)arr.push(Math.round(v*1e6)/1e6);
+    return arr;
+  };
+  const statsRatingTicks=(lo,hi,count=4)=>{
+    const rough=(hi-lo)/count;
+    if(!isFinite(rough)||rough<=0)return [Math.floor(lo),Math.ceil(hi)];
+    const mag=Math.pow(10,Math.floor(Math.log10(rough))),norm=rough/mag;
+    let step=Math.max((norm<=1?1:norm<=2?2:norm<=2.5?2.5:norm<=5?5:10)*mag,10);
+    const start=Math.floor(lo/step)*step,end=Math.ceil(hi/step)*step,arr=[];
+    for(let v=start;v<=end+1e-9;v+=step)arr.push(Math.round(v));
+    return arr;
+  };
+  function hideStatsTip(){const t=id('statsTip');if(t)t.hidden=true}
+  function showStatsTip(el,x,y){
+    const t=id('statsTip');if(!t)return;
+    t.innerHTML=el.dataset.tip||'';
+    t.hidden=false;
+    const pad=8,w=t.offsetWidth,h=t.offsetHeight;
+    let left=Math.min(window.innerWidth-w-pad,Math.max(pad,x-w/2));
+    let top=y-h-12;if(top<pad)top=y+16;
+    if(top+h>window.innerHeight-pad)top=Math.max(pad,window.innerHeight-h-pad);
+    t.style.left=left+'px';t.style.top=top+'px';
+  }
+  function renderParticipantsChart(box,series,catId){
+    if(!box)return;
+    const data=window.DKR_STATS,chart=series.charts.participants,years=chart.years,prelim=new Set(series.preliminaryYears||[]);
+    const cats=data.categories.filter(c=>c.id!=='all');
+    const width=Math.max(280,Math.floor(box.clientWidth||520)),narrow=width<430,height=narrow?212:242;
+    const m={l:36,r:8,t:20,b:27},pw=width-m.l-m.r,ph=height-m.t-m.b;
+    const stacked=catId==='all';
+    const values=years.map((y,i)=>stacked?cats.map(c=>({id:c.id,label:c.label,value:(chart.series[c.id]||[])[i]||0})):((chart.series[catId]||[])[i]||0));
+    const totals=stacked?values.map(v=>v.reduce((s,x)=>s+x.value,0)):values;
+    const ticks=statsTicks(Math.max(1,...totals),4),top=ticks[ticks.length-1];
+    const y=v=>m.t+ph-(v/top)*ph;
+    const svg=statsSvg(width,height,'Участники по годам. '+statsCategoryLabel(catId));
+    const defs=statEl('defs'),pat=statEl('pattern',{id:'statsHatch',width:6,height:6,patternUnits:'userSpaceOnUse',patternTransform:'rotate(45)'});
+    pat.append(statEl('line',{x1:0,y1:0,x2:0,y2:6,stroke:'#fff','stroke-width':2}));defs.append(pat);svg.append(defs);
+    ticks.forEach(t=>{
+      const yy=y(t);
+      svg.append(statEl('line',{x1:m.l,y1:yy,x2:width-m.r,y2:yy,class:t===0?'chart-axis':'chart-grid'}));
+      svg.append(statEl('text',{x:m.l-6,y:yy+4,'text-anchor':'end',class:'chart-label'},statsInt(t)));
+    });
+    const band=pw/years.length,barW=Math.min(narrow?38:58,band*0.56),factMap=statsFactMap(series);
+    years.forEach((year,i)=>{
+      const cx=m.l+band*(i+0.5),x=cx-barW/2,pre=prelim.has(year);
+      let total=0;
+      if(stacked){
+        let base=m.t+ph;
+        values[i].forEach(seg=>{
+          if(!seg.value)return;
+          const h=seg.value/top*ph;base-=h;
+          svg.append(statEl('rect',{x,y:base,width:barW,height:Math.max(h,0),fill:statColors[seg.id]||statColors.all,opacity:pre?0.58:1}));
+          total+=seg.value;
+        });
+        if(pre&&total)svg.append(statEl('rect',{x,y:m.t+ph-total/top*ph,width:barW,height:total/top*ph,fill:'url(#statsHatch)',opacity:0.55,'pointer-events':'none'}));
+      }else{
+        total=values[i];
+        const h=total/top*ph;
+        svg.append(statEl('rect',{x,y:m.t+ph-h,width:barW,height:Math.max(h,0),rx:3,fill:statColors[catId]||statColors.all,opacity:pre?0.58:1}));
+        if(pre&&h)svg.append(statEl('rect',{x,y:m.t+ph-h,width:barW,height:h,rx:3,fill:'url(#statsHatch)',opacity:0.55,'pointer-events':'none'}));
+      }
+      if(total)svg.append(statEl('text',{x:cx,y:Math.max(m.t+10,m.t+ph-(total/top)*ph-5),'text-anchor':'middle',class:'chart-val'},statsNum(total)));
+      svg.append(statEl('text',{x:cx,y:height-8,'text-anchor':'middle',class:'chart-label'},String(year)+(pre?'*':'')));
+      const f=factMap.get(year+'|'+catId);
+      let tip='<b>'+year+(pre?'*':'')+' · '+statsNum(total)+' участников</b>';
+      if(f)tip+='<br>С рейтингом: '+f.rated+' из '+f.participants;
+      if(f&&f.rating)tip+='<br>Медиана: '+statsRating(f.rating.median);
+      if(stacked)tip+='<br>'+values[i].map(s=>s.label+': '+s.value).join('<br>');
+      const hit=statEl('rect',{x:m.l+band*i,y:m.t,width:band,height:ph,class:'chart-hit'});
+      hit.dataset.tip=tip;svg.append(hit);
+    });
+    box.replaceChildren(svg);
+    const legend=html('div','chart-legend');
+    if(stacked)cats.forEach(c=>{const s=html('span');s.innerHTML='<i style="background:'+statColors[c.id]+'"></i>'+esc(c.label);legend.append(s)});
+    if(prelim.size){const s=html('span');s.textContent='* '+[...prelim].join(', ')+' — предварительные заявки';legend.append(s)}
+    if(legend.childElementCount)box.append(legend);
+  }
+  function renderRatingChart(box,series,catId){
+    if(!box)return;
+    const charts=series.charts,years=series.years,prelim=new Set(series.preliminaryYears||[]);
+    const pick=k=>(charts[k].series[catId]||[]);
+    const med=pick('ratingMedian'),mean=pick('ratingMean'),p25=pick('ratingP25'),p75=pick('ratingP75');
+    const vals=[...med,...mean,...p25,...p75].filter(v=>v!=null);
+    if(!vals.length){box.innerHTML='<p class="stats-empty">Нет данных о рейтингах за выбранный период.</p>';return}
+    const width=Math.max(280,Math.floor(box.clientWidth||520)),narrow=width<430,height=narrow?228:262;
+    const m={l:42,r:12,t:18,b:29},pw=width-m.l-m.r,ph=height-m.t-m.b;
+    const lo=Math.min(...vals),hi=Math.max(...vals),pad=Math.max((hi-lo)*0.08,25);
+    const ticks=statsRatingTicks(lo-pad,hi+pad,4),ymin=ticks[0],ymax=ticks[ticks.length-1];
+    const y=v=>m.t+ph-(v-ymin)/(ymax-ymin)*ph;
+    const n=years.length,padX=narrow?14:26;
+    const x=i=>n===1?m.l+pw/2:m.l+padX+i*(pw-2*padX)/(n-1);
+    const svg=statsSvg(width,height,'Рейтинги по годам. '+statsCategoryLabel(catId));
+    ticks.forEach(t=>{
+      const yy=y(t);
+      svg.append(statEl('line',{x1:m.l,y1:yy,x2:width-m.r,y2:yy,class:t===ymin?'chart-axis':'chart-grid'}));
+      svg.append(statEl('text',{x:m.l-6,y:yy+4,'text-anchor':'end',class:'chart-label'},statsInt(t)));
+    });
+    years.forEach((year,i)=>svg.append(statEl('text',{x:x(i),y:height-8,'text-anchor':'middle',class:'chart-label'},String(year)+(prelim.has(year)?'*':''))));
+    const idx=years.map((_,i)=>i).filter(i=>p25[i]!=null&&p75[i]!=null);
+    if(idx.length>1){
+      const upper=idx.map(i=>`${x(i).toFixed(1)},${y(p75[i]).toFixed(1)}`);
+      const lower=[...idx].reverse().map(i=>`${x(i).toFixed(1)},${y(p25[i]).toFixed(1)}`);
+      svg.append(statEl('path',{d:'M'+upper.join(' L ')+' L '+lower.join(' L ')+' Z',fill:'#115746',opacity:0.11}));
+    }
+    const segments=(arr,color,w,preDash)=>{
+      for(let i=1;i<n;i++){
+        if(arr[i-1]==null||arr[i]==null)continue;
+        const pre=prelim.has(years[i]);
+        svg.append(statEl('path',{d:'M'+x(i-1).toFixed(1)+','+y(arr[i-1]).toFixed(1)+' L'+x(i).toFixed(1)+','+y(arr[i]).toFixed(1),class:'chart-line',stroke:color,'stroke-width':w,'stroke-dasharray':pre?preDash:'none'}));
+      }
+    };
+    segments(med,'#115746',2.6,'5 4');
+    segments(mean,'#bf651c',2.1,'2 4');
+    const points=(arr,color)=>years.forEach((yr,i)=>{
+      if(arr[i]==null)return;
+      const pre=prelim.has(yr);
+      svg.append(statEl('circle',{cx:x(i),cy:y(arr[i]),r:narrow?3.5:4.5,fill:'#fff',stroke:color,'stroke-width':2,'stroke-dasharray':pre?'2 2':'none'}));
+    });
+    points(med,'#115746');points(mean,'#bf651c');
+    const fmap=statsFactMap(series);
+    years.forEach((year,i)=>{
+      const cy=y(med[i]!=null?med[i]:(mean[i]!=null?mean[i]:ymin));
+      const f=fmap.get(year+'|'+catId);
+      let tip='<b>'+year+(prelim.has(year)?'*':'')+'</b>';
+      if(f){tip+='<br>Участников: '+statsNum(f.participants);if(f.unrated)tip+='<br>Без рейтинга: '+f.unrated}
+      if(med[i]!=null)tip+='<br>Медиана: '+statsRating(med[i]);
+      if(mean[i]!=null)tip+='<br>Среднее: '+statsRating(mean[i]);
+      if(p25[i]!=null&&p75[i]!=null)tip+='<br>P25–P75: '+statsInt(p25[i])+'–'+statsInt(p75[i]);
+      const hit=statEl('circle',{cx:x(i),cy,r:14,class:'chart-hit'});
+      hit.dataset.tip=tip;svg.append(hit);
+    });
+    box.replaceChildren(svg);
+    const legend=html('div','chart-legend');
+    legend.innerHTML='<span><i class="line" style="border-color:#115746"></i>Медиана</span><span><i class="line mean" style="border-color:#bf651c"></i>Среднее</span><span><i class="area"></i>P25–P75</span>'+(prelim.size?'<span>* предварительные данные</span>':'');
+    box.append(legend);
+  }
+  function renderBandsChart(container,series,catId){
+    if(!container)return;
+    const data=window.DKR_STATS,years=series.years,prelim=new Set(series.preliminaryYears||[]),bands=data.bands;
+    const arr=series.charts.bands.categories[catId]||[],factMap=statsFactMap(series);
+    let htmlOut='';
+    years.forEach((year,i)=>{
+      const shares=arr[i]||[],f=factMap.get(year+'|'+catId),counts=f?f.bandCounts:null;
+      let segs='';
+      shares.forEach((pct,j)=>{
+        if(!pct)return;
+        const label=bands[j]?bands[j].label:'';
+        const cnt=counts?counts[j]:null;
+        const tip='<b>'+year+(prelim.has(year)?'*':'')+' · '+esc(label)+'</b><br>'+pct+'%'+(cnt!=null?' · '+cnt+' чел.':'');
+        segs+='<span class="bands-seg" style="width:'+pct+'%;background:'+statBandColors[j]+'" data-tip="'+esc(tip)+'"></span>';
+      });
+      const rowTip='<b>'+year+(prelim.has(year)?'*':'')+' · '+esc(statsCategoryLabel(catId))+'</b><br>'+statsNum(f?f.participants:0)+' участников';
+      htmlOut+='<div class="bands-row"><span class="bands-year">'+year+(prelim.has(year)?'*':'')+'</span><div class="bands-track" role="img" aria-label="'+esc('Распределение рейтингов, '+year)+'" data-tip="'+esc(rowTip)+'">'+segs+'</div></div>';
+    });
+    let legend='<div class="chart-legend">';
+    bands.forEach((b,j)=>{legend+='<span><i style="background:'+statBandColors[j]+'"></i>'+esc(b.label)+'</span>'});
+    legend+='</div>';
+    container.innerHTML=htmlOut+legend;
+  }
+  function renderStatsMatrix(container,series){
+    if(!container)return;
+    const data=window.DKR_STATS,cats=data.categories,years=series.years,prelim=new Set(series.preliminaryYears||[]),factMap=statsFactMap(series);
+    let minMed=Infinity,maxMed=-Infinity;
+    series.facts.forEach(f=>{if(f.rating&&f.rating.median!=null){minMed=Math.min(minMed,f.rating.median);maxMed=Math.max(maxMed,f.rating.median)}});
+    const shortLabel=c=>c.id==='all'?'Все':c.label.replace(' лет','');
+    let htmlOut='<div class="stats-row head"><span class="stats-year">Год</span>'+cats.map(c=>'<span>'+esc(shortLabel(c))+'</span>').join('')+'</div>';
+    years.forEach(year=>{
+      htmlOut+='<div class="stats-row"><span class="stats-year">'+year+(prelim.has(year)?'*':'')+'</span>';
+      cats.forEach(c=>{
+        const f=factMap.get(year+'|'+c.id),med=f&&f.rating?f.rating.median:null;
+        const alpha=med!=null&&maxMed>minMed?0.03+((med-minMed)/(maxMed-minMed))*0.12:0.03;
+        const style=med!=null?' style="background:rgba(17,87,70,'+alpha.toFixed(3)+')"':'';
+        let tip='<b>'+year+(prelim.has(year)?'*':'')+' · '+esc(c.label)+'</b>';
+        if(f){
+          tip+='<br>Участников: '+statsNum(f.participants)+'<br>С рейтингом: '+f.rated;
+          if(med!=null)tip+='<br>Медиана: '+statsRating(f.rating.median)+'<br>Среднее: '+statsRating(f.rating.mean)+'<br>P25–P75: '+statsInt(f.rating.p25)+'–'+statsInt(f.rating.p75);
+        }
+        htmlOut+='<span class="stats-cell'+(c.id==='all'?' all':'')+(med==null?' empty':'')+'"'+style+' data-tip="'+esc(tip)+'"><em>'+esc(shortLabel(c))+'</em><b>'+(f?statsNum(f.participants):'—')+'</b><small>'+(med!=null?'мед. '+statsInt(med):'нет рейтинга')+'</small></span>';
+      });
+      htmlOut+='</div>';
+    });
+    htmlOut+='<p class="stats-table-note">В ячейке — число участников и медианный рейтинг. Цвет ячейки усиливается с ростом медианного рейтинга.</p>';
+    container.innerHTML=htmlOut;
+  }
+  function renderStats(){
+    const data=window.DKR_STATS;
+    if(!data||!statsSeries||!data.series[statsSeries])return;
+    const series=data.series[statsSeries],prelim=new Set(series.preliminaryYears||[]);
+    id('statsTitle').textContent=series.title;
+    const lastYear=series.years[series.years.length-1];
+    id('statsSub').textContent=series.place+' · '+series.years[0]+'–'+lastYear+' · только классика'+(prelim.size?' · '+lastYear+' — предварительно':'');
+    const factMap=statsFactMap(series),cats=data.categories;
+    const completed=series.years.filter(y=>!prelim.has(y)),curYear=completed[completed.length-1]||lastYear,prevYear=completed[completed.length-2];
+    const curF=factMap.get(curYear+'|'+statsCategory),prevF=prevYear?factMap.get(prevYear+'|'+statsCategory):null;
+    let kpis='';
+    if(curF){
+      const delta=prevF?curF.participants-prevF.participants:null;
+      kpis+='<div class="stats-kpi"><span>Участники</span><b>'+statsNum(curF.participants)+'</b><small>'+curYear+(delta!=null?' · к '+prevYear+': '+(delta>=0?'+':'')+delta:'')+'</small></div>';
+      kpis+='<div class="stats-kpi"><span>Медианный рейтинг</span><b>'+(curF.rating?statsRating(curF.rating.median):'—')+'</b><small>'+(curF.rating?curYear+' · среднее '+statsRating(curF.rating.mean):curYear)+'</small></div>';
+      kpis+='<div class="stats-kpi"><span>С рейтингом</span><b>'+Math.round(curF.rated/curF.participants*100)+'%</b><small>'+curF.rated+' из '+curF.participants+'</small></div>';
+      const sumYears=completed.length?completed:series.years;
+      const sum=sumYears.reduce((s,y)=>{const f=factMap.get(y+'|'+statsCategory);return s+(f?f.participants:0)},0);
+      kpis+='<div class="stats-kpi"><span>Участников за завершённые годы</span><b>'+statsNum(sum)+'</b><small>'+sumYears[0]+'–'+sumYears[sumYears.length-1]+' · суммарно</small></div>';
+    }
+    const tabs=Object.values(data.series).map(s=>'<button type="button" class="stats-tab" data-series="'+esc(s.id)+'" aria-pressed="'+(s.id===statsSeries)+'">'+esc(s.title)+'</button>').join('');
+    const shortCat=c=>c.id==='all'?'Все':c.label.replace(' лет','');
+    const chips=cats.map(c=>'<button type="button" class="stats-chip" data-cat="'+esc(c.id)+'" aria-pressed="'+(c.id===statsCategory)+'" aria-label="'+esc(c.label)+'"><span class="full">'+esc(c.label)+'</span><span class="short">'+esc(shortCat(c))+'</span></button>').join('');
+    const notes=(data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
+    statsBody.innerHTML='<div class="stats-tabs" role="group" aria-label="Серия турниров">'+tabs+'</div>'+
+      '<div class="stats-controls"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
+      '<div class="stats-kpis">'+kpis+'</div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Участники по годам</h3><span class="stats-card-note">'+esc(statsCategoryLabel(statsCategory))+'</span></div><div class="chart-box" id="chartParticipants"></div></div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Рейтинг по годам</h3><span class="stats-card-note">медиана, среднее и диапазон P25–P75</span></div><div class="chart-box" id="chartRating"></div></div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Структура рейтингов</h3><span class="stats-card-note">доля участников по корзинам рейтинга</span></div><div id="chartBands"></div></div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
+      '<div class="stats-notes"><p><b>Источник:</b> '+esc(data.meta.source||'')+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
+      '<div class="stats-tip" id="statsTip" role="status" hidden></div>';
+    statsBody.querySelectorAll('[data-series]').forEach(b=>{b.onclick=()=>{statsSeries=b.getAttribute('data-series');renderStats();sync()}});
+    statsBody.querySelectorAll('[data-cat]').forEach(b=>{b.onclick=()=>{statsCategory=b.getAttribute('data-cat');renderStats()}});
+    renderParticipantsChart(id('chartParticipants'),series,statsCategory);
+    renderRatingChart(id('chartRating'),series,statsCategory);
+    renderBandsChart(id('chartBands'),series,statsCategory);
+    renderStatsMatrix(id('statsMatrix'),series);
+  }
+  function openStats(seriesId,returnEvent){
+    if(!window.DKR_STATS||!window.DKR_STATS.series[seriesId])return;
+    if(modal.open)modal.close();
+    hideTip();highlight([]);
+    statsSeries=seriesId;statsCategory='all';statsReturn=returnEvent||null;statsBackRequested=false;
+    id('statsBack').hidden=!statsReturn;
+    if(!statswin.open)statswin.showModal();
+    renderStats();
+    sync();
+    id('statsClose').focus({preventScroll:true});
+  }
+  id('statsClose').onclick=()=>statswin.close();
+  id('statsBack').onclick=()=>{statsBackRequested=true;statswin.close()};
+  statswin.addEventListener('close',()=>{
+    hideStatsTip();
+    const ret=statsReturn;
+    statsSeries=null;statsReturn=null;id('statsBack').hidden=true;
+    sync();
+    if(ret&&statsBackRequested){statsBackRequested=false;detail(ret)}
+    statsBackRequested=false;
+  });
+  statswin.addEventListener('click',e=>{
+    if(e.target!==statswin)return;
+    const r=statswin.getBoundingClientRect();
+    if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)statswin.close();
+  });
+  statsBody.addEventListener('pointerover',e=>{
+    if(e.pointerType==='touch')return;
+    const t=e.target.closest&&e.target.closest('[data-tip]');
+    if(t){const r=t.getBoundingClientRect();showStatsTip(t,r.left+r.width/2,r.top)}
+  });
+  statsBody.addEventListener('pointerout',e=>{
+    if(e.pointerType==='touch')return;
+    if(e.target.closest&&e.target.closest('[data-tip]'))hideStatsTip();
+  });
+  statsBody.addEventListener('click',e=>{
+    const t=e.target.closest&&e.target.closest('[data-tip]');
+    if(t){const r=t.getBoundingClientRect();showStatsTip(t,r.left+r.width/2,r.top);e.stopPropagation()}
+    else hideStatsTip();
+  });
+  statsBody.addEventListener('scroll',hideStatsTip,{passive:true});
+  window.addEventListener('resize',()=>{
+    hideStatsTip();
+    if(!statswin.open)return;
+    clearTimeout(statsResizeTimer);
+    statsResizeTimer=setTimeout(()=>{const top=statsBody.scrollTop;renderStats();statsBody.scrollTop=top},140);
+  });
+  document.addEventListener('pointerdown',e=>{if(statswin.open&&!(e.target.closest&&e.target.closest('[data-tip]')))hideStatsTip()});
   fromLink();
   document.fonts.ready.then(()=>fitView(false));
 })();
