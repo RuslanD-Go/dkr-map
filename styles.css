@@ -237,7 +237,8 @@ body:has(.stats-dialog[open]){overflow:hidden}
 .stats-chip:hover{background:#e2efe8}
 .stats-chip[aria-pressed=true]{background:var(--green);color:#fff;box-shadow:0 2px 6px #123e2d17}
 .stats-chip .short{display:none}
-.stats-controls{display:grid;gap:7px;margin:0 0 18px}
+.stats-controls{display:grid;gap:11px;margin:0 0 18px}
+.stats-control-group{display:grid;gap:6px}
 .stats-controls-label{font-size:.82rem;color:var(--muted);font-weight:700}
 .stats-kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px;margin-bottom:18px}
 .stats-kpi{background:#f2f7f4;border:1px solid #e1ece5;border-radius:14px;padding:13px 14px;min-width:0}

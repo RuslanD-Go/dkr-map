@@ -76,6 +76,7 @@ BANDS = [
 ]
 CATS = [("all", "Все группы"), ("u9", "До 9 лет"), ("u11", "До 11 лет"),
         ("u13", "До 13 лет"), ("u15", "До 15 лет")]
+GENDERS = [("all", "Все"), ("m", "Мальчики"), ("f", "Девочки")]
 SERIES_META = {
     "snowQueen": {"title": "Снежная королева", "place": "Хабаровск"},
     "snegurochkaCup": {"title": "Кубок Снегурочки", "place": "Кострома"},
@@ -140,6 +141,107 @@ def parse_rating(value):
     return v if v > 0 else None
 
 
+def title_gender(title):
+    t = title.lower()
+    if "мальчики и девочки" in t or "юноши и девушки" in t or re.search(r"(^|[^а-яa-z])ю\s*д", t):
+        return "mixed"
+    if "мальчики" in t or "юноши" in t or re.search(r"(^|[^а-яa-z])м\s*\d", t) or re.search(r"(^|[^а-яa-z])ю\s*\d", t):
+        return "m"
+    if "девочки" in t or "девушки" in t or re.search(r"(^|[^а-яa-z])д\s*\d", t):
+        return "f"
+    return None
+
+
+def group_gender(group):
+    g = (group or "").strip().upper()
+    if not g:
+        return None
+    c = g[0]
+    if c in ("М", "M", "Ю"):
+        return "m"
+    if c in ("Д", "D"):
+        return "f"
+    return None
+
+
+def infer_patronymic_gender(name):
+    words = re.findall(r"[А-Яа-яЁё-]+", name or "")
+    if not words:
+        return None
+    last = words[-1].lower()
+    if last.endswith(("овна", "евна", "ична", "инична")):
+        return "f"
+    if last.endswith(("ович", "евич", "ич")):
+        return "m"
+    return None
+
+
+def fetch_player_national_id(tnr, fed, snr, cache_dir):
+    """Возвращает Идент.Номер (ФШР ID) со страницы игрока Chess-Results."""
+    if not fed or not snr:
+        return ""
+    sub = os.path.join(cache_dir, "players")
+    os.makedirs(sub, exist_ok=True)
+    path = os.path.join(sub, f"{tnr}_{snr}.txt")
+    if os.path.exists(path):
+        text = open(path, encoding="utf-8").read()
+    else:
+        url = f"https://chess-results.com/tnr{tnr}.aspx?lan=11&art=9&fed={fed}&snr={snr}"
+        req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+        try:
+            with urllib.request.urlopen(req, timeout=40) as resp:
+                raw = resp.read().decode("utf-8", "replace")
+            text = " ".join(html.unescape(re.sub("<[^>]+>", " ", raw)).split())
+            i = text.find("Инфо игрока")
+            text = text[i:i + 700] if i >= 0 else text[:700]
+        except Exception:
+            text = ""
+        with open(path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
+        time.sleep(0.08)
+    m = re.search(r"Идент\.Номер\s+(\d+)", text)
+    return m.group(1) if m else ""
+
+
+def fetch_fshr_sex(national_id, cache_dir):
+    """Пол из публичного профиля ФШР (ratings.ruchess.ru/people/<id>)."""
+    if not national_id or national_id == "0":
+        return None
+    sub = os.path.join(cache_dir, "fshr")
+    os.makedirs(sub, exist_ok=True)
+    path = os.path.join(sub, f"{national_id}.txt")
+    if os.path.exists(path):
+        text = open(path, encoding="utf-8").read()
+    else:
+        req = urllib.request.Request(
+            f"https://ratings.ruchess.ru/people/{national_id}",
+            headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
+        )
+        try:
+            with urllib.request.urlopen(req, timeout=40) as resp:
+                raw = resp.read().decode("utf-8", "replace")
+            text = " ".join(html.unescape(re.sub("<[^>]+>", " ", raw)).split())
+            i = text.find("Общая информация")
+            text = text[i:i + 600] if i >= 0 else text[:600]
+        except Exception:
+            text = ""
+        with open(path, "w", encoding="utf-8", newline="\n") as fh:
+            fh.write(text)
+        time.sleep(0.08)
+    m = re.search(r"Пол\s*:\s*([МЖ])", text)
+    if not m:
+        return None
+    return "m" if m.group(1) == "М" else "f"
+
+
+def resolve_row_gender(tnr, fed, snr, name, cache_dir):
+    nid = fetch_player_national_id(tnr, fed, snr, cache_dir)
+    sex = fetch_fshr_sex(nid, cache_dir)
+    if sex:
+        return sex
+    return infer_patronymic_gender(name)
+
+
 def band_of(value):
     if value is None:
         return "none"
@@ -194,11 +296,13 @@ def collect(cache_dir):
             for tnr in tnrs:
                 title, headers, rows = parse_page(fetch_page(tnr, cache_dir))
                 band = BAND_OVERRIDES.get(str(tnr))
+                page_gender = title_gender(title)
                 name_i = col_index(headers, ["Имя"])
                 rating_i = col_index(headers, ["Рейт.Нац."])
                 if rating_i is None:
                     rating_i = col_index(headers, ["Рейт."])
                 group_i = col_index(headers, ["Гр"])
+                fed_i = col_index(headers, ["ФЕД."])
                 if name_i is None or rating_i is None:
                     warnings.append(f"{tnr}: не найдены столбцы ({headers})")
                     continue
@@ -206,18 +310,30 @@ def collect(cache_dir):
                     if len(row) <= max(name_i, rating_i):
                         warnings.append(f"{tnr}: короткая строка {row}")
                         continue
+                    group = row[group_i] if group_i is not None and group_i < len(row) else ""
                     row_band = band
+                    row_gender = None
                     if row_band is None:
-                        group = row[group_i] if group_i is not None and group_i < len(row) else ""
                         if group == "open":
                             continue
                         row_band = GROUP_TO_BAND.get(group)
                         if row_band is None:
                             warnings.append(f"{tnr}: неизвестная группа {group!r}")
                             continue
+                        row_gender = group_gender(group)
+                    if row_gender is None:
+                        if page_gender in ("m", "f"):
+                            row_gender = page_gender
+                        else:
+                            fed = row[fed_i] if fed_i is not None and fed_i < len(row) else ""
+                            snr = row[0].strip() if row else ""
+                            row_gender = resolve_row_gender(tnr, fed, snr, row[name_i], cache_dir)
+                            if row_gender not in ("m", "f"):
+                                warnings.append(f"{tnr}: не удалось определить пол: {row[name_i]}")
                     rows_by.setdefault((series, year, row_band), []).append({
                         "name": row[name_i],
                         "rating": parse_rating(row[rating_i]),
+                        "gender": row_gender if row_gender in ("m", "f") else None,
                     })
     return rows_by, warnings
 
@@ -234,12 +350,14 @@ def build(cache_dir):
             "source": "Стартовые списки турниров ФШР (Chess-Results)",
             "notes": [
                 "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
-                "Группы объединены по возрасту: до 9, до 11, до 13 и до 15 лет (мальчики и девочки вместе).",
+                "Группы объединены по возрасту: до 9, до 11, до 13 и до 15 лет.",
+                "Пол участников объединённых групп определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по отчеству.",
                 "2027 год — предварительные данные по заявленным участникам.",
                 "2022 год не включён: другой формат групп (детский фестиваль).",
             ],
         },
         "categories": [{"id": i, "label": label} for i, label in CATS],
+        "genders": [{"id": i, "label": label} for i, label in GENDERS],
         "bands": [{"id": i, "label": label} for i, label in BANDS],
         "series": {},
     }
@@ -247,22 +365,32 @@ def build(cache_dir):
         years = sorted(MAP[key])
         facts = []
         for year in years:
-            all_rows = []
+            cat_rows = {"all": []}
             for cat_id, _ in CATS[1:]:
                 rows = rows_by.get((key, year, cat_id), [])
-                all_rows.extend(rows)
-                s = stats_for(rows)
-                facts.append({"year": year, "category": cat_id, **s})
-            s = stats_for(all_rows)
-            facts.append({"year": year, "category": "all", **s})
-        order = {cat_id: i for i, (cat_id, _) in enumerate(CATS)}
-        facts.sort(key=lambda f: (f["year"], order[f["category"]]))
-        by_key = {(f["year"], f["category"]): f for f in facts}
+                cat_rows[cat_id] = rows
+                cat_rows["all"].extend(rows)
+            for cat_id, _ in CATS:
+                rows = cat_rows[cat_id]
+                for gender_id, _ in GENDERS:
+                    subset = rows if gender_id == "all" else [r for r in rows if r["gender"] == gender_id]
+                    s = stats_for(subset)
+                    facts.append({"year": year, "category": cat_id, "gender": gender_id, **s})
+        cat_order = {cat_id: i for i, (cat_id, _) in enumerate(CATS)}
+        gender_order = {gender_id: i for i, (gender_id, _) in enumerate(GENDERS)}
+        facts.sort(key=lambda f: (f["year"], cat_order[f["category"]], gender_order[f["gender"]]))
+        by_key = {(f["year"], f["category"], f["gender"]): f for f in facts}
 
         def chart(fn):
             return {
                 "years": years,
-                "series": {cat_id: [fn(by_key[(y, cat_id)]) for y in years] for cat_id, _ in CATS},
+                "series": {
+                    gender_id: {
+                        cat_id: [fn(by_key[(y, cat_id, gender_id)]) for y in years]
+                        for cat_id, _ in CATS
+                    }
+                    for gender_id, _ in GENDERS
+                },
             }
 
         data["series"][key] = {
@@ -280,8 +408,13 @@ def build(cache_dir):
                 "ratingP75": chart(lambda f: f["rating"]["p75"] if f["rating"] else None),
                 "bands": {
                     "years": years,
-                    "categories": {cat_id: [by_key[(y, cat_id)]["bands"] for y in years]
-                                   for cat_id, _ in CATS},
+                    "series": {
+                        gender_id: {
+                            cat_id: [by_key[(y, cat_id, gender_id)]["bands"] for y in years]
+                            for cat_id, _ in CATS
+                        }
+                        for gender_id, _ in GENDERS
+                    },
                 },
             },
         }

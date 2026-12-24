@@ -34,7 +34,7 @@
   }
   let month=0,zoom=null,active=null,shown=[],filtered=[],W=0,H=0,base=1,scale=1,dx=0,dy=0;
   let pan=null,animation=null,suppress=false;
-  let statsSeries=null,statsCategory='all',statsReturn=null,statsBackRequested=false;
+  let statsSeries=null,statsCategory='all',statsGender='all',statsReturn=null,statsBackRequested=false;
   const rows=new Map();
   const onPhone=()=>matchMedia('(max-width:740px)').matches;
   for(let [key,d] of Object.entries({shore:geo.outer,borders:geo.inside,grid:geo.grid,water:geo.water}))id(key).setAttribute('d',d);
@@ -71,7 +71,7 @@
     if(statsId&&window.DKR_STATS&&DKR_STATS.series[statsId]){
       active=null;
       if(modal.open)modal.close();
-      statsReturn=null;statsBackRequested=false;statsSeries=statsId;statsCategory='all';
+      statsReturn=null;statsBackRequested=false;statsSeries=statsId;statsCategory='all';statsGender='all';
       id('statsBack').hidden=true;
       if(!statswin.open)statswin.showModal();
       renderStats();
@@ -503,12 +503,16 @@
   };
   const statsFactMap=series=>{
     const map=new Map();
-    for(const f of series.facts)map.set(f.year+'|'+f.category,f);
+    for(const f of series.facts)map.set(f.year+'|'+f.category+'|'+f.gender,f);
     return map;
   };
   const statsCategoryLabel=catId=>{
     const c=(window.DKR_STATS.categories||[]).find(x=>x.id===catId);
     return c?c.label:catId;
+  };
+  const statsGenderLabel=genderId=>{
+    const g=(window.DKR_STATS.genders||[]).find(x=>x.id===genderId);
+    return g?g.label:genderId;
   };
   const statsTicks=(max,count=4)=>{
     if(!isFinite(max)||max<=0)return [0,1];
@@ -539,14 +543,14 @@
     if(top+h>window.innerHeight-pad)top=Math.max(pad,window.innerHeight-h-pad);
     t.style.left=left+'px';t.style.top=top+'px';
   }
-  function renderParticipantsChart(box,series,catId){
+  function renderParticipantsChart(box,series,catId,genderId){
     if(!box)return;
     const data=window.DKR_STATS,chart=series.charts.participants,years=chart.years,prelim=new Set(series.preliminaryYears||[]);
     const cats=data.categories.filter(c=>c.id!=='all');
     const width=Math.max(280,Math.floor(box.clientWidth||520)),narrow=width<430,height=narrow?212:242;
     const m={l:36,r:8,t:20,b:27},pw=width-m.l-m.r,ph=height-m.t-m.b;
-    const stacked=catId==='all';
-    const values=years.map((y,i)=>stacked?cats.map(c=>({id:c.id,label:c.label,value:(chart.series[c.id]||[])[i]||0})):((chart.series[catId]||[])[i]||0));
+    const stacked=catId==='all',chartSeries=chart.series[genderId]||{};
+    const values=years.map((y,i)=>stacked?cats.map(c=>({id:c.id,label:c.label,value:(chartSeries[c.id]||[])[i]||0})):((chartSeries[catId]||[])[i]||0));
     const totals=stacked?values.map(v=>v.reduce((s,x)=>s+x.value,0)):values;
     const ticks=statsTicks(Math.max(1,...totals),4),top=ticks[ticks.length-1];
     const y=v=>m.t+ph-(v/top)*ph;
@@ -579,7 +583,7 @@
       }
       if(total)svg.append(statEl('text',{x:cx,y:Math.max(m.t+10,m.t+ph-(total/top)*ph-5),'text-anchor':'middle',class:'chart-val'},statsNum(total)));
       svg.append(statEl('text',{x:cx,y:height-8,'text-anchor':'middle',class:'chart-label'},String(year)+(pre?'*':'')));
-      const f=factMap.get(year+'|'+catId);
+      const f=factMap.get(year+'|'+catId+'|'+genderId);
       let tip='<b>'+year+(pre?'*':'')+' · '+statsNum(total)+' участников</b>';
       if(f)tip+='<br>С рейтингом: '+f.rated+' из '+f.participants;
       if(f&&f.rating)tip+='<br>Медиана: '+statsRating(f.rating.median);
@@ -593,10 +597,10 @@
     if(prelim.size){const s=html('span');s.textContent='* '+[...prelim].join(', ')+' — предварительные заявки';legend.append(s)}
     if(legend.childElementCount)box.append(legend);
   }
-  function renderRatingChart(box,series,catId){
+  function renderRatingChart(box,series,catId,genderId){
     if(!box)return;
     const charts=series.charts,years=series.years,prelim=new Set(series.preliminaryYears||[]);
-    const pick=k=>(charts[k].series[catId]||[]);
+    const pick=k=>(((charts[k].series[genderId]||{})[catId])||[]);
     const med=pick('ratingMedian'),mean=pick('ratingMean'),p25=pick('ratingP25'),p75=pick('ratingP75');
     const vals=[...med,...mean,...p25,...p75].filter(v=>v!=null);
     if(!vals.length){box.innerHTML='<p class="stats-empty">Нет данных о рейтингах за выбранный период.</p>';return}
@@ -638,7 +642,7 @@
     const fmap=statsFactMap(series);
     years.forEach((year,i)=>{
       const cy=y(med[i]!=null?med[i]:(mean[i]!=null?mean[i]:ymin));
-      const f=fmap.get(year+'|'+catId);
+      const f=fmap.get(year+'|'+catId+'|'+genderId);
       let tip='<b>'+year+(prelim.has(year)?'*':'')+'</b>';
       if(f){tip+='<br>Участников: '+statsNum(f.participants);if(f.unrated)tip+='<br>Без рейтинга: '+f.unrated}
       if(med[i]!=null)tip+='<br>Медиана: '+statsRating(med[i]);
@@ -652,13 +656,13 @@
     legend.innerHTML='<span><i class="line" style="border-color:#115746"></i>Медиана</span><span><i class="line mean" style="border-color:#bf651c"></i>Среднее</span><span><i class="area"></i>P25–P75</span>'+(prelim.size?'<span>* предварительные данные</span>':'');
     box.append(legend);
   }
-  function renderBandsChart(container,series,catId){
+  function renderBandsChart(container,series,catId,genderId){
     if(!container)return;
     const data=window.DKR_STATS,years=series.years,prelim=new Set(series.preliminaryYears||[]),bands=data.bands;
-    const arr=series.charts.bands.categories[catId]||[],factMap=statsFactMap(series);
+    const arr=(((series.charts.bands.series[genderId]||{})[catId])||[]),factMap=statsFactMap(series);
     let htmlOut='';
     years.forEach((year,i)=>{
-      const shares=arr[i]||[],f=factMap.get(year+'|'+catId),counts=f?f.bandCounts:null;
+      const shares=arr[i]||[],f=factMap.get(year+'|'+catId+'|'+genderId),counts=f?f.bandCounts:null;
       let segs='';
       shares.forEach((pct,j)=>{
         if(!pct)return;
@@ -675,25 +679,28 @@
     legend+='</div>';
     container.innerHTML=htmlOut+legend;
   }
-  function renderStatsMatrix(container,series){
+  function renderStatsMatrix(container,series,genderId){
     if(!container)return;
     const data=window.DKR_STATS,cats=data.categories,years=series.years,prelim=new Set(series.preliminaryYears||[]),factMap=statsFactMap(series);
     let minMed=Infinity,maxMed=-Infinity;
-    series.facts.forEach(f=>{if(f.rating&&f.rating.median!=null){minMed=Math.min(minMed,f.rating.median);maxMed=Math.max(maxMed,f.rating.median)}});
+    for(const c of cats)for(const y of years){
+      const f=factMap.get(y+'|'+c.id+'|'+genderId);
+      if(f&&f.rating&&f.rating.median!=null){minMed=Math.min(minMed,f.rating.median);maxMed=Math.max(maxMed,f.rating.median)}
+    }
     const shortLabel=c=>c.id==='all'?'Все':c.label.replace(' лет','');
     let htmlOut='<div class="stats-row head"><span class="stats-year">Год</span>'+cats.map(c=>'<span>'+esc(shortLabel(c))+'</span>').join('')+'</div>';
     years.forEach(year=>{
       htmlOut+='<div class="stats-row"><span class="stats-year">'+year+(prelim.has(year)?'*':'')+'</span>';
       cats.forEach(c=>{
-        const f=factMap.get(year+'|'+c.id),med=f&&f.rating?f.rating.median:null;
+        const f=factMap.get(year+'|'+c.id+'|'+genderId),med=f&&f.rating?f.rating.median:null;
         const alpha=med!=null&&maxMed>minMed?0.03+((med-minMed)/(maxMed-minMed))*0.12:0.03;
         const style=med!=null?' style="background:rgba(17,87,70,'+alpha.toFixed(3)+')"':'';
-        let tip='<b>'+year+(prelim.has(year)?'*':'')+' · '+esc(c.label)+'</b>';
-        if(f){
+        let tip='<b>'+year+(prelim.has(year)?'*':'')+' · '+esc(c.label)+(genderId!=='all'?' · '+esc(statsGenderLabel(genderId)):'')+'</b>';
+        if(f&&f.participants){
           tip+='<br>Участников: '+statsNum(f.participants)+'<br>С рейтингом: '+f.rated;
           if(med!=null)tip+='<br>Медиана: '+statsRating(f.rating.median)+'<br>Среднее: '+statsRating(f.rating.mean)+'<br>P25–P75: '+statsInt(f.rating.p25)+'–'+statsInt(f.rating.p75);
         }
-        htmlOut+='<span class="stats-cell'+(c.id==='all'?' all':'')+(med==null?' empty':'')+'"'+style+' data-tip="'+esc(tip)+'"><em>'+esc(shortLabel(c))+'</em><b>'+(f?statsNum(f.participants):'—')+'</b><small>'+(med!=null?'мед. '+statsInt(med):'нет рейтинга')+'</small></span>';
+        htmlOut+='<span class="stats-cell'+(c.id==='all'?' all':'')+(med==null?' empty':'')+'"'+style+' data-tip="'+esc(tip)+'"><em>'+esc(shortLabel(c))+'</em><b>'+(f&&f.participants?statsNum(f.participants):'—')+'</b><small>'+(med!=null?'мед. '+statsInt(med):'нет данных')+'</small></span>';
       });
       htmlOut+='</div>';
     });
@@ -707,41 +714,48 @@
     id('statsTitle').textContent=series.title;
     const lastYear=series.years[series.years.length-1];
     id('statsSub').textContent=series.place+' · '+series.years[0]+'–'+lastYear+' · только классика'+(prelim.size?' · '+lastYear+' — предварительно':'');
-    const factMap=statsFactMap(series),cats=data.categories;
+    const factMap=statsFactMap(series),cats=data.categories,genders=data.genders||[{id:'all',label:'Все'}];
     const completed=series.years.filter(y=>!prelim.has(y)),curYear=completed[completed.length-1]||lastYear,prevYear=completed[completed.length-2];
-    const curF=factMap.get(curYear+'|'+statsCategory),prevF=prevYear?factMap.get(prevYear+'|'+statsCategory):null;
+    const fkey=(y,c,g)=>y+'|'+c+'|'+g;
+    const curF=factMap.get(fkey(curYear,statsCategory,statsGender)),prevF=prevYear?factMap.get(fkey(prevYear,statsCategory,statsGender)):null;
     let kpis='';
     if(curF){
       const delta=prevF?curF.participants-prevF.participants:null;
       kpis+='<div class="stats-kpi"><span>Участники</span><b>'+statsNum(curF.participants)+'</b><small>'+curYear+(delta!=null?' · к '+prevYear+': '+(delta>=0?'+':'')+delta:'')+'</small></div>';
       kpis+='<div class="stats-kpi"><span>Медианный рейтинг</span><b>'+(curF.rating?statsRating(curF.rating.median):'—')+'</b><small>'+(curF.rating?curYear+' · среднее '+statsRating(curF.rating.mean):curYear)+'</small></div>';
-      kpis+='<div class="stats-kpi"><span>С рейтингом</span><b>'+Math.round(curF.rated/curF.participants*100)+'%</b><small>'+curF.rated+' из '+curF.participants+'</small></div>';
+      kpis+='<div class="stats-kpi"><span>С рейтингом</span><b>'+(curF.participants?Math.round(curF.rated/curF.participants*100)+'%':'—')+'</b><small>'+curF.rated+' из '+curF.participants+'</small></div>';
       const sumYears=completed.length?completed:series.years;
-      const sum=sumYears.reduce((s,y)=>{const f=factMap.get(y+'|'+statsCategory);return s+(f?f.participants:0)},0);
+      const sum=sumYears.reduce((s,y)=>{const f=factMap.get(fkey(y,statsCategory,statsGender));return s+(f?f.participants:0)},0);
       kpis+='<div class="stats-kpi"><span>Участников за завершённые годы</span><b>'+statsNum(sum)+'</b><small>'+sumYears[0]+'–'+sumYears[sumYears.length-1]+' · суммарно</small></div>';
     }
     const shortCat=c=>c.id==='all'?'Все':c.label.replace(' лет','');
     const chips=cats.map(c=>'<button type="button" class="stats-chip" data-cat="'+esc(c.id)+'" aria-pressed="'+(c.id===statsCategory)+'" aria-label="'+esc(c.label)+'"><span class="full">'+esc(c.label)+'</span><span class="short">'+esc(shortCat(c))+'</span></button>').join('');
+    const genderChips=genders.map(g=>'<button type="button" class="stats-chip" data-gender="'+esc(g.id)+'" aria-pressed="'+(g.id===statsGender)+'">'+esc(g.label)+'</button>').join('');
+    const filterLabel=statsCategoryLabel(statsCategory)+(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'');
     const notes=(data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
-    statsBody.innerHTML='<div class="stats-controls"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
+    statsBody.innerHTML='<div class="stats-controls">'+
+      '<div class="stats-control-group"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
+      '<div class="stats-control-group"><div class="stats-controls-label">Пол</div><div class="stats-chips" role="group" aria-label="Пол">'+genderChips+'</div></div>'+
+      '</div>'+
       '<div class="stats-kpis">'+kpis+'</div>'+
-      '<div class="stats-card"><div class="stats-card-head"><h3>Участники по годам</h3><span class="stats-card-note">'+esc(statsCategoryLabel(statsCategory))+'</span></div><div class="chart-box" id="chartParticipants"></div></div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Участники по годам</h3><span class="stats-card-note">'+esc(filterLabel)+'</span></div><div class="chart-box" id="chartParticipants"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Рейтинг по годам</h3><span class="stats-card-note">медиана, среднее и диапазон P25–P75</span></div><div class="chart-box" id="chartRating"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Структура рейтингов</h3><span class="stats-card-note">доля участников по корзинам рейтинга</span></div><div id="chartBands"></div></div>'+
-      '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
+      '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг'+esc(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'')+'</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
       '<div class="stats-notes"><p><b>Источник:</b> '+esc(data.meta.source||'')+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
       '<div class="stats-tip" id="statsTip" role="status" hidden></div>';
     statsBody.querySelectorAll('[data-cat]').forEach(b=>{b.onclick=()=>{statsCategory=b.getAttribute('data-cat');renderStats()}});
-    renderParticipantsChart(id('chartParticipants'),series,statsCategory);
-    renderRatingChart(id('chartRating'),series,statsCategory);
-    renderBandsChart(id('chartBands'),series,statsCategory);
-    renderStatsMatrix(id('statsMatrix'),series);
+    statsBody.querySelectorAll('[data-gender]').forEach(b=>{b.onclick=()=>{statsGender=b.getAttribute('data-gender');renderStats()}});
+    renderParticipantsChart(id('chartParticipants'),series,statsCategory,statsGender);
+    renderRatingChart(id('chartRating'),series,statsCategory,statsGender);
+    renderBandsChart(id('chartBands'),series,statsCategory,statsGender);
+    renderStatsMatrix(id('statsMatrix'),series,statsGender);
   }
   function openStats(seriesId,returnEvent){
     if(!window.DKR_STATS||!window.DKR_STATS.series[seriesId])return;
     if(modal.open)modal.close();
     hideTip();highlight([]);
-    statsSeries=seriesId;statsCategory='all';statsReturn=returnEvent||null;statsBackRequested=false;
+    statsSeries=seriesId;statsCategory='all';statsGender='all';statsReturn=returnEvent||null;statsBackRequested=false;
     id('statsBack').hidden=!statsReturn;
     if(!statswin.open)statswin.showModal();
     renderStats();
