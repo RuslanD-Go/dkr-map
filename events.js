@@ -1,7 +1,7 @@
 // Даты в формате [месяц, число]. Номер соответствует листу «Дети».
 window.DKR_EVENTS = [
-  {"id":43,"city":"Хабаровск","title":"Снежная королева — 2027","fest":"","s":[1,3],"e":[1,10],"final":false,"note":"ЕКП2"},
-  {"id":44,"city":"Кострома","title":"Кубок Снегурочки","fest":"","s":[1,10],"e":[1,16],"final":false,"note":"ЕКП2"},
+  {"id":43,"city":"Хабаровск","title":"Снежная королева — 2027","fest":"","s":[1,3],"e":[1,10],"final":false,"note":"ЕКП2","links":[{"title":"Положение","url":"https://ruchess.ru/upload/iblock/a2b/rrp1tf94w65l0qwljabmaj909rmjhz55/DKR-Snezhnaya-Koroleva--2027.pdf"},{"title":"Страница положения на сайте ФШР","url":"https://ruchess.ru/news/statements/snezhnaya_koroleva_2027_etap_detskogo_kubka_rossii/"}]},
+  {"id":44,"city":"Кострома","title":"Кубок Снегурочки","fest":"","s":[1,10],"e":[1,16],"final":false,"note":"ЕКП2","links":[{"title":"Сайт турнира","url":"https://snegurochkacup.ru/"},{"title":"Положение (DOCX)","url":"https://docs.yandex.ru/docs/view?url=ya-browser%3A%2F%2F4DT1uXEPRrJRXlUFoewruHu4OPd6P_KbZsPAnWLRMRvlvBTRVrwL8hyXuSQMeG-AoXjbGh7mDYYDu_X1Ego89bg8ALVj6M2Js2MOvywVGF02V8iI5lDLMIaDYcgUZC6huGiAhgiIWBQbYQ-KBz9EHA%3D%3D%3Fsign%3DW1TtDYX_iedQlSpfmbmV87SCrsFw3t4hhkdt2SwEnfY%3D&name=2027.10.01-16.01_%D0%BF%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5_%D0%9A%D1%83%D0%B1%D0%BE%D0%BA_%D0%A1%D0%BD%D0%B5%D0%B3%D1%83%D1%80%D0%BE%D1%87%D0%BA%D0%B8_%D0%92%D0%B5%D1%80.1-07.12.2026.docx&nosw=1"},{"title":"Положение (PDF)","url":"https://snegurochkacup.ru/wp-content/uploads/2026/12/DKR-Kubok-Snegurochki-2027.pdf"},{"title":"Страница положения на сайте ФШР","url":"https://ruchess.ru/news/statements/kubok_snegurochki_2027_etap_detskogo_kubka_rossii/"},{"title":"Регистрация","url":"https://forms.yandex.ru/cloud/6b1a064a28697ba0f89e5bf8/"},{"title":"Предварительные списки участников","url":"https://s2.chess-results.com/tnr1572453.aspx?lan=11&zeilen=99999"},{"title":"Программа","url":"https://snegurochkacup.ru/wp-content/uploads/2026/12/Programma_Kubok_Snegurochki_2027_1.docx"}]},
   {"id":52,"city":"Верхняя Салда","title":"Кубок Титанов","fest":"","s":[3,3],"e":[3,10],"final":false,"note":"ЕКП2"},
   {"id":53,"city":"Петропавловск-Камчатский","title":"Кубок Камчатки","fest":"","s":[3,19],"e":[3,27],"final":false,"note":"ЕКП2"},
   {"id":54,"city":"Нижний Новгород","title":"Кубок Минина и Пожарского — 2027","fest":"","s":[3,19],"e":[3,29],"final":false,"note":null},
@@ -30,7 +30,7 @@ window.DKR_EVENTS = [
   {"id":98,"city":"Саратов","title":"Жемчужина Саратова","fest":"Проходная пешка","s":[8,9],"e":[8,17],"final":false,"note":"ЕКП1"},
   {"id":99,"city":"Нижний Новгород","title":"Кубок надежды — 2027","fest":"","s":[8,13],"e":[8,23],"final":false,"note":null},
   {"id":100,"city":"Ессентуки","title":"Ессентукское лето","fest":"","s":[8,14],"e":[8,22],"final":false,"note":"ЕКП2"},
-  {"id":104,"city":"Благовещенск","title":"Белый слон","fest":"","s":[8,17],"e":[8,25],"final":false,"note":null,"loc":"Благовещенск, Амурская область"},
+  {"id":104,"city":"Райчихинск","title":"Белый слон","fest":"","s":[8,17],"e":[8,25],"final":false,"note":null},
   {"id":105,"city":"Сатка","title":"XVII Кубок Губернатора Челябинской области","fest":"","s":[9,1],"e":[9,9],"final":false,"note":"ЕКП2"},
   {"id":107,"city":"Кемерово","title":"Кубок Кузбасса","fest":"Интеллектуалы Сибири","s":[9,17],"e":[9,24],"final":false,"note":"ЕКП1"},
   {"id":108,"city":"Северская","title":"Турнир памяти Ирины Сафошкиной","fest":"","s":[9,24],"e":[10,2],"final":false,"note":null,"loc":"Станица Северская, Северский район, Краснодарский край"},

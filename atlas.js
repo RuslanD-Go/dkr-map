@@ -17,7 +17,9 @@
   };
   const fullDate=a=>a[1]+' '+gen[a[0]];
   const normalize=s=>s.toLocaleLowerCase('ru').replace(/ё/g,'е').replace(/[^а-яa-z0-9]+/g,' ').trim();
-  const index=new Map(events.map(e=>[e.id,normalize([e.title,e.city,e.fest,e.loc||'',locationName(e),e.final?'финал':'этап',e.note||''].join(' '))]));
+  const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const eventLinks=e=>Array.isArray(e.links)?e.links.filter(l=>l&&typeof l.url==='string'&&/^https?:\/\//i.test(l.url)):[];
+  const index=new Map(events.map(e=>[e.id,normalize([e.title,e.city,e.fest,e.loc||'',locationName(e),e.final?'финал':'этап',e.note||'',eventLinks(e).map(l=>l.title||'').join(' ')].join(' '))]));
   const validFor=(e,m)=>!m||e.s[0]<=m&&e.e[0]>=m;
   const icon=n=>'<svg class="icon" aria-hidden="true"><use href="#i-'+n+'"/></svg>';
   const svg=id('map'),land=id('land'),nodes=id('nodes'),lines=id('lines'),regionLayer=id('regions');
@@ -124,7 +126,9 @@
       const name=html('span');
       name.append(html('span','city',e.city),html('span','event-name',e.title));
       b.setAttribute('aria-label',e.city+', '+when(e)+', '+e.title);
-      b.append(day,name);b.onclick=()=>detail(e);
+      b.append(day,name);
+      if(eventLinks(e).length){const mark=html('span','event-mark');mark.title='Есть ссылки и положение';mark.setAttribute('aria-hidden','true');mark.innerHTML=icon('link');b.append(mark)}
+      b.onclick=()=>detail(e);
       b.onpointerenter=()=>highlight([e.city]);b.onpointerleave=()=>highlight([]);
       b.onfocus=()=>highlight([e.city]);b.onblur=()=>highlight([]);
       rows.set(e.id,b);results.append(b);
@@ -400,10 +404,13 @@
   function detail(e){
     active=e;sync();hideTip();highlight([e.city]);
     const note=area(e)?'<p>В календаре указан только '+(e.city==='Чувашия'?'регион':'район')+'. Положение метки приблизительное.</p>':'';
+    const links=eventLinks(e);
+    const linksHtml=links.length?'<div class="detail-links"><div class="detail-links-title">Информация о турнире</div>'+
+      links.map(l=>'<a class="detail-link" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+icon('link')+'<span>'+esc(l.title||l.url)+'</span></a>').join('')+'</div>':'';
     dialog('<div class="eyebrow">'+(e.final?'Финал':'Этап')+' ДКР 2027</div>'+
       '<h2 id="modalHeading">'+e.title+'</h2><div class="info-line">'+icon('marker')+locationName(e)+'</div>'+
       '<div class="detail-dates"><div><span>Приезд</span><b>'+fullDate(e.s)+'</b></div><div><span>Отъезд</span><b>'+fullDate(e.e)+'</b></div></div>'+
-      (e.fest?'<p>Этап Всероссийского шахматного фестиваля «'+e.fest+'».</p>':'')+note+
+      (e.fest?'<p>Этап Всероссийского шахматного фестиваля «'+e.fest+'».</p>':'')+note+linksHtml+
       '<p class="footnote">№ '+e.id+' в календаре ФШР, лист «Дети»'+(e.note?' · '+e.note:'')+'</p>'+
       '<div class="dialog-actions"><a class="btn primary" id="ics">'+icon('calendar')+'В календарь</a><button class="btn secondary" id="eventlink">'+icon('share')+'Поделиться</button></div>');
     const link=id('ics');link.download='DKR-2027-'+e.id+'.ics';link.href='data:text/calendar;charset=utf-8,'+encodeURIComponent(calendarFile(e));
@@ -451,6 +458,7 @@
       '<p>Если турнир проходит на стыке месяцев, он виден в обоих. В общем списке его учитываем один раз, по дню приезда. Пустая середина метки означает, что турнир начался в предыдущем месяце.</p>'+
       '<p>Число на метке показывает, сколько турниров находится рядом. В оранжевой группе есть финал. Нажмите на группу, чтобы увидеть места проведения.</p>'+
       '<p>Для «Подмосковной весны» указан Одинцовский район, для «Шоколадного кубка» — Чувашская Республика. Ромбами отмечены примерные места проведения.</p>'+
+      '<p>В карточках этапов собраны ссылки на сайты турниров, положения и другие материалы организаторов, если они уже опубликованы. Значок ссылки в списке показывает, что в карточке турнира есть дополнительные материалы.</p>'+
       '<p>Сайт независимый. Данные не обновляются автоматически. Перед поездкой проверьте положение турнира на <a href="https://ruchess.ru/" target="_blank" rel="noopener noreferrer">сайте ФШР</a> или у организаторов.</p>'+
       '<p class="footnote">Географическая основа — <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
   };

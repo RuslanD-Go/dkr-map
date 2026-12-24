@@ -123,6 +123,14 @@ dialog a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 .dialog-actions{display:flex;flex-wrap:wrap;margin-top:21px;gap:10px}
 .dialog-actions .btn{flex:1 1 auto;padding-inline:13px}
 .footnote{font-size:.875rem;color:var(--muted)}
+.event-mark{display:flex;align-items:center;justify-content:center;flex:none;margin-left:auto;width:1.65rem;height:1.65rem;border-radius:9px;background:var(--soft);color:#55786b}
+.event-mark .icon{width:1rem;height:1rem}
+.detail-links{display:grid;gap:8px;margin-top:18px}
+.detail-links-title{font-size:.85rem;font-weight:700;color:var(--muted)}
+dialog a.detail-link{display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:12px;background:#f2f7f4;border:1px solid #e1ece5;color:var(--green);font-size:.94rem;font-weight:700;line-height:1.35;text-decoration:none;transition:background .16s,border-color .16s}
+dialog a.detail-link:hover{background:#e8f2ed;border-color:#cfe0d6}
+.detail-link .icon{width:1.1rem;height:1.1rem}
+.detail-link span{min-width:0;overflow-wrap:anywhere}
 .linkbox{width:100%;margin-top:14px;border:1px solid #ccdbd4;border-radius:10px;padding:10px 12px}
 @media(min-width:1450px){.head{padding:25px 26px 18px}.month-heading,.event{padding-inline:26px}}
 @media(max-width:1180px){
