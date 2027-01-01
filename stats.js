@@ -1,8 +1,8 @@
-// Сгенерировано скриптом tools/build_stats.py из стартовых списков Chess-Results.
+// Сгенерировано скриптом tools/build_stats.py: проведённые турниры — ФШР, 2027 — заявки Chess-Results.
 // Не редактировать вручную.
 window.DKR_STATS = {
  "meta": {
-  "updated": "2026-12-25"
+  "updated": "2026-12-30"
  },
  "categories": [
   {
@@ -71,14 +71,14 @@ window.DKR_STATS = {
    "id": "snowQueen",
    "title": "Снежная королева",
    "place": "Хабаровск",
-   "source": "ФШР — проведённые турниры 2023–2026; Chess-Results — планируемый 2027 год (заявленные участники)",
+   "source": "ФШР (ratings.ruchess.ru) — проведённые турниры 2023–2026; Chess-Results — планируемый 2027 год (заявленные участники)",
    "notes": [
     "В статистике — классические этапы ДКР «Снежная королева» в Хабаровске за 2023–2027 годы.",
-    "Проведённые турниры 2023–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results.",
+    "Проведённые турниры 2023–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results (обновляется по мере регистрации).",
     "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
     "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
     "В 2023 году группа «ЮД-15» и в 2026 году группа «до 9 лет» были объединёнными; пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по отчеству.",
-    "2027 год — планирующийся турнир: состав участников предварительный.",
+    "2027 год — планирующийся турнир: состав участников предварительный и обновляется по мере регистрации на Chess-Results.",
     "2022 год не включён: проводился детский фестиваль с другим форматом групп."
    ],
    "years": [
@@ -91,6 +91,312 @@ window.DKR_STATS = {
    "preliminaryYears": [
     2027
    ],
+   "tournaments": [
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_B-9",
+     "id": 131232,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131232"
+    },
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_G-9",
+     "id": 131236,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131236"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_B-11",
+     "id": 131233,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131233"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_G-11",
+     "id": 131237,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131237"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_B-13",
+     "id": 131234,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131234"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_G-13",
+     "id": 131238,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131238"
+    },
+    {
+     "year": 2023,
+     "band": "u15",
+     "title": "I этап Всероссийского Snezhnaia koroleva 2023_B-15",
+     "id": 131235,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/131235"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "\"Снежная королева-2024\" Девочки до 9 [2016-2019]",
+     "id": 162313,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162313"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "\"Снежная королева-2024\" Мальчики до 9 [2016-2019]",
+     "id": 162317,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162317"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "\"Снежная королева-2024\" Девочки до 11 [2014-2015]",
+     "id": 162312,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162312"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "\"Снежная королева-2024\" Мальчики до 11 [2014-2015]",
+     "id": 162316,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162316"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "\"Снежная королева-2024\" Девочки до 13 [2012-2013]",
+     "id": 162311,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162311"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "\"Снежная королева-2024\" Мальчики до 13 [2012-2013]",
+     "id": 162315,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162315"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "\"Снежная королева-2024\" Девушки до 15 [2010-2011]",
+     "id": 162310,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162310"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "\"Снежная королева-2024\" Юноши до 15 [2010-2011]",
+     "id": 162314,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/162314"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Девочки до 9 лет [2017-2020 г.р.]",
+     "id": 194977,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194977"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Мальчики до 9 лет [2017-2020 г.р.]",
+     "id": 194980,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194980"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Девочки до 11 лет [2015-2016 г.р.]",
+     "id": 194978,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194978"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Мальчики до 11 лет [2015-2016 г.р.]",
+     "id": 194981,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194981"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Мальчики до 13 лет [2013-2014 г.р.]",
+     "id": 194975,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194975"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Девочки до 13 лет [2013-2014 г.р.]",
+     "id": 194976,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194976"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Девушки до 15 лет [2011-2012 г.р.]",
+     "id": 194979,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194979"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Всероссийские соревнования по шахматам – этап Кубка России среди мальчиков и девочек до 9, 11, 13 лет, юношей и девушек до 15 лет \"Снежная королева-2025\" Юноши до 15 лет [2011-2012 г.р.]",
+     "id": 194982,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/194982"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Мальчики и девочки до 9 лет [2018-2021 г.р.]",
+     "id": 230303,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230303"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Девочки до 11 лет [2016–2017 г.р.]",
+     "id": 230298,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230298"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Мальчики до 11 лет [2016-2017 г.р.]",
+     "id": 230301,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230301"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Девочки до 13 лет [2014–2015 г.р.]",
+     "id": 230299,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230299"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Мальчики до 13 лет [2014–2015 г.р.]",
+     "id": 230302,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230302"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Юноши до 15 лет [2012-2013 г.р.]",
+     "id": 230297,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230297"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Всероссийское соревнование по шахматам – этап Детского Кубка России \"Снежная королева-2026\" Девушки до 15 лет [2012–2013 г.р.]",
+     "id": 230300,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230300"
+    },
+    {
+     "year": 2027,
+     "band": "u9",
+     "title": "ДКР. \"Снежная королева-2027\". Мальчики до 9 лет [2019-2022]",
+     "id": 1566180,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566180.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u9",
+     "title": "ДКР. \"Снежная королева-2027\". Девочки до 9 лет [2019-2022]",
+     "id": 1566998,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566998.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u11",
+     "title": "ДКР. \"Снежная королева-2027\". Мальчики до 11 лет [2017-2018]",
+     "id": 1566176,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566176.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u11",
+     "title": "ДКР. \"Снежная королева-2027\". Девочки до 11 лет [2017-2018]",
+     "id": 1566178,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566178.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u13",
+     "title": "ДКР. \"Снежная королева-2027\". Девочки до 13 лет [2015-2016]",
+     "id": 1566324,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566324.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u13",
+     "title": "ДКР. \"Снежная королева-2027\". Мальчики до 13 лет [2015-2016]",
+     "id": 1566571,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566571.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u15",
+     "title": "ДКР. \"Снежная королева-2027\". Девушки до 15 лет [2013-2014]",
+     "id": 1555025,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1555025.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u15",
+     "title": "ДКР. \"Снежная королева-2027\". Юноши до 15 лет [2013-2014]",
+     "id": 1566561,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1566561.aspx?lan=11&art=0&zeilen=99999"
+    }
+   ],
    "facts": [
     {
      "year": 2023,
@@ -100,12 +406,12 @@ window.DKR_STATS = {
      "rated": 140,
      "unrated": 0,
      "rating": {
-      "mean": 1274.2,
+      "mean": 1274.6,
       "median": 1255.0,
-      "p25": 1105.5,
+      "p25": 1104.8,
       "p75": 1389.2,
       "min": 1000,
-      "max": 1788
+      "max": 1791
      },
      "bandCounts": [
       0,
@@ -133,11 +439,11 @@ window.DKR_STATS = {
      "unrated": 0,
      "rating": {
       "mean": 1289.9,
-      "median": 1274.5,
-      "p25": 1105.5,
-      "p75": 1429.5,
+      "median": 1275.0,
+      "p25": 1104.8,
+      "p75": 1430.2,
       "min": 1000,
-      "max": 1788
+      "max": 1791
      },
      "bandCounts": [
       0,
@@ -164,12 +470,12 @@ window.DKR_STATS = {
      "rated": 44,
      "unrated": 0,
      "rating": {
-      "mean": 1239.9,
+      "mean": 1241.1,
       "median": 1241.5,
       "p25": 1121.0,
-      "p75": 1346.8,
+      "p75": 1347.5,
       "min": 1000,
-      "max": 1721
+      "max": 1722
      },
      "bandCounts": [
       0,
@@ -196,12 +502,12 @@ window.DKR_STATS = {
      "rated": 28,
      "unrated": 0,
      "rating": {
-      "mean": 1088.0,
+      "mean": 1088.1,
       "median": 1021.0,
       "p25": 1000.0,
       "p75": 1155.5,
       "min": 1000,
-      "max": 1385
+      "max": 1386
      },
      "bandCounts": [
       0,
@@ -228,12 +534,12 @@ window.DKR_STATS = {
      "rated": 19,
      "unrated": 0,
      "rating": {
-      "mean": 1102.5,
-      "median": 1052.0,
+      "mean": 1102.6,
+      "median": 1053.0,
       "p25": 1000.0,
-      "p75": 1181.0,
+      "p75": 1180.5,
       "min": 1000,
-      "max": 1385
+      "max": 1386
      },
      "bandCounts": [
       0,
@@ -292,12 +598,12 @@ window.DKR_STATS = {
      "rated": 42,
      "unrated": 0,
      "rating": {
-      "mean": 1205.0,
-      "median": 1208.5,
-      "p25": 1100.8,
-      "p75": 1280.2,
+      "mean": 1205.2,
+      "median": 1209.0,
+      "p25": 1100.5,
+      "p75": 1280.5,
       "min": 1000,
-      "max": 1772
+      "max": 1775
      },
      "bandCounts": [
       0,
@@ -324,12 +630,12 @@ window.DKR_STATS = {
      "rated": 30,
      "unrated": 0,
      "rating": {
-      "mean": 1214.2,
-      "median": 1215.5,
-      "p25": 1100.8,
-      "p75": 1322.2,
+      "mean": 1214.5,
+      "median": 1216.0,
+      "p25": 1100.5,
+      "p75": 1323.0,
       "min": 1000,
-      "max": 1772
+      "max": 1775
      },
      "bandCounts": [
       0,
@@ -356,7 +662,7 @@ window.DKR_STATS = {
      "rated": 12,
      "unrated": 0,
      "rating": {
-      "mean": 1181.9,
+      "mean": 1182.0,
       "median": 1206.0,
       "p25": 1139.2,
       "p75": 1244.0,
@@ -388,12 +694,12 @@ window.DKR_STATS = {
      "rated": 32,
      "unrated": 0,
      "rating": {
-      "mean": 1354.3,
-      "median": 1348.5,
+      "mean": 1353.1,
+      "median": 1349.0,
       "p25": 1276.0,
-      "p75": 1497.8,
+      "p75": 1474.2,
       "min": 1000,
-      "max": 1644
+      "max": 1643
      },
      "bandCounts": [
       0,
@@ -420,12 +726,12 @@ window.DKR_STATS = {
      "rated": 18,
      "unrated": 0,
      "rating": {
-      "mean": 1397.7,
-      "median": 1481.5,
+      "mean": 1394.4,
+      "median": 1464.0,
       "p25": 1268.0,
-      "p75": 1536.0,
+      "p75": 1534.0,
       "min": 1000,
-      "max": 1644
+      "max": 1643
      },
      "bandCounts": [
       0,
@@ -452,12 +758,12 @@ window.DKR_STATS = {
      "rated": 14,
      "unrated": 0,
      "rating": {
-      "mean": 1298.6,
-      "median": 1332.0,
+      "mean": 1300.0,
+      "median": 1341.0,
       "p25": 1286.2,
       "p75": 1370.8,
       "min": 1082,
-      "max": 1420
+      "max": 1421
      },
      "bandCounts": [
       0,
@@ -484,12 +790,12 @@ window.DKR_STATS = {
      "rated": 38,
      "unrated": 0,
      "rating": {
-      "mean": 1420.3,
+      "mean": 1422.6,
       "median": 1393.5,
-      "p25": 1298.0,
-      "p75": 1578.2,
+      "p25": 1298.2,
+      "p75": 1578.8,
       "min": 1000,
-      "max": 1788
+      "max": 1791
      },
      "bandCounts": [
       0,
@@ -516,12 +822,12 @@ window.DKR_STATS = {
      "rated": 29,
      "unrated": 0,
      "rating": {
-      "mean": 1424.0,
+      "mean": 1425.9,
       "median": 1397.0,
-      "p25": 1298.0,
+      "p25": 1299.0,
       "p75": 1580.0,
       "min": 1000,
-      "max": 1788
+      "max": 1791
      },
      "bandCounts": [
       0,
@@ -548,12 +854,12 @@ window.DKR_STATS = {
      "rated": 9,
      "unrated": 0,
      "rating": {
-      "mean": 1408.6,
-      "median": 1372.0,
+      "mean": 1412.0,
+      "median": 1371.0,
       "p25": 1298.0,
       "p75": 1458.0,
-      "min": 1202,
-      "max": 1721
+      "min": 1203,
+      "max": 1722
      },
      "bandCounts": [
       0,
@@ -580,26 +886,26 @@ window.DKR_STATS = {
      "rated": 141,
      "unrated": 0,
      "rating": {
-      "mean": 1315.9,
-      "median": 1311.0,
-      "p25": 1176.0,
-      "p75": 1467.0,
+      "mean": 1319.3,
+      "median": 1308.0,
+      "p25": 1179.0,
+      "p75": 1469.0,
       "min": 1000,
-      "max": 1818
+      "max": 1814
      },
      "bandCounts": [
       0,
       0,
-      42,
-      48,
+      40,
+      50,
       36,
       15
      ],
      "bands": [
       0.0,
       0.0,
-      29.8,
-      34.0,
+      28.4,
+      35.5,
       25.5,
       10.6
      ]
@@ -612,26 +918,26 @@ window.DKR_STATS = {
      "rated": 100,
      "unrated": 0,
      "rating": {
-      "mean": 1332.2,
-      "median": 1340.5,
+      "mean": 1335.1,
+      "median": 1332.5,
       "p25": 1179.8,
-      "p75": 1472.5,
+      "p75": 1481.0,
       "min": 1000,
-      "max": 1818
+      "max": 1814
      },
      "bandCounts": [
       0,
       0,
-      28,
-      32,
+      27,
+      33,
       27,
       13
      ],
      "bands": [
       0.0,
       0.0,
-      28.0,
-      32.0,
+      27.0,
+      33.0,
       27.0,
       13.0
      ]
@@ -644,7 +950,7 @@ window.DKR_STATS = {
      "rated": 41,
      "unrated": 0,
      "rating": {
-      "mean": 1276.3,
+      "mean": 1280.7,
       "median": 1298.0,
       "p25": 1152.0,
       "p75": 1408.0,
@@ -654,16 +960,16 @@ window.DKR_STATS = {
      "bandCounts": [
       0,
       0,
-      14,
-      16,
+      13,
+      17,
       9,
       2
      ],
      "bands": [
       0.0,
       0.0,
-      34.1,
-      39.0,
+      31.7,
+      41.5,
       22.0,
       4.9
      ]
@@ -676,26 +982,26 @@ window.DKR_STATS = {
      "rated": 24,
      "unrated": 0,
      "rating": {
-      "mean": 1137.0,
+      "mean": 1145.1,
       "median": 1074.5,
       "p25": 1001.8,
-      "p75": 1204.2,
+      "p75": 1255.8,
       "min": 1000,
       "max": 1535
      },
      "bandCounts": [
       0,
       0,
-      18,
-      4,
+      16,
+      6,
       2,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      75.0,
-      16.7,
+      66.7,
+      25.0,
       8.3,
       0.0
      ]
@@ -708,26 +1014,26 @@ window.DKR_STATS = {
      "rated": 14,
      "unrated": 0,
      "rating": {
-      "mean": 1178.1,
-      "median": 1129.0,
+      "mean": 1182.9,
+      "median": 1137.0,
       "p25": 1041.2,
-      "p75": 1280.8,
+      "p75": 1286.8,
       "min": 1000,
       "max": 1535
      },
      "bandCounts": [
       0,
       0,
-      9,
-      3,
+      8,
+      4,
       2,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      64.3,
-      21.4,
+      57.1,
+      28.6,
       14.3,
       0.0
      ]
@@ -740,26 +1046,26 @@ window.DKR_STATS = {
      "rated": 10,
      "unrated": 0,
      "rating": {
-      "mean": 1079.3,
+      "mean": 1092.3,
       "median": 1016.5,
       "p25": 1000.0,
-      "p75": 1138.8,
+      "p75": 1167.2,
       "min": 1000,
       "max": 1319
      },
      "bandCounts": [
       0,
       0,
-      9,
-      1,
+      8,
+      2,
       0,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      90.0,
-      10.0,
+      80.0,
+      20.0,
       0.0,
       0.0
      ]
@@ -772,12 +1078,12 @@ window.DKR_STATS = {
      "rated": 41,
      "unrated": 0,
      "rating": {
-      "mean": 1287.7,
+      "mean": 1290.4,
       "median": 1308.0,
       "p25": 1179.0,
-      "p75": 1397.0,
+      "p75": 1399.0,
       "min": 1000,
-      "max": 1775
+      "max": 1776
      },
      "bandCounts": [
       0,
@@ -804,12 +1110,12 @@ window.DKR_STATS = {
      "rated": 28,
      "unrated": 0,
      "rating": {
-      "mean": 1289.5,
+      "mean": 1292.6,
       "median": 1317.5,
       "p25": 1178.2,
-      "p75": 1400.8,
+      "p75": 1402.5,
       "min": 1000,
-      "max": 1775
+      "max": 1776
      },
      "bandCounts": [
       0,
@@ -836,12 +1142,12 @@ window.DKR_STATS = {
      "rated": 13,
      "unrated": 0,
      "rating": {
-      "mean": 1283.8,
-      "median": 1306.0,
-      "p25": 1185.0,
-      "p75": 1349.0,
+      "mean": 1285.7,
+      "median": 1307.0,
+      "p25": 1186.0,
+      "p75": 1356.0,
       "min": 1060,
-      "max": 1507
+      "max": 1508
      },
      "bandCounts": [
       0,
@@ -868,9 +1174,9 @@ window.DKR_STATS = {
      "rated": 42,
      "unrated": 0,
      "rating": {
-      "mean": 1348.7,
+      "mean": 1351.1,
       "median": 1325.5,
-      "p25": 1214.2,
+      "p25": 1219.2,
       "p75": 1482.8,
       "min": 1000,
       "max": 1787
@@ -900,9 +1206,9 @@ window.DKR_STATS = {
      "rated": 32,
      "unrated": 0,
      "rating": {
-      "mean": 1345.7,
-      "median": 1361.0,
-      "p25": 1199.2,
+      "mean": 1348.8,
+      "median": 1361.5,
+      "p25": 1202.5,
       "p75": 1498.0,
       "min": 1000,
       "max": 1787
@@ -932,7 +1238,7 @@ window.DKR_STATS = {
      "rated": 10,
      "unrated": 0,
      "rating": {
-      "mean": 1358.3,
+      "mean": 1358.5,
       "median": 1308.5,
       "p25": 1266.5,
       "p75": 1464.5,
@@ -964,12 +1270,12 @@ window.DKR_STATS = {
      "rated": 34,
      "unrated": 0,
      "rating": {
-      "mean": 1435.7,
-      "median": 1443.5,
-      "p25": 1309.0,
-      "p75": 1549.0,
+      "mean": 1437.9,
+      "median": 1443.0,
+      "p25": 1302.8,
+      "p75": 1558.0,
       "min": 1000,
-      "max": 1818
+      "max": 1814
      },
      "bandCounts": [
       0,
@@ -996,12 +1302,12 @@ window.DKR_STATS = {
      "rated": 26,
      "unrated": 0,
      "rating": {
-      "mean": 1444.4,
-      "median": 1452.5,
-      "p25": 1314.0,
-      "p75": 1575.0,
+      "mean": 1446.2,
+      "median": 1462.0,
+      "p25": 1302.8,
+      "p75": 1576.5,
       "min": 1000,
-      "max": 1818
+      "max": 1814
      },
      "bandCounts": [
       0,
@@ -1028,12 +1334,12 @@ window.DKR_STATS = {
      "rated": 8,
      "unrated": 0,
      "rating": {
-      "mean": 1407.6,
-      "median": 1396.0,
-      "p25": 1306.5,
-      "p75": 1489.0,
+      "mean": 1410.8,
+      "median": 1396.5,
+      "p25": 1306.8,
+      "p75": 1509.5,
       "min": 1241,
-      "max": 1654
+      "max": 1647
      },
      "bandCounts": [
       0,
@@ -1060,12 +1366,12 @@ window.DKR_STATS = {
      "rated": 188,
      "unrated": 0,
      "rating": {
-      "mean": 1260.5,
+      "mean": 1260.7,
       "median": 1233.5,
       "p25": 1056.0,
-      "p75": 1405.5,
+      "p75": 1406.2,
       "min": 1000,
-      "max": 1882
+      "max": 1885
      },
      "bandCounts": [
       0,
@@ -1092,12 +1398,12 @@ window.DKR_STATS = {
      "rated": 132,
      "unrated": 0,
      "rating": {
-      "mean": 1286.5,
+      "mean": 1286.8,
       "median": 1270.5,
-      "p25": 1093.2,
-      "p75": 1436.0,
+      "p25": 1094.0,
+      "p75": 1436.8,
       "min": 1000,
-      "max": 1882
+      "max": 1885
      },
      "bandCounts": [
       0,
@@ -1125,8 +1431,8 @@ window.DKR_STATS = {
      "unrated": 0,
      "rating": {
       "mean": 1199.2,
-      "median": 1182.5,
-      "p25": 1025.2,
+      "median": 1183.0,
+      "p25": 1025.0,
       "p75": 1344.0,
       "min": 1000,
       "max": 1592
@@ -1161,7 +1467,7 @@ window.DKR_STATS = {
       "p25": 1000.0,
       "p75": 1234.0,
       "min": 1000,
-      "max": 1458
+      "max": 1457
      },
      "bandCounts": [
       0,
@@ -1193,7 +1499,7 @@ window.DKR_STATS = {
       "p25": 1000.0,
       "p75": 1282.0,
       "min": 1000,
-      "max": 1458
+      "max": 1457
      },
      "bandCounts": [
       0,
@@ -1252,12 +1558,12 @@ window.DKR_STATS = {
      "rated": 61,
      "unrated": 0,
      "rating": {
-      "mean": 1216.2,
+      "mean": 1216.4,
       "median": 1178.0,
       "p25": 1021.0,
       "p75": 1367.0,
       "min": 1000,
-      "max": 1882
+      "max": 1885
      },
      "bandCounts": [
       0,
@@ -1284,12 +1590,12 @@ window.DKR_STATS = {
      "rated": 44,
      "unrated": 0,
      "rating": {
-      "mean": 1243.5,
+      "mean": 1243.8,
       "median": 1205.5,
       "p25": 1033.2,
       "p75": 1380.2,
       "min": 1000,
-      "max": 1882
+      "max": 1885
      },
      "bandCounts": [
       0,
@@ -1348,7 +1654,7 @@ window.DKR_STATS = {
      "rated": 61,
      "unrated": 0,
      "rating": {
-      "mean": 1286.7,
+      "mean": 1286.8,
       "median": 1271.0,
       "p25": 1112.0,
       "p75": 1447.0,
@@ -1380,7 +1686,7 @@ window.DKR_STATS = {
      "rated": 45,
      "unrated": 0,
      "rating": {
-      "mean": 1296.9,
+      "mean": 1297.0,
       "median": 1271.0,
       "p25": 1121.0,
       "p75": 1504.0,
@@ -1412,9 +1718,9 @@ window.DKR_STATS = {
      "rated": 16,
      "unrated": 0,
      "rating": {
-      "mean": 1257.9,
+      "mean": 1258.1,
       "median": 1281.5,
-      "p25": 1100.0,
+      "p25": 1100.2,
       "p75": 1432.8,
       "min": 1000,
       "max": 1512
@@ -1444,10 +1750,10 @@ window.DKR_STATS = {
      "rated": 29,
      "unrated": 0,
      "rating": {
-      "mean": 1461.8,
+      "mean": 1462.7,
       "median": 1424.0,
       "p25": 1311.0,
-      "p75": 1632.0,
+      "p75": 1633.0,
       "min": 1056,
       "max": 1841
      },
@@ -1476,10 +1782,10 @@ window.DKR_STATS = {
      "rated": 20,
      "unrated": 0,
      "rating": {
-      "mean": 1506.7,
-      "median": 1508.0,
-      "p25": 1318.5,
-      "p75": 1730.8,
+      "mean": 1507.8,
+      "median": 1509.5,
+      "p25": 1319.2,
+      "p75": 1733.2,
       "min": 1056,
       "max": 1841
      },
@@ -1508,10 +1814,10 @@ window.DKR_STATS = {
      "rated": 9,
      "unrated": 0,
      "rating": {
-      "mean": 1362.1,
+      "mean": 1362.3,
       "median": 1357.0,
       "p25": 1311.0,
-      "p75": 1444.0,
+      "p75": 1445.0,
       "min": 1082,
       "max": 1592
      },
@@ -1540,10 +1846,10 @@ window.DKR_STATS = {
      "rated": 136,
      "unrated": 0,
      "rating": {
-      "mean": 1299.2,
+      "mean": 1299.3,
       "median": 1281.5,
       "p25": 1139.5,
-      "p75": 1414.5,
+      "p75": 1415.5,
       "min": 1000,
       "max": 2003
      },
@@ -1572,7 +1878,7 @@ window.DKR_STATS = {
      "rated": 88,
      "unrated": 0,
      "rating": {
-      "mean": 1325.2,
+      "mean": 1325.4,
       "median": 1335.0,
       "p25": 1153.0,
       "p75": 1445.5,
@@ -1609,7 +1915,7 @@ window.DKR_STATS = {
       "p25": 1133.5,
       "p75": 1365.0,
       "min": 1000,
-      "max": 1704
+      "max": 1705
      },
      "bandCounts": [
       0,
@@ -1700,9 +2006,9 @@ window.DKR_STATS = {
      "rated": 5,
      "unrated": 0,
      "rating": {
-      "mean": 1164.0,
+      "mean": 1163.8,
       "median": 1135.0,
-      "p25": 1104.0,
+      "p25": 1103.0,
       "p75": 1220.0,
       "min": 1000,
       "max": 1361
@@ -1737,7 +2043,7 @@ window.DKR_STATS = {
       "p25": 1030.2,
       "p75": 1302.2,
       "min": 1000,
-      "max": 1585
+      "max": 1586
      },
      "bandCounts": [
       0,
@@ -1764,12 +2070,12 @@ window.DKR_STATS = {
      "rated": 27,
      "unrated": 0,
      "rating": {
-      "mean": 1220.7,
+      "mean": 1220.8,
       "median": 1245.0,
       "p25": 1011.5,
-      "p75": 1362.5,
+      "p75": 1363.0,
       "min": 1000,
-      "max": 1585
+      "max": 1586
      },
      "bandCounts": [
       0,
@@ -1796,10 +2102,10 @@ window.DKR_STATS = {
      "rated": 19,
      "unrated": 0,
      "rating": {
-      "mean": 1152.5,
+      "mean": 1152.3,
       "median": 1178.0,
       "p25": 1050.0,
-      "p75": 1216.0,
+      "p75": 1215.0,
       "min": 1000,
       "max": 1391
      },
@@ -1860,7 +2166,7 @@ window.DKR_STATS = {
      "rated": 28,
      "unrated": 0,
      "rating": {
-      "mean": 1371.4,
+      "mean": 1371.5,
       "median": 1391.0,
       "p25": 1265.0,
       "p75": 1468.8,
@@ -1897,7 +2203,7 @@ window.DKR_STATS = {
       "p25": 1216.0,
       "p75": 1508.0,
       "min": 1069,
-      "max": 1559
+      "max": 1560
      },
      "bandCounts": [
       0,
@@ -1924,7 +2230,7 @@ window.DKR_STATS = {
      "rated": 31,
      "unrated": 0,
      "rating": {
-      "mean": 1449.6,
+      "mean": 1450.0,
       "median": 1377.0,
       "p25": 1281.5,
       "p75": 1649.0,
@@ -1956,10 +2262,10 @@ window.DKR_STATS = {
      "rated": 20,
      "unrated": 0,
      "rating": {
-      "mean": 1516.1,
+      "mean": 1516.7,
       "median": 1434.5,
-      "p25": 1353.2,
-      "p75": 1696.0,
+      "p25": 1357.0,
+      "p75": 1696.5,
       "min": 1076,
       "max": 1907
      },
@@ -1988,12 +2294,12 @@ window.DKR_STATS = {
      "rated": 11,
      "unrated": 0,
      "rating": {
-      "mean": 1328.6,
+      "mean": 1328.7,
       "median": 1280.0,
       "p25": 1255.0,
       "p75": 1416.5,
       "min": 1018,
-      "max": 1704
+      "max": 1705
      },
      "bandCounts": [
       0,
@@ -2016,126 +2322,126 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "all",
      "gender": "all",
-     "participants": 101,
-     "rated": 96,
-     "unrated": 5,
+     "participants": 151,
+     "rated": 144,
+     "unrated": 7,
      "rating": {
-      "mean": 1273.2,
-      "median": 1230.5,
+      "mean": 1257.6,
+      "median": 1230.0,
       "p25": 1098.5,
-      "p75": 1420.2,
+      "p75": 1394.2,
       "min": 1000,
       "max": 1905
      },
      "bandCounts": [
-      5,
+      7,
       0,
-      45,
-      24,
-      20,
+      66,
+      43,
+      28,
       7
      ],
      "bands": [
-      5.0,
+      4.6,
       0.0,
-      44.6,
-      23.8,
-      19.8,
-      6.9
+      43.7,
+      28.5,
+      18.5,
+      4.6
      ]
     },
     {
      "year": 2027,
      "category": "all",
      "gender": "m",
-     "participants": 72,
-     "rated": 68,
-     "unrated": 4,
+     "participants": 103,
+     "rated": 97,
+     "unrated": 6,
      "rating": {
-      "mean": 1284.5,
-      "median": 1220.0,
-      "p25": 1105.2,
-      "p75": 1458.2,
+      "mean": 1278.1,
+      "median": 1249.0,
+      "p25": 1108.0,
+      "p75": 1419.0,
       "min": 1000,
       "max": 1905
      },
      "bandCounts": [
-      4,
+      6,
       0,
-      33,
-      15,
-      14,
+      44,
+      27,
+      20,
       6
      ],
      "bands": [
-      5.6,
+      5.8,
       0.0,
-      45.8,
-      20.8,
+      42.7,
+      26.2,
       19.4,
-      8.3
+      5.8
      ]
     },
     {
      "year": 2027,
      "category": "all",
      "gender": "f",
-     "participants": 29,
-     "rated": 28,
+     "participants": 48,
+     "rated": 47,
      "unrated": 1,
      "rating": {
-      "mean": 1245.7,
-      "median": 1239.0,
-      "p25": 1080.5,
-      "p75": 1377.8,
+      "mean": 1215.5,
+      "median": 1218.0,
+      "p25": 1065.5,
+      "p75": 1323.5,
       "min": 1000,
       "max": 1665
      },
      "bandCounts": [
       1,
       0,
-      12,
-      9,
-      6,
+      22,
+      16,
+      8,
       1
      ],
      "bands": [
-      3.4,
+      2.1,
       0.0,
-      41.4,
-      31.0,
-      20.7,
-      3.4
+      45.8,
+      33.3,
+      16.7,
+      2.1
      ]
     },
     {
      "year": 2027,
      "category": "u9",
      "gender": "all",
-     "participants": 17,
-     "rated": 15,
-     "unrated": 2,
+     "participants": 22,
+     "rated": 19,
+     "unrated": 3,
      "rating": {
-      "mean": 1160.3,
+      "mean": 1156.6,
       "median": 1133.0,
-      "p25": 1093.5,
+      "p25": 1087.0,
       "p75": 1212.0,
-      "min": 1001,
+      "min": 1000,
       "max": 1367
      },
      "bandCounts": [
-      2,
+      3,
       0,
-      10,
-      5,
+      13,
+      6,
       0,
       0
      ],
      "bands": [
-      11.8,
+      13.6,
       0.0,
-      58.8,
-      29.4,
+      59.1,
+      27.3,
       0.0,
       0.0
      ]
@@ -2144,30 +2450,30 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u9",
      "gender": "m",
-     "participants": 11,
-     "rated": 10,
-     "unrated": 1,
+     "participants": 14,
+     "rated": 12,
+     "unrated": 2,
      "rating": {
-      "mean": 1145.8,
+      "mean": 1158.2,
       "median": 1133.0,
-      "p25": 1112.5,
-      "p75": 1149.5,
+      "p25": 1103.8,
+      "p75": 1167.8,
       "min": 1031,
-      "max": 1341
+      "max": 1346
      },
      "bandCounts": [
-      1,
-      0,
-      8,
       2,
+      0,
+      9,
+      3,
       0,
       0
      ],
      "bands": [
-      9.1,
+      14.3,
       0.0,
-      72.7,
-      18.2,
+      64.3,
+      21.4,
       0.0,
       0.0
      ]
@@ -2176,30 +2482,30 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u9",
      "gender": "f",
-     "participants": 6,
-     "rated": 5,
+     "participants": 8,
+     "rated": 7,
      "unrated": 1,
      "rating": {
-      "mean": 1189.4,
-      "median": 1212.0,
-      "p25": 1067.0,
-      "p75": 1300.0,
-      "min": 1001,
+      "mean": 1154.0,
+      "median": 1131.0,
+      "p25": 1034.0,
+      "p75": 1256.0,
+      "min": 1000,
       "max": 1367
      },
      "bandCounts": [
       1,
       0,
-      2,
+      4,
       3,
       0,
       0
      ],
      "bands": [
-      16.7,
+      12.5,
       0.0,
-      33.3,
       50.0,
+      37.5,
       0.0,
       0.0
      ]
@@ -2208,14 +2514,46 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u11",
      "gender": "all",
-     "participants": 21,
-     "rated": 20,
+     "participants": 35,
+     "rated": 34,
      "unrated": 1,
      "rating": {
-      "mean": 1211.1,
-      "median": 1135.0,
-      "p25": 1053.8,
-      "p75": 1390.8,
+      "mean": 1208.7,
+      "median": 1165.0,
+      "p25": 1071.8,
+      "p75": 1370.8,
+      "min": 1000,
+      "max": 1640
+     },
+     "bandCounts": [
+      1,
+      0,
+      19,
+      9,
+      5,
+      1
+     ],
+     "bands": [
+      2.9,
+      0.0,
+      54.3,
+      25.7,
+      14.3,
+      2.9
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u11",
+     "gender": "m",
+     "participants": 24,
+     "rated": 23,
+     "unrated": 1,
+     "rating": {
+      "mean": 1227.9,
+      "median": 1168.0,
+      "p25": 1082.5,
+      "p75": 1379.5,
       "min": 1002,
       "max": 1640
      },
@@ -2223,80 +2561,48 @@ window.DKR_STATS = {
       1,
       0,
       13,
-      2,
-      4,
-      1
-     ],
-     "bands": [
-      4.8,
-      0.0,
-      61.9,
-      9.5,
-      19.0,
-      4.8
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u11",
-     "gender": "m",
-     "participants": 17,
-     "rated": 16,
-     "unrated": 1,
-     "rating": {
-      "mean": 1223.4,
-      "median": 1160.5,
-      "p25": 1053.8,
-      "p75": 1394.0,
-      "min": 1002,
-      "max": 1640
-     },
-     "bandCounts": [
-      1,
-      0,
-      10,
-      2,
+      6,
       3,
       1
      ],
      "bands": [
-      5.9,
+      4.2,
       0.0,
-      58.8,
-      11.8,
-      17.6,
-      5.9
+      54.2,
+      25.0,
+      12.5,
+      4.2
      ]
     },
     {
      "year": 2027,
      "category": "u11",
      "gender": "f",
-     "participants": 4,
-     "rated": 4,
+     "participants": 11,
+     "rated": 11,
      "unrated": 0,
      "rating": {
-      "mean": 1162.0,
-      "median": 1114.5,
-      "p25": 1086.0,
-      "p75": 1190.5,
-      "min": 1008,
-      "max": 1411
+      "mean": 1168.7,
+      "median": 1117.0,
+      "p25": 1046.5,
+      "p75": 1233.5,
+      "min": 1000,
+      "max": 1428
      },
      "bandCounts": [
       0,
       0,
+      6,
       3,
-      0,
-      1,
+      2,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      75.0,
-      0.0,
-      25.0,
+      54.5,
+      27.3,
+      18.2,
       0.0
      ]
     },
@@ -2304,63 +2610,63 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u13",
      "gender": "all",
-     "participants": 36,
-     "rated": 35,
-     "unrated": 1,
+     "participants": 53,
+     "rated": 51,
+     "unrated": 2,
      "rating": {
-      "mean": 1245.7,
-      "median": 1228.0,
-      "p25": 1085.0,
-      "p75": 1354.5,
+      "mean": 1229.4,
+      "median": 1218.0,
+      "p25": 1070.0,
+      "p75": 1333.5,
       "min": 1000,
       "max": 1665
      },
      "bandCounts": [
-      1,
+      2,
       0,
-      17,
-      10,
-      7,
+      25,
+      16,
+      9,
       1
      ],
      "bands": [
-      2.8,
+      3.8,
       0.0,
       47.2,
-      27.8,
-      19.4,
-      2.8
+      30.2,
+      17.0,
+      1.9
      ]
     },
     {
      "year": 2027,
      "category": "u13",
      "gender": "m",
-     "participants": 24,
-     "rated": 23,
-     "unrated": 1,
+     "participants": 35,
+     "rated": 33,
+     "unrated": 2,
      "rating": {
-      "mean": 1254.2,
+      "mean": 1240.0,
       "median": 1243.0,
-      "p25": 1132.5,
-      "p75": 1354.5,
+      "p25": 1085.0,
+      "p75": 1377.0,
       "min": 1000,
       "max": 1571
      },
      "bandCounts": [
-      1,
+      2,
       0,
-      10,
-      8,
-      5,
+      15,
+      11,
+      7,
       0
      ],
      "bands": [
-      4.2,
+      5.7,
       0.0,
-      41.7,
-      33.3,
-      20.8,
+      42.9,
+      31.4,
+      20.0,
       0.0
      ]
     },
@@ -2368,45 +2674,77 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u13",
      "gender": "f",
-     "participants": 12,
-     "rated": 12,
+     "participants": 18,
+     "rated": 18,
      "unrated": 0,
      "rating": {
-      "mean": 1229.6,
+      "mean": 1210.0,
       "median": 1160.5,
-      "p25": 1049.8,
-      "p75": 1363.5,
+      "p25": 1042.2,
+      "p75": 1306.0,
       "min": 1000,
       "max": 1665
      },
      "bandCounts": [
       0,
       0,
-      7,
-      2,
+      10,
+      5,
       2,
       1
      ],
      "bands": [
       0.0,
       0.0,
-      58.3,
-      16.7,
-      16.7,
-      8.3
+      55.6,
+      27.8,
+      11.1,
+      5.6
      ]
     },
     {
      "year": 2027,
      "category": "u15",
      "gender": "all",
-     "participants": 27,
-     "rated": 26,
+     "participants": 41,
+     "rated": 40,
      "unrated": 1,
      "rating": {
-      "mean": 1422.9,
-      "median": 1414.5,
-      "p25": 1259.0,
+      "mean": 1383.2,
+      "median": 1387.5,
+      "p25": 1225.5,
+      "p75": 1516.0,
+      "min": 1000,
+      "max": 1905
+     },
+     "bandCounts": [
+      1,
+      0,
+      9,
+      12,
+      14,
+      5
+     ],
+     "bands": [
+      2.4,
+      0.0,
+      22.0,
+      29.3,
+      34.1,
+      12.2
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u15",
+     "gender": "m",
+     "participants": 30,
+     "rated": 29,
+     "unrated": 1,
+     "rating": {
+      "mean": 1410.8,
+      "median": 1419.0,
+      "p25": 1203.0,
       "p75": 1578.0,
       "min": 1000,
       "max": 1905
@@ -2414,81 +2752,49 @@ window.DKR_STATS = {
      "bandCounts": [
       1,
       0,
-      5,
       7,
-      9,
+      7,
+      10,
       5
      ],
      "bands": [
-      3.7,
+      3.3,
       0.0,
-      18.5,
-      25.9,
+      23.3,
+      23.3,
       33.3,
-      18.5
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u15",
-     "gender": "m",
-     "participants": 20,
-     "rated": 19,
-     "unrated": 1,
-     "rating": {
-      "mean": 1445.6,
-      "median": 1488.0,
-      "p25": 1246.5,
-      "p75": 1607.0,
-      "min": 1000,
-      "max": 1905
-     },
-     "bandCounts": [
-      1,
-      0,
-      5,
-      3,
-      6,
-      5
-     ],
-     "bands": [
-      5.0,
-      0.0,
-      25.0,
-      15.0,
-      30.0,
-      25.0
+      16.7
      ]
     },
     {
      "year": 2027,
      "category": "u15",
      "gender": "f",
-     "participants": 7,
-     "rated": 7,
+     "participants": 11,
+     "rated": 11,
      "unrated": 0,
      "rating": {
-      "mean": 1361.4,
-      "median": 1355.0,
-      "p25": 1272.0,
+      "mean": 1310.5,
+      "median": 1299.0,
+      "p25": 1239.5,
       "p75": 1435.0,
-      "min": 1233,
+      "min": 1000,
       "max": 1528
      },
      "bandCounts": [
       0,
       0,
-      0,
+      2,
+      5,
       4,
-      3,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      0.0,
-      57.1,
-      42.9,
+      18.2,
+      45.5,
+      36.4,
       0.0
      ]
     }
@@ -2509,35 +2815,35 @@ window.DKR_STATS = {
         141,
         188,
         136,
-        101
+        151
        ],
        "u9": [
         28,
         24,
         37,
         18,
-        17
+        22
        ],
        "u11": [
         42,
         41,
         61,
         46,
-        21
+        35
        ],
        "u13": [
         32,
         42,
         61,
         41,
-        36
+        53
        ],
        "u15": [
         38,
         34,
         29,
         31,
-        27
+        41
        ]
       },
       "m": {
@@ -2546,35 +2852,35 @@ window.DKR_STATS = {
         100,
         132,
         88,
-        72
+        103
        ],
        "u9": [
         19,
         14,
         23,
         13,
-        11
+        14
        ],
        "u11": [
         30,
         28,
         44,
         27,
-        17
+        24
        ],
        "u13": [
         18,
         32,
         45,
         28,
-        24
+        35
        ],
        "u15": [
         29,
         26,
         20,
         20,
-        20
+        30
        ]
       },
       "f": {
@@ -2583,35 +2889,35 @@ window.DKR_STATS = {
         41,
         56,
         48,
-        29
+        48
        ],
        "u9": [
         9,
         10,
         14,
         5,
-        6
+        8
        ],
        "u11": [
         12,
         13,
         17,
         19,
-        4
+        11
        ],
        "u13": [
         14,
         10,
         16,
         13,
-        12
+        18
        ],
        "u15": [
         9,
         8,
         9,
         11,
-        7
+        11
        ]
       }
      }
@@ -2628,10 +2934,10 @@ window.DKR_STATS = {
       "all": {
        "all": [
         1255.0,
-        1311.0,
+        1308.0,
         1233.5,
         1281.5,
-        1230.5
+        1230.0
        ],
        "u9": [
         1021.0,
@@ -2641,99 +2947,99 @@ window.DKR_STATS = {
         1133.0
        ],
        "u11": [
-        1208.5,
+        1209.0,
         1308.0,
         1178.0,
         1184.5,
-        1135.0
+        1165.0
        ],
        "u13": [
-        1348.5,
+        1349.0,
         1325.5,
         1271.0,
         1388.0,
-        1228.0
+        1218.0
        ],
        "u15": [
         1393.5,
-        1443.5,
+        1443.0,
         1424.0,
         1377.0,
-        1414.5
+        1387.5
        ]
       },
       "m": {
        "all": [
-        1274.5,
-        1340.5,
+        1275.0,
+        1332.5,
         1270.5,
         1335.0,
-        1220.0
+        1249.0
        ],
        "u9": [
-        1052.0,
-        1129.0,
+        1053.0,
+        1137.0,
         1133.0,
         1157.0,
         1133.0
        ],
        "u11": [
-        1215.5,
+        1216.0,
         1317.5,
         1205.5,
         1245.0,
-        1160.5
+        1168.0
        ],
        "u13": [
-        1481.5,
-        1361.0,
+        1464.0,
+        1361.5,
         1271.0,
         1391.0,
         1243.0
        ],
        "u15": [
         1397.0,
-        1452.5,
-        1508.0,
+        1462.0,
+        1509.5,
         1434.5,
-        1488.0
+        1419.0
        ]
       },
       "f": {
        "all": [
         1241.5,
         1298.0,
-        1182.5,
+        1183.0,
         1225.5,
-        1239.0
+        1218.0
        ],
        "u9": [
         1000.0,
         1016.5,
         1049.5,
         1135.0,
-        1212.0
+        1131.0
        ],
        "u11": [
         1206.0,
-        1306.0,
+        1307.0,
         1127.0,
         1178.0,
-        1114.5
+        1117.0
        ],
        "u13": [
-        1332.0,
+        1341.0,
         1308.5,
         1281.5,
         1378.0,
         1160.5
        ],
        "u15": [
-        1372.0,
-        1396.0,
+        1371.0,
+        1396.5,
         1357.0,
         1280.0,
-        1355.0
+        1299.0
        ]
       }
      }
@@ -2749,113 +3055,113 @@ window.DKR_STATS = {
      "series": {
       "all": {
        "all": [
-        1274.2,
-        1315.9,
-        1260.5,
-        1299.2,
-        1273.2
+        1274.6,
+        1319.3,
+        1260.7,
+        1299.3,
+        1257.6
        ],
        "u9": [
-        1088.0,
-        1137.0,
+        1088.1,
+        1145.1,
         1132.6,
         1153.2,
-        1160.3
+        1156.6
        ],
        "u11": [
-        1205.0,
-        1287.7,
-        1216.2,
+        1205.2,
+        1290.4,
+        1216.4,
         1192.5,
-        1211.1
+        1208.7
        ],
        "u13": [
-        1354.3,
-        1348.7,
-        1286.7,
+        1353.1,
+        1351.1,
+        1286.8,
         1369.4,
-        1245.7
+        1229.4
        ],
        "u15": [
-        1420.3,
-        1435.7,
-        1461.8,
-        1449.6,
-        1422.9
+        1422.6,
+        1437.9,
+        1462.7,
+        1450.0,
+        1383.2
        ]
       },
       "m": {
        "all": [
         1289.9,
-        1332.2,
-        1286.5,
-        1325.2,
-        1284.5
+        1335.1,
+        1286.8,
+        1325.4,
+        1278.1
        ],
        "u9": [
-        1102.5,
-        1178.1,
+        1102.6,
+        1182.9,
         1157.0,
         1149.1,
-        1145.8
+        1158.2
        ],
        "u11": [
-        1214.2,
-        1289.5,
-        1243.5,
-        1220.7,
-        1223.4
+        1214.5,
+        1292.6,
+        1243.8,
+        1220.8,
+        1227.9
        ],
        "u13": [
-        1397.7,
-        1345.7,
-        1296.9,
-        1371.4,
-        1254.2
+        1394.4,
+        1348.8,
+        1297.0,
+        1371.5,
+        1240.0
        ],
        "u15": [
-        1424.0,
-        1444.4,
-        1506.7,
-        1516.1,
-        1445.6
+        1425.9,
+        1446.2,
+        1507.8,
+        1516.7,
+        1410.8
        ]
       },
       "f": {
        "all": [
-        1239.9,
-        1276.3,
+        1241.1,
+        1280.7,
         1199.2,
         1251.6,
-        1245.7
+        1215.5
        ],
        "u9": [
         1057.4,
-        1079.3,
+        1092.3,
         1092.5,
-        1164.0,
-        1189.4
+        1163.8,
+        1154.0
        ],
        "u11": [
-        1181.9,
-        1283.8,
+        1182.0,
+        1285.7,
         1145.5,
-        1152.5,
-        1162.0
+        1152.3,
+        1168.7
        ],
        "u13": [
-        1298.6,
-        1358.3,
-        1257.9,
+        1300.0,
+        1358.5,
+        1258.1,
         1365.1,
-        1229.6
+        1210.0
        ],
        "u15": [
-        1408.6,
-        1407.6,
-        1362.1,
-        1328.6,
-        1361.4
+        1412.0,
+        1410.8,
+        1362.3,
+        1328.7,
+        1310.5
        ]
       }
      }
@@ -2871,8 +3177,8 @@ window.DKR_STATS = {
      "series": {
       "all": {
        "all": [
-        1105.5,
-        1176.0,
+        1104.8,
+        1179.0,
         1056.0,
         1139.5,
         1098.5
@@ -2882,102 +3188,102 @@ window.DKR_STATS = {
         1001.8,
         1000.0,
         1000.0,
-        1093.5
+        1087.0
        ],
        "u11": [
-        1100.8,
+        1100.5,
         1179.0,
         1021.0,
         1030.2,
-        1053.8
+        1071.8
        ],
        "u13": [
         1276.0,
-        1214.2,
+        1219.2,
         1112.0,
         1232.0,
-        1085.0
+        1070.0
        ],
        "u15": [
-        1298.0,
-        1309.0,
+        1298.2,
+        1302.8,
         1311.0,
         1281.5,
-        1259.0
+        1225.5
        ]
       },
       "m": {
        "all": [
-        1105.5,
+        1104.8,
         1179.8,
-        1093.2,
+        1094.0,
         1153.0,
-        1105.2
+        1108.0
        ],
        "u9": [
         1000.0,
         1041.2,
         1000.0,
         1000.0,
-        1112.5
+        1103.8
        ],
        "u11": [
-        1100.8,
+        1100.5,
         1178.2,
         1033.2,
         1011.5,
-        1053.8
+        1082.5
        ],
        "u13": [
         1268.0,
-        1199.2,
+        1202.5,
         1121.0,
         1265.0,
-        1132.5
+        1085.0
        ],
        "u15": [
-        1298.0,
-        1314.0,
-        1318.5,
-        1353.2,
-        1246.5
+        1299.0,
+        1302.8,
+        1319.2,
+        1357.0,
+        1203.0
        ]
       },
       "f": {
        "all": [
         1121.0,
         1152.0,
-        1025.2,
+        1025.0,
         1133.5,
-        1080.5
+        1065.5
        ],
        "u9": [
         1000.0,
         1000.0,
         1000.0,
-        1104.0,
-        1067.0
+        1103.0,
+        1034.0
        ],
        "u11": [
         1139.2,
-        1185.0,
+        1186.0,
         1000.0,
         1050.0,
-        1086.0
+        1046.5
        ],
        "u13": [
         1286.2,
         1266.5,
-        1100.0,
+        1100.2,
         1216.0,
-        1049.8
+        1042.2
        ],
        "u15": [
         1298.0,
-        1306.5,
+        1306.8,
         1311.0,
         1255.0,
-        1272.0
+        1239.5
        ]
       }
      }
@@ -2994,110 +3300,110 @@ window.DKR_STATS = {
       "all": {
        "all": [
         1389.2,
-        1467.0,
-        1405.5,
-        1414.5,
-        1420.2
+        1469.0,
+        1406.2,
+        1415.5,
+        1394.2
        ],
        "u9": [
         1155.5,
-        1204.2,
+        1255.8,
         1234.0,
         1227.5,
         1212.0
        ],
        "u11": [
-        1280.2,
-        1397.0,
+        1280.5,
+        1399.0,
         1367.0,
         1302.2,
-        1390.8
+        1370.8
        ],
        "u13": [
-        1497.8,
+        1474.2,
         1482.8,
         1447.0,
         1501.0,
-        1354.5
+        1333.5
        ],
        "u15": [
-        1578.2,
-        1549.0,
-        1632.0,
+        1578.8,
+        1558.0,
+        1633.0,
         1649.0,
-        1578.0
+        1516.0
        ]
       },
       "m": {
        "all": [
-        1429.5,
-        1472.5,
-        1436.0,
+        1430.2,
+        1481.0,
+        1436.8,
         1445.5,
-        1458.2
+        1419.0
        ],
        "u9": [
-        1181.0,
-        1280.8,
+        1180.5,
+        1286.8,
         1282.0,
         1230.0,
-        1149.5
+        1167.8
        ],
        "u11": [
-        1322.2,
-        1400.8,
+        1323.0,
+        1402.5,
         1380.2,
-        1362.5,
-        1394.0
+        1363.0,
+        1379.5
        ],
        "u13": [
-        1536.0,
+        1534.0,
         1498.0,
         1504.0,
         1468.8,
-        1354.5
+        1377.0
        ],
        "u15": [
         1580.0,
-        1575.0,
-        1730.8,
-        1696.0,
-        1607.0
+        1576.5,
+        1733.2,
+        1696.5,
+        1578.0
        ]
       },
       "f": {
        "all": [
-        1346.8,
+        1347.5,
         1408.0,
         1344.0,
         1365.0,
-        1377.8
+        1323.5
        ],
        "u9": [
         1155.0,
-        1138.8,
+        1167.2,
         1175.2,
         1220.0,
-        1300.0
+        1256.0
        ],
        "u11": [
         1244.0,
-        1349.0,
+        1356.0,
         1221.0,
-        1216.0,
-        1190.5
+        1215.0,
+        1233.5
        ],
        "u13": [
         1370.8,
         1464.5,
         1432.8,
         1508.0,
-        1363.5
+        1306.0
        ],
        "u15": [
         1458.0,
-        1489.0,
-        1444.0,
+        1509.5,
+        1445.0,
         1416.5,
         1435.0
        ]
@@ -3126,8 +3432,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         29.8,
-         34.0,
+         28.4,
+         35.5,
          25.5,
          10.6
         ],
@@ -3148,12 +3454,12 @@ window.DKR_STATS = {
          7.4
         ],
         [
-         5.0,
+         4.6,
          0.0,
-         44.6,
-         23.8,
-         19.8,
-         6.9
+         43.7,
+         28.5,
+         18.5,
+         4.6
         ]
        ],
        "u9": [
@@ -3168,8 +3474,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         75.0,
-         16.7,
+         66.7,
+         25.0,
          8.3,
          0.0
         ],
@@ -3190,10 +3496,10 @@ window.DKR_STATS = {
          0.0
         ],
         [
-         11.8,
+         13.6,
          0.0,
-         58.8,
-         29.4,
+         59.1,
+         27.3,
          0.0,
          0.0
         ]
@@ -3232,12 +3538,12 @@ window.DKR_STATS = {
          0.0
         ],
         [
-         4.8,
+         2.9,
          0.0,
-         61.9,
-         9.5,
-         19.0,
-         4.8
+         54.3,
+         25.7,
+         14.3,
+         2.9
         ]
        ],
        "u13": [
@@ -3274,12 +3580,12 @@ window.DKR_STATS = {
          2.4
         ],
         [
-         2.8,
+         3.8,
          0.0,
          47.2,
-         27.8,
-         19.4,
-         2.8
+         30.2,
+         17.0,
+         1.9
         ]
        ],
        "u15": [
@@ -3316,12 +3622,12 @@ window.DKR_STATS = {
          29.0
         ],
         [
-         3.7,
+         2.4,
          0.0,
-         18.5,
-         25.9,
-         33.3,
-         18.5
+         22.0,
+         29.3,
+         34.1,
+         12.2
         ]
        ]
       },
@@ -3338,8 +3644,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         28.0,
-         32.0,
+         27.0,
+         33.0,
          27.0,
          13.0
         ],
@@ -3360,12 +3666,12 @@ window.DKR_STATS = {
          10.2
         ],
         [
-         5.6,
+         5.8,
          0.0,
-         45.8,
-         20.8,
+         42.7,
+         26.2,
          19.4,
-         8.3
+         5.8
         ]
        ],
        "u9": [
@@ -3380,8 +3686,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         64.3,
-         21.4,
+         57.1,
+         28.6,
          14.3,
          0.0
         ],
@@ -3402,10 +3708,10 @@ window.DKR_STATS = {
          0.0
         ],
         [
-         9.1,
+         14.3,
          0.0,
-         72.7,
-         18.2,
+         64.3,
+         21.4,
          0.0,
          0.0
         ]
@@ -3444,12 +3750,12 @@ window.DKR_STATS = {
          0.0
         ],
         [
-         5.9,
+         4.2,
          0.0,
-         58.8,
-         11.8,
-         17.6,
-         5.9
+         54.2,
+         25.0,
+         12.5,
+         4.2
         ]
        ],
        "u13": [
@@ -3486,11 +3792,11 @@ window.DKR_STATS = {
          3.6
         ],
         [
-         4.2,
+         5.7,
          0.0,
-         41.7,
-         33.3,
-         20.8,
+         42.9,
+         31.4,
+         20.0,
          0.0
         ]
        ],
@@ -3528,12 +3834,12 @@ window.DKR_STATS = {
          40.0
         ],
         [
-         5.0,
+         3.3,
          0.0,
-         25.0,
-         15.0,
-         30.0,
-         25.0
+         23.3,
+         23.3,
+         33.3,
+         16.7
         ]
        ]
       },
@@ -3550,8 +3856,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         34.1,
-         39.0,
+         31.7,
+         41.5,
          22.0,
          4.9
         ],
@@ -3572,12 +3878,12 @@ window.DKR_STATS = {
          2.1
         ],
         [
-         3.4,
+         2.1,
          0.0,
-         41.4,
-         31.0,
-         20.7,
-         3.4
+         45.8,
+         33.3,
+         16.7,
+         2.1
         ]
        ],
        "u9": [
@@ -3592,8 +3898,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         90.0,
-         10.0,
+         80.0,
+         20.0,
          0.0,
          0.0
         ],
@@ -3614,10 +3920,10 @@ window.DKR_STATS = {
          0.0
         ],
         [
-         16.7,
+         12.5,
          0.0,
-         33.3,
          50.0,
+         37.5,
          0.0,
          0.0
         ]
@@ -3658,9 +3964,9 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         75.0,
-         0.0,
-         25.0,
+         54.5,
+         27.3,
+         18.2,
          0.0
         ]
        ],
@@ -3700,10 +4006,10 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         58.3,
-         16.7,
-         16.7,
-         8.3
+         55.6,
+         27.8,
+         11.1,
+         5.6
         ]
        ],
        "u15": [
@@ -3742,9 +4048,9 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         0.0,
-         57.1,
-         42.9,
+         18.2,
+         45.5,
+         36.4,
          0.0
         ]
        ]
@@ -3757,15 +4063,15 @@ window.DKR_STATS = {
    "id": "snegurochkaCup",
    "title": "Кубок Снегурочки",
    "place": "Кострома",
-   "source": "ФШР — проведённые турниры 2024–2026; Chess-Results — планируемый 2027 год (заявленные участники)",
+   "source": "ФШР (ratings.ruchess.ru) — проведённые турниры 2024–2026; Chess-Results — планируемый 2027 год (заявленные участники)",
    "notes": [
     "В статистике — классические этапы ДКР «Кубок Снегурочки» в Костроме за 2024–2027 годы.",
-    "Проведённые турниры 2024–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results.",
+    "Проведённые турниры 2024–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results (обновляется по мере регистрации).",
     "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
     "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
-    "В 2027 году участники распределены по полу по столбцу «Гр» стартового списка.",
-    "2027 год — планирующийся турнир: состав участников предварительный.",
-    "За 2022–2023 годы классические турниры серии в стартовых списках Chess-Results не найдены, поэтому статистика начинается с 2024 года."
+    "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+    "2027 год — планирующийся турнир: состав участников предварительный и обновляется по мере регистрации на Chess-Results.",
+    "За 2022–2023 годы классические турниры серии в стартовых списках не найдены, поэтому статистика начинается с 2024 года."
    ],
    "years": [
     2024,
@@ -3776,6 +4082,264 @@ window.DKR_STATS = {
    "preliminaryYears": [
     2027
    ],
+   "tournaments": [
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2024 девочки до 9 лет (2016-2019 гг. рождения)",
+     "id": 163254,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163254"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2024 мальчики до 9 лет (2016-2019 гг. рождения)",
+     "id": 163267,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163267"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2024 девочки до 11 лет (2014-2015 гг. рождения)",
+     "id": 163256,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163256"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2024 мальчики до 11 лет (2014-2015 гг. рождения)",
+     "id": 163269,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163269"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2024 девочки до 13 лет (2012-2013 гг. рождения)",
+     "id": 163257,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163257"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2024 мальчики до 13 лет (2012-2013 гг. рождения)",
+     "id": 163266,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163266"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2024 девушки до 15 лет (2010-2011 гг. рождения)",
+     "id": 163261,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163261"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2024 юноши до 15 лет (2010-2011 гг. рождения)",
+     "id": 163264,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/163264"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2025 девочки до 9 лет",
+     "id": 195976,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195976"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2025 мальчики до 9",
+     "id": 195980,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195980"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2025 девочки до 11",
+     "id": 195977,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195977"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2025 мальчики до 11",
+     "id": 195981,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195981"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2025 девочки до 13",
+     "id": 195978,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195978"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2025 мальчики до 13",
+     "id": 195982,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195982"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2025 девушки до 15",
+     "id": 195979,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195979"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2025 юноши до 15",
+     "id": 195983,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/195983"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2026 мальчики до 9 лет (2018-2021 гг. рождения)",
+     "id": 230865,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230865"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2026 девочки до 9 лет (2018-2021 гг. рождения)",
+     "id": 230873,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230873"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2026 девочки до 11 лет (2016-2017 гг. рождения)",
+     "id": 230874,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230874"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2026 мальчики до 11 лет (2016-2017 гг. рождения)",
+     "id": 230888,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230888"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2026 девочки до 13 лет (2014-2015 гг. рождения)",
+     "id": 230875,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230875"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2026 мальчики до 13 лет (2014-2015 гг. рождения)",
+     "id": 230889,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230889"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2026 девушки до 15 лет (2012-2013 гг. рождения)",
+     "id": 230864,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230864"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2026 юноши до 15 лет (2012-2013 гг. рождения)",
+     "id": 230867,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/230867"
+    },
+    {
+     "year": 2027,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2027 мальчики до 9 лет (2019-2022 гг. рождения)",
+     "id": 1575323,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575323.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u9",
+     "title": "Кубок Снегурочки-2027 девочки до 9 лет (2019-2022 гг. рождения)",
+     "id": 1575332,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575332.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2027 мальчики до 11 лет (2017-2018 гг. рождения)",
+     "id": 1575325,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575325.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u11",
+     "title": "Кубок Снегурочки-2027 девочки до 11 лет (2017-2018 гг. рождения)",
+     "id": 1575334,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575334.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2027 мальчики до 13 лет (2015-2016 гг. рождения)",
+     "id": 1575326,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575326.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u13",
+     "title": "Кубок Снегурочки-2027 девочки до 13 лет (2015-2016 гг. рождения)",
+     "id": 1575337,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575337.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2027 юноши до 15 лет (2013-2014 гг. рождения)",
+     "id": 1575331,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575331.aspx?lan=11&art=0&zeilen=99999"
+    },
+    {
+     "year": 2027,
+     "band": "u15",
+     "title": "Кубок Снегурочки-2027 девушки до 15 лет (2013-2014 гг. рождения)",
+     "id": 1575346,
+     "source": "chess-results",
+     "url": "https://chess-results.com/tnr1575346.aspx?lan=11&art=0&zeilen=99999"
+    }
+   ],
    "facts": [
     {
      "year": 2024,
@@ -3785,9 +4349,9 @@ window.DKR_STATS = {
      "rated": 306,
      "unrated": 0,
      "rating": {
-      "mean": 1357.6,
-      "median": 1354.5,
-      "p25": 1161.5,
+      "mean": 1359.4,
+      "median": 1348.5,
+      "p25": 1161.0,
       "p75": 1514.8,
       "min": 1000,
       "max": 2043
@@ -3795,64 +4359,64 @@ window.DKR_STATS = {
      "bandCounts": [
       0,
       0,
-      91,
-      82,
+      90,
       81,
-      52
+      81,
+      54
      ],
      "bands": [
       0.0,
       0.0,
-      29.7,
-      26.8,
+      29.4,
       26.5,
-      17.0
+      26.5,
+      17.6
      ]
     },
     {
      "year": 2024,
      "category": "all",
      "gender": "m",
-     "participants": 203,
-     "rated": 203,
+     "participants": 201,
+     "rated": 201,
      "unrated": 0,
      "rating": {
-      "mean": 1365.9,
-      "median": 1361.0,
-      "p25": 1164.5,
-      "p75": 1524.0,
+      "mean": 1366.2,
+      "median": 1360.0,
+      "p25": 1158.0,
+      "p75": 1520.0,
       "min": 1000,
       "max": 2043
      },
      "bandCounts": [
       0,
       0,
-      60,
+      59,
       50,
-      54,
+      53,
       39
      ],
      "bands": [
       0.0,
       0.0,
-      29.6,
-      24.6,
-      26.6,
-      19.2
+      29.4,
+      24.9,
+      26.4,
+      19.4
      ]
     },
     {
      "year": 2024,
      "category": "all",
      "gender": "f",
-     "participants": 103,
-     "rated": 103,
+     "participants": 105,
+     "rated": 105,
      "unrated": 0,
      "rating": {
-      "mean": 1341.2,
-      "median": 1325.0,
-      "p25": 1162.0,
-      "p75": 1513.0,
+      "mean": 1346.3,
+      "median": 1340.0,
+      "p25": 1161.0,
+      "p75": 1514.0,
       "min": 1000,
       "max": 2019
      },
@@ -3860,17 +4424,17 @@ window.DKR_STATS = {
       0,
       0,
       31,
-      32,
-      27,
-      13
+      31,
+      28,
+      15
      ],
      "bands": [
       0.0,
       0.0,
-      30.1,
-      31.1,
-      26.2,
-      12.6
+      29.5,
+      29.5,
+      26.7,
+      14.3
      ]
     },
     {
@@ -3881,27 +4445,27 @@ window.DKR_STATS = {
      "rated": 54,
      "unrated": 0,
      "rating": {
-      "mean": 1158.0,
-      "median": 1141.0,
-      "p25": 1005.5,
-      "p75": 1283.5,
+      "mean": 1159.4,
+      "median": 1143.5,
+      "p25": 1023.8,
+      "p75": 1291.2,
       "min": 1000,
-      "max": 1443
+      "max": 1466
      },
      "bandCounts": [
       0,
       0,
       36,
-      14,
-      4,
+      15,
+      3,
       0
      ],
      "bands": [
       0.0,
       0.0,
       66.7,
-      25.9,
-      7.4,
+      27.8,
+      5.6,
       0.0
      ]
     },
@@ -3913,27 +4477,27 @@ window.DKR_STATS = {
      "rated": 42,
      "unrated": 0,
      "rating": {
-      "mean": 1158.3,
-      "median": 1141.0,
-      "p25": 1000.0,
-      "p75": 1297.0,
+      "mean": 1160.5,
+      "median": 1143.5,
+      "p25": 1007.2,
+      "p75": 1298.8,
       "min": 1000,
-      "max": 1443
+      "max": 1466
      },
      "bandCounts": [
       0,
       0,
       28,
-      11,
-      3,
+      12,
+      2,
       0
      ],
      "bands": [
       0.0,
       0.0,
       66.7,
-      26.2,
-      7.1,
+      28.6,
+      4.8,
       0.0
      ]
     },
@@ -3945,12 +4509,12 @@ window.DKR_STATS = {
      "rated": 12,
      "unrated": 0,
      "rating": {
-      "mean": 1157.0,
+      "mean": 1155.7,
       "median": 1149.0,
       "p25": 1061.8,
-      "p75": 1233.2,
+      "p75": 1233.5,
       "min": 1000,
-      "max": 1402
+      "max": 1401
      },
      "bandCounts": [
       0,
@@ -3977,27 +4541,27 @@ window.DKR_STATS = {
      "rated": 93,
      "unrated": 0,
      "rating": {
-      "mean": 1339.3,
-      "median": 1323.0,
+      "mean": 1339.0,
+      "median": 1324.0,
       "p25": 1161.0,
-      "p75": 1480.0,
+      "p75": 1483.0,
       "min": 1000,
-      "max": 1824
+      "max": 1810
      },
      "bandCounts": [
       0,
       0,
       28,
-      29,
-      24,
+      28,
+      25,
       12
      ],
      "bands": [
       0.0,
       0.0,
       30.1,
-      31.2,
-      25.8,
+      30.1,
+      26.9,
       12.9
      ]
     },
@@ -4005,64 +4569,64 @@ window.DKR_STATS = {
      "year": 2024,
      "category": "u11",
      "gender": "m",
-     "participants": 59,
-     "rated": 59,
+     "participants": 58,
+     "rated": 58,
      "unrated": 0,
      "rating": {
-      "mean": 1353.7,
-      "median": 1336.0,
-      "p25": 1155.0,
-      "p75": 1483.5,
+      "mean": 1350.8,
+      "median": 1330.5,
+      "p25": 1153.5,
+      "p75": 1487.2,
       "min": 1000,
-      "max": 1824
+      "max": 1810
      },
      "bandCounts": [
       0,
       0,
       17,
-      18,
+      17,
       14,
       10
      ],
      "bands": [
       0.0,
       0.0,
-      28.8,
-      30.5,
-      23.7,
-      16.9
+      29.3,
+      29.3,
+      24.1,
+      17.2
      ]
     },
     {
      "year": 2024,
      "category": "u11",
      "gender": "f",
-     "participants": 34,
-     "rated": 34,
+     "participants": 35,
+     "rated": 35,
      "unrated": 0,
      "rating": {
-      "mean": 1314.2,
-      "median": 1283.0,
-      "p25": 1171.8,
-      "p75": 1460.5,
+      "mean": 1319.3,
+      "median": 1306.0,
+      "p25": 1169.0,
+      "p75": 1452.0,
       "min": 1000,
-      "max": 1635
+      "max": 1636
      },
      "bandCounts": [
       0,
       0,
       11,
       11,
-      10,
+      11,
       2
      ],
      "bands": [
       0.0,
       0.0,
-      32.4,
-      32.4,
-      29.4,
-      5.9
+      31.4,
+      31.4,
+      31.4,
+      5.7
      ]
     },
     {
@@ -4073,49 +4637,49 @@ window.DKR_STATS = {
      "rated": 97,
      "unrated": 0,
      "rating": {
-      "mean": 1386.2,
-      "median": 1412.0,
-      "p25": 1238.0,
+      "mean": 1390.9,
+      "median": 1415.0,
+      "p25": 1242.0,
       "p75": 1546.0,
       "min": 1000,
-      "max": 1880
+      "max": 1889
      },
      "bandCounts": [
       0,
       0,
-      21,
-      26,
+      20,
+      25,
       33,
-      17
+      19
      ],
      "bands": [
       0.0,
       0.0,
-      21.6,
-      26.8,
+      20.6,
+      25.8,
       34.0,
-      17.5
+      19.6
      ]
     },
     {
      "year": 2024,
      "category": "u13",
      "gender": "m",
-     "participants": 61,
-     "rated": 61,
+     "participants": 60,
+     "rated": 60,
      "unrated": 0,
      "rating": {
-      "mean": 1410.9,
+      "mean": 1411.3,
       "median": 1438.0,
-      "p25": 1279.0,
-      "p75": 1566.0,
+      "p25": 1256.8,
+      "p75": 1561.5,
       "min": 1000,
-      "max": 1880
+      "max": 1889
      },
      "bandCounts": [
       0,
       0,
-      12,
+      11,
       13,
       23,
       13
@@ -4123,24 +4687,24 @@ window.DKR_STATS = {
      "bands": [
       0.0,
       0.0,
-      19.7,
-      21.3,
-      37.7,
-      21.3
+      18.3,
+      21.7,
+      38.3,
+      21.7
      ]
     },
     {
      "year": 2024,
      "category": "u13",
      "gender": "f",
-     "participants": 36,
-     "rated": 36,
+     "participants": 37,
+     "rated": 37,
      "unrated": 0,
      "rating": {
-      "mean": 1344.5,
-      "median": 1339.5,
-      "p25": 1198.2,
-      "p75": 1526.0,
+      "mean": 1357.7,
+      "median": 1340.0,
+      "p25": 1213.0,
+      "p75": 1527.0,
       "min": 1000,
       "max": 1674
      },
@@ -4148,17 +4712,17 @@ window.DKR_STATS = {
       0,
       0,
       9,
-      13,
+      12,
       10,
-      4
+      6
      ],
      "bands": [
       0.0,
       0.0,
-      25.0,
-      36.1,
-      27.8,
-      11.1
+      24.3,
+      32.4,
+      27.0,
+      16.2
      ]
     },
     {
@@ -4169,10 +4733,10 @@ window.DKR_STATS = {
      "rated": 62,
      "unrated": 0,
      "rating": {
-      "mean": 1514.2,
-      "median": 1505.5,
+      "mean": 1514.7,
+      "median": 1506.0,
       "p25": 1377.0,
-      "p75": 1659.8,
+      "p75": 1660.0,
       "min": 1000,
       "max": 2043
      },
@@ -4201,8 +4765,8 @@ window.DKR_STATS = {
      "rated": 41,
      "unrated": 0,
      "rating": {
-      "mean": 1529.4,
-      "median": 1506.0,
+      "mean": 1532.5,
+      "median": 1507.0,
       "p25": 1393.0,
       "p75": 1714.0,
       "min": 1000,
@@ -4233,10 +4797,10 @@ window.DKR_STATS = {
      "rated": 21,
      "unrated": 0,
      "rating": {
-      "mean": 1484.7,
+      "mean": 1479.9,
       "median": 1505.0,
       "p25": 1375.0,
-      "p75": 1656.0,
+      "p75": 1658.0,
       "min": 1000,
       "max": 2019
      },
@@ -4265,28 +4829,28 @@ window.DKR_STATS = {
      "rated": 307,
      "unrated": 0,
      "rating": {
-      "mean": 1343.7,
-      "median": 1341.0,
-      "p25": 1146.5,
-      "p75": 1517.5,
+      "mean": 1345.6,
+      "median": 1338.0,
+      "p25": 1149.5,
+      "p75": 1514.0,
       "min": 1000,
-      "max": 1881
+      "max": 1882
      },
      "bandCounts": [
       0,
       0,
-      98,
-      80,
-      80,
-      49
+      97,
+      83,
+      77,
+      50
      ],
      "bands": [
       0.0,
       0.0,
-      31.9,
-      26.1,
-      26.1,
-      16.0
+      31.6,
+      27.0,
+      25.1,
+      16.3
      ]
     },
     {
@@ -4297,28 +4861,28 @@ window.DKR_STATS = {
      "rated": 207,
      "unrated": 0,
      "rating": {
-      "mean": 1359.1,
-      "median": 1371.0,
-      "p25": 1154.5,
+      "mean": 1360.3,
+      "median": 1369.0,
+      "p25": 1149.5,
       "p75": 1527.5,
       "min": 1000,
-      "max": 1881
+      "max": 1882
      },
      "bandCounts": [
       0,
       0,
       63,
-      48,
-      59,
-      37
+      49,
+      57,
+      38
      ],
      "bands": [
       0.0,
       0.0,
       30.4,
-      23.2,
-      28.5,
-      17.9
+      23.7,
+      27.5,
+      18.4
      ]
     },
     {
@@ -4329,27 +4893,27 @@ window.DKR_STATS = {
      "rated": 100,
      "unrated": 0,
      "rating": {
-      "mean": 1311.7,
-      "median": 1300.5,
-      "p25": 1139.2,
-      "p75": 1462.5,
+      "mean": 1315.1,
+      "median": 1298.0,
+      "p25": 1161.0,
+      "p75": 1463.0,
       "min": 1000,
       "max": 1805
      },
      "bandCounts": [
       0,
       0,
-      35,
-      32,
-      21,
+      34,
+      34,
+      20,
       12
      ],
      "bands": [
       0.0,
       0.0,
-      35.0,
-      32.0,
-      21.0,
+      34.0,
+      34.0,
+      20.0,
       12.0
      ]
     },
@@ -4361,9 +4925,9 @@ window.DKR_STATS = {
      "rated": 50,
      "unrated": 0,
      "rating": {
-      "mean": 1189.7,
+      "mean": 1192.8,
       "median": 1156.0,
-      "p25": 1010.2,
+      "p25": 1019.0,
       "p75": 1321.2,
       "min": 1000,
       "max": 1642
@@ -4393,10 +4957,10 @@ window.DKR_STATS = {
      "rated": 39,
      "unrated": 0,
      "rating": {
-      "mean": 1210.8,
-      "median": 1160.0,
-      "p25": 1008.0,
-      "p75": 1370.5,
+      "mean": 1210.2,
+      "median": 1159.0,
+      "p25": 1009.0,
+      "p75": 1356.0,
       "min": 1000,
       "max": 1642
      },
@@ -4425,12 +4989,12 @@ window.DKR_STATS = {
      "rated": 11,
      "unrated": 0,
      "rating": {
-      "mean": 1114.6,
-      "median": 1042.0,
-      "p25": 1021.0,
-      "p75": 1208.5,
+      "mean": 1131.3,
+      "median": 1119.0,
+      "p25": 1033.5,
+      "p75": 1216.5,
       "min": 1000,
-      "max": 1331
+      "max": 1324
      },
      "bandCounts": [
       0,
@@ -4457,28 +5021,28 @@ window.DKR_STATS = {
      "rated": 115,
      "unrated": 0,
      "rating": {
-      "mean": 1312.9,
-      "median": 1314.0,
+      "mean": 1312.7,
+      "median": 1320.0,
       "p25": 1137.5,
-      "p75": 1468.5,
+      "p75": 1464.0,
       "min": 1000,
-      "max": 1838
+      "max": 1839
      },
      "bandCounts": [
       0,
       0,
       40,
-      35,
-      29,
-      11
+      37,
+      26,
+      12
      ],
      "bands": [
       0.0,
       0.0,
       34.8,
-      30.4,
-      25.2,
-      9.6
+      32.2,
+      22.6,
+      10.4
      ]
     },
     {
@@ -4489,28 +5053,28 @@ window.DKR_STATS = {
      "rated": 78,
      "unrated": 0,
      "rating": {
-      "mean": 1341.4,
+      "mean": 1340.7,
       "median": 1351.0,
-      "p25": 1144.8,
-      "p75": 1500.0,
+      "p25": 1146.0,
+      "p75": 1493.0,
       "min": 1000,
-      "max": 1838
+      "max": 1839
      },
      "bandCounts": [
       0,
       0,
-      24,
+      25,
       20,
-      24,
-      10
+      22,
+      11
      ],
      "bands": [
       0.0,
       0.0,
-      30.8,
+      32.1,
       25.6,
-      30.8,
-      12.8
+      28.2,
+      14.1
      ]
     },
     {
@@ -4521,8 +5085,8 @@ window.DKR_STATS = {
      "rated": 37,
      "unrated": 0,
      "rating": {
-      "mean": 1252.6,
-      "median": 1262.0,
+      "mean": 1253.6,
+      "median": 1264.0,
       "p25": 1140.0,
       "p75": 1362.0,
       "min": 1000,
@@ -4531,17 +5095,17 @@ window.DKR_STATS = {
      "bandCounts": [
       0,
       0,
-      16,
       15,
-      5,
+      17,
+      4,
       1
      ],
      "bands": [
       0.0,
       0.0,
-      43.2,
       40.5,
-      13.5,
+      45.9,
+      10.8,
       2.7
      ]
     },
@@ -4553,12 +5117,12 @@ window.DKR_STATS = {
      "rated": 79,
      "unrated": 0,
      "rating": {
-      "mean": 1378.9,
+      "mean": 1381.5,
       "median": 1412.0,
-      "p25": 1201.0,
-      "p75": 1542.0,
+      "p25": 1202.0,
+      "p75": 1543.0,
       "min": 1000,
-      "max": 1841
+      "max": 1842
      },
      "bandCounts": [
       0,
@@ -4585,12 +5149,12 @@ window.DKR_STATS = {
      "rated": 54,
      "unrated": 0,
      "rating": {
-      "mean": 1388.6,
-      "median": 1416.0,
+      "mean": 1391.6,
+      "median": 1415.5,
       "p25": 1218.2,
-      "p75": 1543.8,
+      "p75": 1544.5,
       "min": 1000,
-      "max": 1841
+      "max": 1842
      },
      "bandCounts": [
       0,
@@ -4617,12 +5181,12 @@ window.DKR_STATS = {
      "rated": 25,
      "unrated": 0,
      "rating": {
-      "mean": 1357.9,
+      "mean": 1359.6,
       "median": 1378.0,
       "p25": 1196.0,
-      "p75": 1538.0,
+      "p75": 1539.0,
       "min": 1000,
-      "max": 1709
+      "max": 1728
      },
      "bandCounts": [
       0,
@@ -4649,26 +5213,26 @@ window.DKR_STATS = {
      "rated": 63,
      "unrated": 0,
      "rating": {
-      "mean": 1477.9,
-      "median": 1473.0,
-      "p25": 1300.5,
-      "p75": 1672.5,
+      "mean": 1481.9,
+      "median": 1474.0,
+      "p25": 1302.0,
+      "p75": 1679.0,
       "min": 1000,
-      "max": 1881
+      "max": 1882
      },
      "bandCounts": [
       0,
       0,
-      10,
-      13,
+      9,
+      14,
       16,
       24
      ],
      "bands": [
       0.0,
       0.0,
-      15.9,
-      20.6,
+      14.3,
+      22.2,
       25.4,
       38.1
      ]
@@ -4681,26 +5245,26 @@ window.DKR_STATS = {
      "rated": 36,
      "unrated": 0,
      "rating": {
-      "mean": 1513.7,
-      "median": 1522.5,
-      "p25": 1374.2,
-      "p75": 1745.5,
+      "mean": 1518.5,
+      "median": 1523.0,
+      "p25": 1375.2,
+      "p75": 1739.8,
       "min": 1000,
-      "max": 1881
+      "max": 1882
      },
      "bandCounts": [
       0,
       0,
-      6,
       5,
+      6,
       9,
       16
      ],
      "bands": [
       0.0,
       0.0,
-      16.7,
       13.9,
+      16.7,
       25.0,
       44.4
      ]
@@ -4713,10 +5277,10 @@ window.DKR_STATS = {
      "rated": 27,
      "unrated": 0,
      "rating": {
-      "mean": 1430.2,
+      "mean": 1433.1,
       "median": 1438.0,
-      "p25": 1260.0,
-      "p75": 1623.0,
+      "p25": 1259.5,
+      "p75": 1645.5,
       "min": 1094,
       "max": 1805
      },
@@ -4745,28 +5309,28 @@ window.DKR_STATS = {
      "rated": 265,
      "unrated": 0,
      "rating": {
-      "mean": 1333.5,
+      "mean": 1335.6,
       "median": 1329.0,
-      "p25": 1140.0,
-      "p75": 1500.0,
+      "p25": 1149.0,
+      "p75": 1499.0,
       "min": 1000,
-      "max": 1967
+      "max": 1980
      },
      "bandCounts": [
       0,
       0,
-      86,
-      76,
-      64,
-      39
+      82,
+      81,
+      62,
+      40
      ],
      "bands": [
       0.0,
       0.0,
-      32.5,
-      28.7,
-      24.2,
-      14.7
+      30.9,
+      30.6,
+      23.4,
+      15.1
      ]
     },
     {
@@ -4777,28 +5341,28 @@ window.DKR_STATS = {
      "rated": 182,
      "unrated": 0,
      "rating": {
-      "mean": 1356.5,
-      "median": 1349.5,
-      "p25": 1176.2,
-      "p75": 1518.8,
+      "mean": 1358.9,
+      "median": 1347.0,
+      "p25": 1185.0,
+      "p75": 1517.8,
       "min": 1000,
-      "max": 1967
+      "max": 1980
      },
      "bandCounts": [
       0,
       0,
-      53,
-      51,
-      45,
-      33
+      49,
+      57,
+      42,
+      34
      ],
      "bands": [
       0.0,
       0.0,
-      29.1,
-      28.0,
-      24.7,
-      18.1
+      26.9,
+      31.3,
+      23.1,
+      18.7
      ]
     },
     {
@@ -4809,7 +5373,7 @@ window.DKR_STATS = {
      "rated": 83,
      "unrated": 0,
      "rating": {
-      "mean": 1283.1,
+      "mean": 1284.7,
       "median": 1275.0,
       "p25": 1080.0,
       "p75": 1452.0,
@@ -4820,16 +5384,16 @@ window.DKR_STATS = {
       0,
       0,
       33,
-      25,
-      19,
+      24,
+      20,
       6
      ],
      "bands": [
       0.0,
       0.0,
       39.8,
-      30.1,
-      22.9,
+      28.9,
+      24.1,
       7.2
      ]
     },
@@ -4841,26 +5405,26 @@ window.DKR_STATS = {
      "rated": 56,
      "unrated": 0,
      "rating": {
-      "mean": 1143.9,
-      "median": 1082.0,
+      "mean": 1151.6,
+      "median": 1095.5,
       "p25": 1000.0,
-      "p75": 1238.0,
+      "p75": 1252.2,
       "min": 1000,
-      "max": 1701
+      "max": 1665
      },
      "bandCounts": [
       0,
       0,
-      39,
-      11,
+      36,
+      14,
       5,
       1
      ],
      "bands": [
       0.0,
       0.0,
-      69.6,
-      19.6,
+      64.3,
+      25.0,
       8.9,
       1.8
      ]
@@ -4873,26 +5437,26 @@ window.DKR_STATS = {
      "rated": 39,
      "unrated": 0,
      "rating": {
-      "mean": 1147.8,
-      "median": 1090.0,
+      "mean": 1155.6,
+      "median": 1101.0,
       "p25": 1000.0,
-      "p75": 1237.5,
+      "p75": 1247.0,
       "min": 1000,
-      "max": 1701
+      "max": 1665
      },
      "bandCounts": [
       0,
       0,
-      28,
-      6,
+      26,
+      8,
       4,
       1
      ],
      "bands": [
       0.0,
       0.0,
-      71.8,
-      15.4,
+      66.7,
+      20.5,
       10.3,
       2.6
      ]
@@ -4905,26 +5469,26 @@ window.DKR_STATS = {
      "rated": 17,
      "unrated": 0,
      "rating": {
-      "mean": 1135.1,
+      "mean": 1142.4,
       "median": 1074.0,
       "p25": 1000.0,
-      "p75": 1233.0,
+      "p75": 1252.0,
       "min": 1000,
       "max": 1400
      },
      "bandCounts": [
       0,
       0,
-      11,
-      5,
+      10,
+      6,
       1,
       0
      ],
      "bands": [
       0.0,
       0.0,
-      64.7,
-      29.4,
+      58.8,
+      35.3,
       5.9,
       0.0
      ]
@@ -4937,10 +5501,10 @@ window.DKR_STATS = {
      "rated": 92,
      "unrated": 0,
      "rating": {
-      "mean": 1330.4,
-      "median": 1328.0,
+      "mean": 1330.0,
+      "median": 1330.0,
       "p25": 1175.5,
-      "p75": 1482.0,
+      "p75": 1491.2,
       "min": 1000,
       "max": 1775
      },
@@ -4948,17 +5512,17 @@ window.DKR_STATS = {
       0,
       0,
       26,
-      31,
-      26,
-      9
+      33,
+      23,
+      10
      ],
      "bands": [
       0.0,
       0.0,
       28.3,
-      33.7,
-      28.3,
-      9.8
+      35.9,
+      25.0,
+      10.9
      ]
     },
     {
@@ -4969,8 +5533,8 @@ window.DKR_STATS = {
      "rated": 64,
      "unrated": 0,
      "rating": {
-      "mean": 1368.6,
-      "median": 1357.0,
+      "mean": 1368.4,
+      "median": 1351.5,
       "p25": 1215.5,
       "p75": 1520.0,
       "min": 1000,
@@ -4979,18 +5543,18 @@ window.DKR_STATS = {
      "bandCounts": [
       0,
       0,
-      13,
-      21,
-      22,
-      8
+      12,
+      24,
+      19,
+      9
      ],
      "bands": [
       0.0,
       0.0,
-      20.3,
-      32.8,
-      34.4,
-      12.5
+      18.8,
+      37.5,
+      29.7,
+      14.1
      ]
     },
     {
@@ -5001,9 +5565,9 @@ window.DKR_STATS = {
      "rated": 28,
      "unrated": 0,
      "rating": {
-      "mean": 1243.3,
-      "median": 1206.5,
-      "p25": 1109.8,
+      "mean": 1242.1,
+      "median": 1197.5,
+      "p25": 1112.8,
       "p75": 1338.8,
       "min": 1009,
       "max": 1668
@@ -5011,16 +5575,16 @@ window.DKR_STATS = {
      "bandCounts": [
       0,
       0,
-      13,
-      10,
+      14,
+      9,
       4,
       1
      ],
      "bands": [
       0.0,
       0.0,
-      46.4,
-      35.7,
+      50.0,
+      32.1,
       14.3,
       3.6
      ]
@@ -5033,27 +5597,27 @@ window.DKR_STATS = {
      "rated": 75,
      "unrated": 0,
      "rating": {
-      "mean": 1395.8,
+      "mean": 1396.5,
       "median": 1412.0,
       "p25": 1240.0,
-      "p75": 1539.0,
+      "p75": 1541.5,
       "min": 1000,
       "max": 1898
      },
      "bandCounts": [
       0,
       0,
-      16,
+      15,
       21,
-      25,
+      26,
       13
      ],
      "bands": [
       0.0,
       0.0,
-      21.3,
+      20.0,
       28.0,
-      33.3,
+      34.7,
       17.3
      ]
     },
@@ -5065,26 +5629,26 @@ window.DKR_STATS = {
      "rated": 53,
      "unrated": 0,
      "rating": {
-      "mean": 1414.2,
-      "median": 1413.0,
+      "mean": 1414.3,
+      "median": 1412.0,
       "p25": 1282.0,
-      "p75": 1531.0,
+      "p75": 1530.0,
       "min": 1000,
       "max": 1898
      },
      "bandCounts": [
       0,
       0,
-      9,
-      16,
+      8,
+      17,
       17,
       11
      ],
      "bands": [
       0.0,
       0.0,
-      17.0,
-      30.2,
+      15.1,
+      32.1,
       32.1,
       20.8
      ]
@@ -5097,10 +5661,10 @@ window.DKR_STATS = {
      "rated": 22,
      "unrated": 0,
      "rating": {
-      "mean": 1351.6,
-      "median": 1386.0,
+      "mean": 1353.6,
+      "median": 1402.5,
       "p25": 1121.8,
-      "p75": 1554.0,
+      "p75": 1552.5,
       "min": 1000,
       "max": 1808
      },
@@ -5108,16 +5672,16 @@ window.DKR_STATS = {
       0,
       0,
       7,
-      5,
-      8,
+      4,
+      9,
       2
      ],
      "bands": [
       0.0,
       0.0,
       31.8,
-      22.7,
-      36.4,
+      18.2,
+      40.9,
       9.1
      ]
     },
@@ -5129,12 +5693,12 @@ window.DKR_STATS = {
      "rated": 42,
      "unrated": 0,
      "rating": {
-      "mean": 1481.9,
+      "mean": 1484.8,
       "median": 1459.0,
-      "p25": 1263.8,
+      "p25": 1275.8,
       "p75": 1710.2,
       "min": 1000,
-      "max": 1967
+      "max": 1980
      },
      "bandCounts": [
       0,
@@ -5161,12 +5725,12 @@ window.DKR_STATS = {
      "rated": 26,
      "unrated": 0,
      "rating": {
-      "mean": 1522.7,
-      "median": 1589.5,
-      "p25": 1245.2,
-      "p75": 1748.2,
+      "mean": 1527.3,
+      "median": 1620.0,
+      "p25": 1263.0,
+      "p75": 1722.8,
       "min": 1110,
-      "max": 1967
+      "max": 1980
      },
      "bandCounts": [
       0,
@@ -5221,117 +5785,117 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "all",
      "gender": "all",
-     "participants": 186,
-     "rated": 186,
-     "unrated": 0,
+     "participants": 265,
+     "rated": 262,
+     "unrated": 3,
      "rating": {
-      "mean": 1374.3,
-      "median": 1367.0,
-      "p25": 1222.0,
+      "mean": 1353.4,
+      "median": 1354.5,
+      "p25": 1158.2,
       "p75": 1526.0,
       "min": 1000,
-      "max": 1874
+      "max": 1922
      },
      "bandCounts": [
+      3,
       0,
-      0,
-      41,
-      63,
-      45,
-      37
+      75,
+      75,
+      64,
+      48
      ],
      "bands": [
+      1.1,
       0.0,
-      0.0,
-      22.0,
-      33.9,
+      28.3,
+      28.3,
       24.2,
-      19.9
+      18.1
      ]
     },
     {
      "year": 2027,
      "category": "all",
      "gender": "m",
-     "participants": 131,
-     "rated": 131,
-     "unrated": 0,
+     "participants": 187,
+     "rated": 185,
+     "unrated": 2,
      "rating": {
-      "mean": 1402.0,
-      "median": 1399.0,
-      "p25": 1251.5,
-      "p75": 1595.5,
+      "mean": 1374.0,
+      "median": 1376.0,
+      "p25": 1170.0,
+      "p75": 1561.0,
       "min": 1000,
-      "max": 1874
+      "max": 1922
      },
      "bandCounts": [
+      2,
       0,
-      0,
-      24,
-      42,
-      33,
-      32
+      49,
+      50,
+      45,
+      41
      ],
      "bands": [
+      1.1,
       0.0,
-      0.0,
-      18.3,
-      32.1,
-      25.2,
-      24.4
+      26.2,
+      26.7,
+      24.1,
+      21.9
      ]
     },
     {
      "year": 2027,
      "category": "all",
      "gender": "f",
-     "participants": 55,
-     "rated": 55,
-     "unrated": 0,
+     "participants": 78,
+     "rated": 77,
+     "unrated": 1,
      "rating": {
-      "mean": 1308.5,
+      "mean": 1303.7,
       "median": 1299.0,
-      "p25": 1136.5,
-      "p75": 1429.0,
+      "p25": 1098.0,
+      "p75": 1476.0,
       "min": 1000,
       "max": 1797
      },
      "bandCounts": [
+      1,
       0,
-      0,
-      17,
-      21,
-      12,
-      5
+      26,
+      25,
+      19,
+      7
      ],
      "bands": [
+      1.3,
       0.0,
-      0.0,
-      30.9,
-      38.2,
-      21.8,
-      9.1
+      33.3,
+      32.1,
+      24.4,
+      9.0
      ]
     },
     {
      "year": 2027,
      "category": "u9",
      "gender": "all",
-     "participants": 37,
-     "rated": 37,
+     "participants": 49,
+     "rated": 49,
      "unrated": 0,
      "rating": {
-      "mean": 1194.6,
-      "median": 1188.0,
-      "p25": 1049.0,
-      "p75": 1305.0,
+      "mean": 1157.1,
+      "median": 1132.0,
+      "p25": 1000.0,
+      "p75": 1259.0,
       "min": 1000,
       "max": 1492
      },
      "bandCounts": [
       0,
       0,
-      20,
+      32,
       13,
       4,
       0
@@ -5339,9 +5903,9 @@ window.DKR_STATS = {
      "bands": [
       0.0,
       0.0,
-      54.1,
-      35.1,
-      10.8,
+      65.3,
+      26.5,
+      8.2,
       0.0
      ]
     },
@@ -5349,21 +5913,21 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u9",
      "gender": "m",
-     "participants": 23,
-     "rated": 23,
+     "participants": 31,
+     "rated": 31,
      "unrated": 0,
      "rating": {
-      "mean": 1231.6,
-      "median": 1248.0,
-      "p25": 1100.5,
-      "p75": 1349.5,
+      "mean": 1181.9,
+      "median": 1165.0,
+      "p25": 1005.0,
+      "p75": 1301.5,
       "min": 1000,
       "max": 1492
      },
      "bandCounts": [
       0,
       0,
-      10,
+      18,
       9,
       4,
       0
@@ -5371,9 +5935,9 @@ window.DKR_STATS = {
      "bands": [
       0.0,
       0.0,
-      43.5,
-      39.1,
-      17.4,
+      58.1,
+      29.0,
+      12.9,
       0.0
      ]
     },
@@ -5381,21 +5945,21 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u9",
      "gender": "f",
-     "participants": 14,
-     "rated": 14,
+     "participants": 18,
+     "rated": 18,
      "unrated": 0,
      "rating": {
-      "mean": 1133.8,
-      "median": 1084.0,
-      "p25": 1044.5,
-      "p75": 1200.0,
+      "mean": 1114.4,
+      "median": 1077.5,
+      "p25": 1007.5,
+      "p75": 1194.2,
       "min": 1000,
       "max": 1393
      },
      "bandCounts": [
       0,
       0,
-      10,
+      14,
       4,
       0,
       0
@@ -5403,8 +5967,8 @@ window.DKR_STATS = {
      "bands": [
       0.0,
       0.0,
-      71.4,
-      28.6,
+      77.8,
+      22.2,
       0.0,
       0.0
      ]
@@ -5413,95 +5977,95 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u11",
      "gender": "all",
-     "participants": 53,
-     "rated": 53,
-     "unrated": 0,
+     "participants": 79,
+     "rated": 78,
+     "unrated": 1,
      "rating": {
-      "mean": 1324.2,
-      "median": 1324.0,
-      "p25": 1221.0,
-      "p75": 1418.0,
+      "mean": 1324.3,
+      "median": 1326.0,
+      "p25": 1138.0,
+      "p75": 1460.2,
       "min": 1000,
-      "max": 1851
+      "max": 1910
      },
      "bandCounts": [
+      1,
       0,
-      0,
-      12,
       23,
-      14,
-      4
+      26,
+      21,
+      8
      ],
      "bands": [
+      1.3,
       0.0,
-      0.0,
-      22.6,
-      43.4,
-      26.4,
-      7.5
+      29.1,
+      32.9,
+      26.6,
+      10.1
      ]
     },
     {
      "year": 2027,
      "category": "u11",
      "gender": "m",
-     "participants": 37,
-     "rated": 37,
-     "unrated": 0,
+     "participants": 59,
+     "rated": 58,
+     "unrated": 1,
      "rating": {
-      "mean": 1337.3,
-      "median": 1324.0,
-      "p25": 1239.0,
-      "p75": 1461.0,
+      "mean": 1329.7,
+      "median": 1322.0,
+      "p25": 1127.8,
+      "p75": 1471.0,
       "min": 1000,
-      "max": 1851
+      "max": 1910
      },
      "bandCounts": [
+      1,
       0,
-      0,
-      8,
-      16,
-      9,
-      4
+      18,
+      18,
+      14,
+      8
      ],
      "bands": [
+      1.7,
       0.0,
-      0.0,
-      21.6,
-      43.2,
-      24.3,
-      10.8
+      30.5,
+      30.5,
+      23.7,
+      13.6
      ]
     },
     {
      "year": 2027,
      "category": "u11",
      "gender": "f",
-     "participants": 16,
-     "rated": 16,
+     "participants": 20,
+     "rated": 20,
      "unrated": 0,
      "rating": {
-      "mean": 1294.1,
-      "median": 1313.5,
+      "mean": 1308.8,
+      "median": 1356.0,
       "p25": 1204.0,
-      "p75": 1405.0,
+      "p75": 1417.0,
       "min": 1048,
-      "max": 1496
+      "max": 1531
      },
      "bandCounts": [
       0,
       0,
-      4,
-      7,
       5,
+      8,
+      7,
       0
      ],
      "bands": [
       0.0,
       0.0,
       25.0,
-      43.8,
-      31.2,
+      40.0,
+      35.0,
       0.0
      ]
     },
@@ -5509,192 +6073,192 @@ window.DKR_STATS = {
      "year": 2027,
      "category": "u13",
      "gender": "all",
-     "participants": 60,
-     "rated": 60,
-     "unrated": 0,
+     "participants": 85,
+     "rated": 83,
+     "unrated": 2,
      "rating": {
-      "mean": 1453.2,
-      "median": 1458.0,
-      "p25": 1299.0,
-      "p75": 1626.8,
+      "mean": 1434.9,
+      "median": 1457.0,
+      "p25": 1270.5,
+      "p75": 1617.0,
       "min": 1000,
       "max": 1849
      },
      "bandCounts": [
+      2,
       0,
+      12,
+      24,
+      23,
+      24
+     ],
+     "bands": [
+      2.4,
+      0.0,
+      14.1,
+      28.2,
+      27.1,
+      28.2
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u13",
+     "gender": "m",
+     "participants": 64,
+     "rated": 63,
+     "unrated": 1,
+     "rating": {
+      "mean": 1461.3,
+      "median": 1479.0,
+      "p25": 1299.0,
+      "p75": 1639.0,
+      "min": 1000,
+      "max": 1849
+     },
+     "bandCounts": [
+      1,
       0,
-      6,
-      19,
+      8,
       15,
-      20
+      18,
+      22
+     ],
+     "bands": [
+      1.6,
+      0.0,
+      12.5,
+      23.4,
+      28.1,
+      34.4
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u13",
+     "gender": "f",
+     "participants": 21,
+     "rated": 20,
+     "unrated": 1,
+     "rating": {
+      "mean": 1351.7,
+      "median": 1330.5,
+      "p25": 1237.8,
+      "p75": 1497.5,
+      "min": 1000,
+      "max": 1797
+     },
+     "bandCounts": [
+      1,
+      0,
+      4,
+      9,
+      5,
+      2
+     ],
+     "bands": [
+      4.8,
+      0.0,
+      19.0,
+      42.9,
+      23.8,
+      9.5
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u15",
+     "gender": "all",
+     "participants": 52,
+     "rated": 52,
+     "unrated": 0,
+     "rating": {
+      "mean": 1451.7,
+      "median": 1466.0,
+      "p25": 1278.8,
+      "p75": 1622.5,
+      "min": 1000,
+      "max": 1922
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      12,
+      16,
+      16
      ],
      "bands": [
       0.0,
       0.0,
-      10.0,
-      31.7,
-      25.0,
+      15.4,
+      23.1,
+      30.8,
+      30.8
+     ]
+    },
+    {
+     "year": 2027,
+     "category": "u15",
+     "gender": "m",
+     "participants": 33,
+     "rated": 33,
+     "unrated": 0,
+     "rating": {
+      "mean": 1465.8,
+      "median": 1443.0,
+      "p25": 1291.0,
+      "p75": 1657.0,
+      "min": 1013,
+      "max": 1922
+     },
+     "bandCounts": [
+      0,
+      0,
+      5,
+      8,
+      9,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.2,
+      24.2,
+      27.3,
       33.3
      ]
     },
     {
      "year": 2027,
-     "category": "u13",
-     "gender": "m",
-     "participants": 49,
-     "rated": 49,
+     "category": "u15",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
      "unrated": 0,
      "rating": {
-      "mean": 1479.5,
-      "median": 1479.0,
-      "p25": 1354.0,
-      "p75": 1643.0,
+      "mean": 1427.2,
+      "median": 1493.0,
+      "p25": 1268.5,
+      "p75": 1587.0,
       "min": 1000,
-      "max": 1849
-     },
-     "bandCounts": [
-      0,
-      0,
-      4,
-      12,
-      14,
-      19
-     ],
-     "bands": [
-      0.0,
-      0.0,
-      8.2,
-      24.5,
-      28.6,
-      38.8
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u13",
-     "gender": "f",
-     "participants": 11,
-     "rated": 11,
-     "unrated": 0,
-     "rating": {
-      "mean": 1335.9,
-      "median": 1330.0,
-      "p25": 1246.0,
-      "p75": 1368.5,
-      "min": 1098,
-      "max": 1797
-     },
-     "bandCounts": [
-      0,
-      0,
-      2,
-      7,
-      1,
-      1
-     ],
-     "bands": [
-      0.0,
-      0.0,
-      18.2,
-      63.6,
-      9.1,
-      9.1
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u15",
-     "gender": "all",
-     "participants": 36,
-     "rated": 36,
-     "unrated": 0,
-     "rating": {
-      "mean": 1501.4,
-      "median": 1535.0,
-      "p25": 1354.8,
-      "p75": 1661.8,
-      "min": 1013,
-      "max": 1874
-     },
-     "bandCounts": [
-      0,
-      0,
-      3,
-      8,
-      12,
-      13
-     ],
-     "bands": [
-      0.0,
-      0.0,
-      8.3,
-      22.2,
-      33.3,
-      36.1
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u15",
-     "gender": "m",
-     "participants": 22,
-     "rated": 22,
-     "unrated": 0,
-     "rating": {
-      "mean": 1516.1,
-      "median": 1512.5,
-      "p25": 1365.8,
-      "p75": 1741.2,
-      "min": 1013,
-      "max": 1874
-     },
-     "bandCounts": [
-      0,
-      0,
-      2,
-      5,
-      6,
-      9
-     ],
-     "bands": [
-      0.0,
-      0.0,
-      9.1,
-      22.7,
-      27.3,
-      40.9
-     ]
-    },
-    {
-     "year": 2027,
-     "category": "u15",
-     "gender": "f",
-     "participants": 14,
-     "rated": 14,
-     "unrated": 0,
-     "rating": {
-      "mean": 1478.2,
-      "median": 1548.5,
-      "p25": 1366.8,
-      "p75": 1593.5,
-      "min": 1033,
       "max": 1764
      },
      "bandCounts": [
       0,
       0,
-      1,
       3,
-      6,
-      4
+      4,
+      7,
+      5
      ],
      "bands": [
       0.0,
       0.0,
-      7.1,
-      21.4,
-      42.9,
-      28.6
+      15.8,
+      21.1,
+      36.8,
+      26.3
      ]
     }
    ],
@@ -5712,95 +6276,95 @@ window.DKR_STATS = {
         306,
         307,
         265,
-        186
+        265
        ],
        "u9": [
         54,
         50,
         56,
-        37
+        49
        ],
        "u11": [
         93,
         115,
         92,
-        53
+        79
        ],
        "u13": [
         97,
         79,
         75,
-        60
+        85
        ],
        "u15": [
         62,
         63,
         42,
-        36
+        52
        ]
       },
       "m": {
        "all": [
-        203,
+        201,
         207,
         182,
-        131
+        187
        ],
        "u9": [
         42,
         39,
         39,
-        23
+        31
        ],
        "u11": [
-        59,
+        58,
         78,
         64,
-        37
+        59
        ],
        "u13": [
-        61,
+        60,
         54,
         53,
-        49
+        64
        ],
        "u15": [
         41,
         36,
         26,
-        22
+        33
        ]
       },
       "f": {
        "all": [
-        103,
+        105,
         100,
         83,
-        55
+        78
        ],
        "u9": [
         12,
         11,
         17,
-        14
+        18
        ],
        "u11": [
-        34,
+        35,
         37,
         28,
-        16
+        20
        ],
        "u13": [
-        36,
+        37,
         25,
         22,
-        11
+        21
        ],
        "u15": [
         21,
         27,
         16,
-        14
+        19
        ]
       }
      }
@@ -5815,98 +6379,98 @@ window.DKR_STATS = {
      "series": {
       "all": {
        "all": [
-        1354.5,
-        1341.0,
+        1348.5,
+        1338.0,
         1329.0,
-        1367.0
+        1354.5
        ],
        "u9": [
-        1141.0,
+        1143.5,
         1156.0,
-        1082.0,
-        1188.0
+        1095.5,
+        1132.0
        ],
        "u11": [
-        1323.0,
-        1314.0,
-        1328.0,
-        1324.0
+        1324.0,
+        1320.0,
+        1330.0,
+        1326.0
        ],
        "u13": [
+        1415.0,
         1412.0,
         1412.0,
-        1412.0,
-        1458.0
+        1457.0
        ],
        "u15": [
-        1505.5,
-        1473.0,
+        1506.0,
+        1474.0,
         1459.0,
-        1535.0
+        1466.0
        ]
       },
       "m": {
        "all": [
-        1361.0,
-        1371.0,
-        1349.5,
-        1399.0
+        1360.0,
+        1369.0,
+        1347.0,
+        1376.0
        ],
        "u9": [
-        1141.0,
-        1160.0,
-        1090.0,
-        1248.0
+        1143.5,
+        1159.0,
+        1101.0,
+        1165.0
        ],
        "u11": [
-        1336.0,
+        1330.5,
         1351.0,
-        1357.0,
-        1324.0
+        1351.5,
+        1322.0
        ],
        "u13": [
         1438.0,
-        1416.0,
-        1413.0,
+        1415.5,
+        1412.0,
         1479.0
        ],
        "u15": [
-        1506.0,
-        1522.5,
-        1589.5,
-        1512.5
+        1507.0,
+        1523.0,
+        1620.0,
+        1443.0
        ]
       },
       "f": {
        "all": [
-        1325.0,
-        1300.5,
+        1340.0,
+        1298.0,
         1275.0,
         1299.0
        ],
        "u9": [
         1149.0,
-        1042.0,
+        1119.0,
         1074.0,
-        1084.0
+        1077.5
        ],
        "u11": [
-        1283.0,
-        1262.0,
-        1206.5,
-        1313.5
+        1306.0,
+        1264.0,
+        1197.5,
+        1356.0
        ],
        "u13": [
-        1339.5,
+        1340.0,
         1378.0,
-        1386.0,
-        1330.0
+        1402.5,
+        1330.5
        ],
        "u15": [
         1505.0,
         1438.0,
         1434.0,
-        1548.5
+        1493.0
        ]
       }
      }
@@ -5921,98 +6485,98 @@ window.DKR_STATS = {
      "series": {
       "all": {
        "all": [
-        1357.6,
-        1343.7,
-        1333.5,
-        1374.3
+        1359.4,
+        1345.6,
+        1335.6,
+        1353.4
        ],
        "u9": [
-        1158.0,
-        1189.7,
-        1143.9,
-        1194.6
+        1159.4,
+        1192.8,
+        1151.6,
+        1157.1
        ],
        "u11": [
-        1339.3,
-        1312.9,
-        1330.4,
-        1324.2
+        1339.0,
+        1312.7,
+        1330.0,
+        1324.3
        ],
        "u13": [
-        1386.2,
-        1378.9,
-        1395.8,
-        1453.2
+        1390.9,
+        1381.5,
+        1396.5,
+        1434.9
        ],
        "u15": [
-        1514.2,
-        1477.9,
+        1514.7,
         1481.9,
-        1501.4
+        1484.8,
+        1451.7
        ]
       },
       "m": {
        "all": [
-        1365.9,
-        1359.1,
-        1356.5,
-        1402.0
+        1366.2,
+        1360.3,
+        1358.9,
+        1374.0
        ],
        "u9": [
-        1158.3,
-        1210.8,
-        1147.8,
-        1231.6
+        1160.5,
+        1210.2,
+        1155.6,
+        1181.9
        ],
        "u11": [
-        1353.7,
-        1341.4,
-        1368.6,
-        1337.3
+        1350.8,
+        1340.7,
+        1368.4,
+        1329.7
        ],
        "u13": [
-        1410.9,
-        1388.6,
-        1414.2,
-        1479.5
+        1411.3,
+        1391.6,
+        1414.3,
+        1461.3
        ],
        "u15": [
-        1529.4,
-        1513.7,
-        1522.7,
-        1516.1
+        1532.5,
+        1518.5,
+        1527.3,
+        1465.8
        ]
       },
       "f": {
        "all": [
-        1341.2,
-        1311.7,
-        1283.1,
-        1308.5
+        1346.3,
+        1315.1,
+        1284.7,
+        1303.7
        ],
        "u9": [
-        1157.0,
-        1114.6,
-        1135.1,
-        1133.8
+        1155.7,
+        1131.3,
+        1142.4,
+        1114.4
        ],
        "u11": [
-        1314.2,
-        1252.6,
-        1243.3,
-        1294.1
+        1319.3,
+        1253.6,
+        1242.1,
+        1308.8
        ],
        "u13": [
-        1344.5,
-        1357.9,
-        1351.6,
-        1335.9
+        1357.7,
+        1359.6,
+        1353.6,
+        1351.7
        ],
        "u15": [
-        1484.7,
-        1430.2,
+        1479.9,
+        1433.1,
         1415.7,
-        1478.2
+        1427.2
        ]
       }
      }
@@ -6027,98 +6591,98 @@ window.DKR_STATS = {
      "series": {
       "all": {
        "all": [
-        1161.5,
-        1146.5,
-        1140.0,
-        1222.0
+        1161.0,
+        1149.5,
+        1149.0,
+        1158.2
        ],
        "u9": [
-        1005.5,
-        1010.2,
+        1023.8,
+        1019.0,
         1000.0,
-        1049.0
+        1000.0
        ],
        "u11": [
         1161.0,
         1137.5,
         1175.5,
-        1221.0
+        1138.0
        ],
        "u13": [
-        1238.0,
-        1201.0,
+        1242.0,
+        1202.0,
         1240.0,
-        1299.0
+        1270.5
        ],
        "u15": [
         1377.0,
-        1300.5,
-        1263.8,
-        1354.8
+        1302.0,
+        1275.8,
+        1278.8
        ]
       },
       "m": {
        "all": [
-        1164.5,
-        1154.5,
-        1176.2,
-        1251.5
+        1158.0,
+        1149.5,
+        1185.0,
+        1170.0
        ],
        "u9": [
+        1007.2,
+        1009.0,
         1000.0,
-        1008.0,
-        1000.0,
-        1100.5
+        1005.0
        ],
        "u11": [
-        1155.0,
-        1144.8,
+        1153.5,
+        1146.0,
         1215.5,
-        1239.0
+        1127.8
        ],
        "u13": [
-        1279.0,
+        1256.8,
         1218.2,
         1282.0,
-        1354.0
+        1299.0
        ],
        "u15": [
         1393.0,
-        1374.2,
-        1245.2,
-        1365.8
+        1375.2,
+        1263.0,
+        1291.0
        ]
       },
       "f": {
        "all": [
-        1162.0,
-        1139.2,
+        1161.0,
+        1161.0,
         1080.0,
-        1136.5
+        1098.0
        ],
        "u9": [
         1061.8,
-        1021.0,
+        1033.5,
         1000.0,
-        1044.5
+        1007.5
        ],
        "u11": [
-        1171.8,
+        1169.0,
         1140.0,
-        1109.8,
+        1112.8,
         1204.0
        ],
        "u13": [
-        1198.2,
+        1213.0,
         1196.0,
         1121.8,
-        1246.0
+        1237.8
        ],
        "u15": [
         1375.0,
-        1260.0,
+        1259.5,
         1284.0,
-        1366.8
+        1268.5
        ]
       }
      }
@@ -6134,97 +6698,97 @@ window.DKR_STATS = {
       "all": {
        "all": [
         1514.8,
-        1517.5,
-        1500.0,
+        1514.0,
+        1499.0,
         1526.0
        ],
        "u9": [
-        1283.5,
+        1291.2,
         1321.2,
-        1238.0,
-        1305.0
+        1252.2,
+        1259.0
        ],
        "u11": [
-        1480.0,
-        1468.5,
-        1482.0,
-        1418.0
+        1483.0,
+        1464.0,
+        1491.2,
+        1460.2
        ],
        "u13": [
         1546.0,
-        1542.0,
-        1539.0,
-        1626.8
+        1543.0,
+        1541.5,
+        1617.0
        ],
        "u15": [
-        1659.8,
-        1672.5,
+        1660.0,
+        1679.0,
         1710.2,
-        1661.8
+        1622.5
        ]
       },
       "m": {
        "all": [
-        1524.0,
+        1520.0,
         1527.5,
-        1518.8,
-        1595.5
+        1517.8,
+        1561.0
        ],
        "u9": [
-        1297.0,
-        1370.5,
-        1237.5,
-        1349.5
+        1298.8,
+        1356.0,
+        1247.0,
+        1301.5
        ],
        "u11": [
-        1483.5,
-        1500.0,
+        1487.2,
+        1493.0,
         1520.0,
-        1461.0
+        1471.0
        ],
        "u13": [
-        1566.0,
-        1543.8,
-        1531.0,
-        1643.0
+        1561.5,
+        1544.5,
+        1530.0,
+        1639.0
        ],
        "u15": [
         1714.0,
-        1745.5,
-        1748.2,
-        1741.2
+        1739.8,
+        1722.8,
+        1657.0
        ]
       },
       "f": {
        "all": [
-        1513.0,
-        1462.5,
+        1514.0,
+        1463.0,
         1452.0,
-        1429.0
+        1476.0
        ],
        "u9": [
-        1233.2,
-        1208.5,
-        1233.0,
-        1200.0
+        1233.5,
+        1216.5,
+        1252.0,
+        1194.2
        ],
        "u11": [
-        1460.5,
+        1452.0,
         1362.0,
         1338.8,
-        1405.0
+        1417.0
        ],
        "u13": [
-        1526.0,
-        1538.0,
-        1554.0,
-        1368.5
+        1527.0,
+        1539.0,
+        1552.5,
+        1497.5
        ],
        "u15": [
-        1656.0,
-        1623.0,
+        1658.0,
+        1645.5,
         1502.5,
-        1593.5
+        1587.0
        ]
       }
      }
@@ -6242,34 +6806,34 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         29.7,
-         26.8,
+         29.4,
          26.5,
-         17.0
+         26.5,
+         17.6
         ],
         [
          0.0,
          0.0,
-         31.9,
-         26.1,
-         26.1,
-         16.0
+         31.6,
+         27.0,
+         25.1,
+         16.3
         ],
         [
          0.0,
          0.0,
-         32.5,
-         28.7,
+         30.9,
+         30.6,
+         23.4,
+         15.1
+        ],
+        [
+         1.1,
+         0.0,
+         28.3,
+         28.3,
          24.2,
-         14.7
-        ],
-        [
-         0.0,
-         0.0,
-         22.0,
-         33.9,
-         24.2,
-         19.9
+         18.1
         ]
        ],
        "u9": [
@@ -6277,8 +6841,8 @@ window.DKR_STATS = {
          0.0,
          0.0,
          66.7,
-         25.9,
-         7.4,
+         27.8,
+         5.6,
          0.0
         ],
         [
@@ -6292,17 +6856,17 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         69.6,
-         19.6,
+         64.3,
+         25.0,
          8.9,
          1.8
         ],
         [
          0.0,
          0.0,
-         54.1,
-         35.1,
-         10.8,
+         65.3,
+         26.5,
+         8.2,
          0.0
         ]
        ],
@@ -6311,43 +6875,43 @@ window.DKR_STATS = {
          0.0,
          0.0,
          30.1,
-         31.2,
-         25.8,
+         30.1,
+         26.9,
          12.9
         ],
         [
          0.0,
          0.0,
          34.8,
-         30.4,
-         25.2,
-         9.6
-        ],
-        [
-         0.0,
-         0.0,
-         28.3,
-         33.7,
-         28.3,
-         9.8
-        ],
-        [
-         0.0,
-         0.0,
+         32.2,
          22.6,
-         43.4,
-         26.4,
-         7.5
+         10.4
+        ],
+        [
+         0.0,
+         0.0,
+         28.3,
+         35.9,
+         25.0,
+         10.9
+        ],
+        [
+         1.3,
+         0.0,
+         29.1,
+         32.9,
+         26.6,
+         10.1
         ]
        ],
        "u13": [
         [
          0.0,
          0.0,
-         21.6,
-         26.8,
+         20.6,
+         25.8,
          34.0,
-         17.5
+         19.6
         ],
         [
          0.0,
@@ -6360,18 +6924,18 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         21.3,
+         20.0,
          28.0,
-         33.3,
+         34.7,
          17.3
         ],
         [
+         2.4,
          0.0,
-         0.0,
-         10.0,
-         31.7,
-         25.0,
-         33.3
+         14.1,
+         28.2,
+         27.1,
+         28.2
         ]
        ],
        "u15": [
@@ -6386,8 +6950,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         15.9,
-         20.6,
+         14.3,
+         22.2,
          25.4,
          38.1
         ],
@@ -6402,10 +6966,10 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         8.3,
-         22.2,
-         33.3,
-         36.1
+         15.4,
+         23.1,
+         30.8,
+         30.8
         ]
        ]
       },
@@ -6414,34 +6978,34 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         29.6,
-         24.6,
-         26.6,
-         19.2
+         29.4,
+         24.9,
+         26.4,
+         19.4
         ],
         [
          0.0,
          0.0,
          30.4,
-         23.2,
-         28.5,
-         17.9
+         23.7,
+         27.5,
+         18.4
         ],
         [
          0.0,
          0.0,
-         29.1,
-         28.0,
-         24.7,
-         18.1
+         26.9,
+         31.3,
+         23.1,
+         18.7
         ],
         [
+         1.1,
          0.0,
-         0.0,
-         18.3,
-         32.1,
-         25.2,
-         24.4
+         26.2,
+         26.7,
+         24.1,
+         21.9
         ]
        ],
        "u9": [
@@ -6449,8 +7013,8 @@ window.DKR_STATS = {
          0.0,
          0.0,
          66.7,
-         26.2,
-         7.1,
+         28.6,
+         4.8,
          0.0
         ],
         [
@@ -6464,17 +7028,17 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         71.8,
-         15.4,
+         66.7,
+         20.5,
          10.3,
          2.6
         ],
         [
          0.0,
          0.0,
-         43.5,
-         39.1,
-         17.4,
+         58.1,
+         29.0,
+         12.9,
          0.0
         ]
        ],
@@ -6482,44 +7046,44 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         28.8,
+         29.3,
+         29.3,
+         24.1,
+         17.2
+        ],
+        [
+         0.0,
+         0.0,
+         32.1,
+         25.6,
+         28.2,
+         14.1
+        ],
+        [
+         0.0,
+         0.0,
+         18.8,
+         37.5,
+         29.7,
+         14.1
+        ],
+        [
+         1.7,
+         0.0,
+         30.5,
          30.5,
          23.7,
-         16.9
-        ],
-        [
-         0.0,
-         0.0,
-         30.8,
-         25.6,
-         30.8,
-         12.8
-        ],
-        [
-         0.0,
-         0.0,
-         20.3,
-         32.8,
-         34.4,
-         12.5
-        ],
-        [
-         0.0,
-         0.0,
-         21.6,
-         43.2,
-         24.3,
-         10.8
+         13.6
         ]
        ],
        "u13": [
         [
          0.0,
          0.0,
-         19.7,
-         21.3,
-         37.7,
-         21.3
+         18.3,
+         21.7,
+         38.3,
+         21.7
         ],
         [
          0.0,
@@ -6532,18 +7096,18 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         17.0,
-         30.2,
+         15.1,
+         32.1,
          32.1,
          20.8
         ],
         [
+         1.6,
          0.0,
-         0.0,
-         8.2,
-         24.5,
-         28.6,
-         38.8
+         12.5,
+         23.4,
+         28.1,
+         34.4
         ]
        ],
        "u15": [
@@ -6558,8 +7122,8 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         16.7,
          13.9,
+         16.7,
          25.0,
          44.4
         ],
@@ -6574,10 +7138,10 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         9.1,
-         22.7,
+         15.2,
+         24.2,
          27.3,
-         40.9
+         33.3
         ]
        ]
       },
@@ -6586,34 +7150,34 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         30.1,
-         31.1,
-         26.2,
-         12.6
+         29.5,
+         29.5,
+         26.7,
+         14.3
         ],
         [
          0.0,
          0.0,
-         35.0,
-         32.0,
-         21.0,
+         34.0,
+         34.0,
+         20.0,
          12.0
         ],
         [
          0.0,
          0.0,
          39.8,
-         30.1,
-         22.9,
+         28.9,
+         24.1,
          7.2
         ],
         [
+         1.3,
          0.0,
-         0.0,
-         30.9,
-         38.2,
-         21.8,
-         9.1
+         33.3,
+         32.1,
+         24.4,
+         9.0
         ]
        ],
        "u9": [
@@ -6636,16 +7200,16 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         64.7,
-         29.4,
+         58.8,
+         35.3,
          5.9,
          0.0
         ],
         [
          0.0,
          0.0,
-         71.4,
-         28.6,
+         77.8,
+         22.2,
          0.0,
          0.0
         ]
@@ -6654,24 +7218,24 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         32.4,
-         32.4,
-         29.4,
-         5.9
+         31.4,
+         31.4,
+         31.4,
+         5.7
         ],
         [
          0.0,
          0.0,
-         43.2,
          40.5,
-         13.5,
+         45.9,
+         10.8,
          2.7
         ],
         [
          0.0,
          0.0,
-         46.4,
-         35.7,
+         50.0,
+         32.1,
          14.3,
          3.6
         ],
@@ -6679,8 +7243,8 @@ window.DKR_STATS = {
          0.0,
          0.0,
          25.0,
-         43.8,
-         31.2,
+         40.0,
+         35.0,
          0.0
         ]
        ],
@@ -6688,10 +7252,10 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         25.0,
-         36.1,
-         27.8,
-         11.1
+         24.3,
+         32.4,
+         27.0,
+         16.2
         ],
         [
          0.0,
@@ -6705,17 +7269,17 @@ window.DKR_STATS = {
          0.0,
          0.0,
          31.8,
-         22.7,
-         36.4,
+         18.2,
+         40.9,
          9.1
         ],
         [
+         4.8,
          0.0,
-         0.0,
-         18.2,
-         63.6,
-         9.1,
-         9.1
+         19.0,
+         42.9,
+         23.8,
+         9.5
         ]
        ],
        "u15": [
@@ -6746,10 +7310,13355 @@ window.DKR_STATS = {
         [
          0.0,
          0.0,
-         7.1,
+         15.8,
+         21.1,
+         36.8,
+         26.3
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "titanCup": {
+   "id": "titanCup",
+   "title": "Кубок Титанов",
+   "place": "Верхняя Салда",
+   "source": "ФШР (ratings.ruchess.ru) — проведённые турниры 2024–2026",
+   "notes": [
+    "В статистике — классические этапы ДКР «Кубок Титанов» в Верхней Салде за 2024–2026 годы.",
+    "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+    "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
+    "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+    "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+    "2027 год в базе ФШР ещё не опубликован и в статистику серии пока не входит."
+   ],
+   "years": [
+    2024,
+    2025,
+    2026
+   ],
+   "preliminaryYears": [],
+   "tournaments": [
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - девочки до 9 лет",
+     "id": 167612,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167612"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - мальчики до 9 лет",
+     "id": 167616,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167616"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - девочки до 11 лет",
+     "id": 167613,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167613"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - мальчики до 11 лет",
+     "id": 167617,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167617"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - девочки до 13 лет",
+     "id": 167614,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167614"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - мальчики до 13 лет",
+     "id": 167618,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167618"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - девушки до 15 лет",
+     "id": 167615,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167615"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам \"Кубок Титанов\" - юноши до 15 лет",
+     "id": 167619,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/167619"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Кубок Титанов 2025 - мальчики до 9 лет (2017 - 2020 г.р.)",
+     "id": 200793,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200793"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Кубок Титанов 2025 - девочки до 9 лет (2017 - 2020 г.р.)",
+     "id": 200800,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200800"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Кубок Титанов 2025 - девочки до 11 лет (2015 - 2016 г.р.)",
+     "id": 200794,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200794"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Кубок Титанов 2025 - мальчики до 11 лет (2015 - 2016 г.р.)",
+     "id": 201075,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/201075"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Кубок Титанов 2025 - девочки до 13 лет (2013 - 2014 г.р.)",
+     "id": 200796,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200796"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Кубок Титанов 2025 - мальчики до 13 лет (2013 - 2014 г.р.)",
+     "id": 200797,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200797"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Кубок Титанов 2025 - девушки до 15 лет (2011 - 2012 г.р.)",
+     "id": 200798,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200798"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Кубок Титанов 2025 - юноши до 15 лет (2011 - 2012 г.р.)",
+     "id": 200799,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/200799"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам этап Кубка России среди мальчиков до 9 лет (2018 - 2021 г.р.)",
+     "id": 236090,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236090"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам этап Кубка России среди девочек до 9 лет (2018 - 2021 г.р.)",
+     "id": 236091,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236091"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди мальчиков до 11 лет (2016 - 2017 г.р.)",
+     "id": 236092,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236092"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди девочек до 11 лет (2016 - 2017 г.р.)",
+     "id": 236093,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236093"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди мальчиков до 13 лет (2014 - 2015 г.р.)",
+     "id": 236095,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236095"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди девочек до 13 лет (2014 - 2015 г.р.)",
+     "id": 236096,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236096"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди юношей до 15 лет (2012 - 2013 г.р.)",
+     "id": 236098,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236098"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Всероссийские соревнования «Кубок Титанов» по шахматам - этап Кубка России среди девушек до 15 лет (2012 - 2013 г.р.)",
+     "id": 236099,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/236099"
+    }
+   ],
+   "facts": [
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "all",
+     "participants": 251,
+     "rated": 251,
+     "unrated": 0,
+     "rating": {
+      "mean": 1294.6,
+      "median": 1259.0,
+      "p25": 1130.0,
+      "p75": 1437.5,
+      "min": 1000,
+      "max": 2128
+     },
+     "bandCounts": [
+      0,
+      0,
+      95,
+      79,
+      53,
+      24
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      37.8,
+      31.5,
+      21.1,
+      9.6
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "m",
+     "participants": 153,
+     "rated": 153,
+     "unrated": 0,
+     "rating": {
+      "mean": 1324.2,
+      "median": 1268.0,
+      "p25": 1148.0,
+      "p75": 1470.0,
+      "min": 1000,
+      "max": 2128
+     },
+     "bandCounts": [
+      0,
+      0,
+      54,
+      41,
+      35,
+      23
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      35.3,
+      26.8,
+      22.9,
+      15.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "f",
+     "participants": 98,
+     "rated": 98,
+     "unrated": 0,
+     "rating": {
+      "mean": 1248.4,
+      "median": 1246.0,
+      "p25": 1105.0,
+      "p75": 1369.2,
+      "min": 1000,
+      "max": 1820
+     },
+     "bandCounts": [
+      0,
+      0,
+      41,
+      38,
+      18,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      41.8,
+      38.8,
+      18.4,
+      1.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "all",
+     "participants": 48,
+     "rated": 48,
+     "unrated": 0,
+     "rating": {
+      "mean": 1216.6,
+      "median": 1199.0,
+      "p25": 1070.2,
+      "p75": 1303.5,
+      "min": 1000,
+      "max": 1695
+     },
+     "bandCounts": [
+      0,
+      0,
+      25,
+      14,
+      8,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      52.1,
+      29.2,
+      16.7,
+      2.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "m",
+     "participants": 32,
+     "rated": 32,
+     "unrated": 0,
+     "rating": {
+      "mean": 1253.5,
+      "median": 1200.0,
+      "p25": 1171.5,
+      "p75": 1334.2,
+      "min": 1000,
+      "max": 1695
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      10,
+      6,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      46.9,
+      31.2,
+      18.8,
+      3.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "f",
+     "participants": 16,
+     "rated": 16,
+     "unrated": 0,
+     "rating": {
+      "mean": 1142.8,
+      "median": 1072.5,
+      "p25": 1000.0,
+      "p75": 1247.5,
+      "min": 1000,
+      "max": 1454
+     },
+     "bandCounts": [
+      0,
+      0,
+      10,
+      4,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      62.5,
+      25.0,
+      12.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "all",
+     "participants": 84,
+     "rated": 84,
+     "unrated": 0,
+     "rating": {
+      "mean": 1224.1,
+      "median": 1203.5,
+      "p25": 1050.0,
+      "p75": 1353.5,
+      "min": 1000,
+      "max": 1750
+     },
+     "bandCounts": [
+      0,
+      0,
+      42,
+      26,
+      13,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      50.0,
+      31.0,
+      15.5,
+      3.6
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "m",
+     "participants": 48,
+     "rated": 48,
+     "unrated": 0,
+     "rating": {
+      "mean": 1226.4,
+      "median": 1180.5,
+      "p25": 1041.5,
+      "p75": 1396.8,
+      "min": 1000,
+      "max": 1750
+     },
+     "bandCounts": [
+      0,
+      0,
+      25,
+      11,
+      9,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      52.1,
+      22.9,
+      18.8,
+      6.2
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "f",
+     "participants": 36,
+     "rated": 36,
+     "unrated": 0,
+     "rating": {
+      "mean": 1221.2,
+      "median": 1220.0,
+      "p25": 1079.5,
+      "p75": 1342.2,
+      "min": 1000,
+      "max": 1579
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      15,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      47.2,
+      41.7,
+      11.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "all",
+     "participants": 63,
+     "rated": 63,
+     "unrated": 0,
+     "rating": {
+      "mean": 1363.7,
+      "median": 1349.0,
+      "p25": 1231.0,
+      "p75": 1473.5,
+      "min": 1000,
+      "max": 1900
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      24,
+      18,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      20.6,
+      38.1,
+      28.6,
+      12.7
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "m",
+     "participants": 38,
+     "rated": 38,
+     "unrated": 0,
+     "rating": {
+      "mean": 1404.2,
+      "median": 1394.5,
+      "p25": 1232.5,
+      "p75": 1560.2,
+      "min": 1017,
+      "max": 1900
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      13,
+      11,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.8,
+      34.2,
+      28.9,
+      21.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "f",
+     "participants": 25,
+     "rated": 25,
+     "unrated": 0,
+     "rating": {
+      "mean": 1302.2,
+      "median": 1301.0,
+      "p25": 1194.0,
+      "p75": 1405.0,
+      "min": 1000,
+      "max": 1597
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      11,
+      7,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      28.0,
+      44.0,
+      28.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "all",
+     "participants": 56,
+     "rated": 56,
+     "unrated": 0,
+     "rating": {
+      "mean": 1389.4,
+      "median": 1379.5,
+      "p25": 1170.2,
+      "p75": 1551.0,
+      "min": 1000,
+      "max": 2128
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      15,
+      14,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      26.8,
+      26.8,
+      25.0,
+      21.4
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "m",
+     "participants": 35,
+     "rated": 35,
+     "unrated": 0,
+     "rating": {
+      "mean": 1436.2,
+      "median": 1437.0,
+      "p25": 1217.5,
+      "p75": 1640.0,
+      "min": 1000,
+      "max": 2128
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      7,
+      9,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      22.9,
+      20.0,
+      25.7,
+      31.4
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "f",
+     "participants": 21,
+     "rated": 21,
+     "unrated": 0,
+     "rating": {
+      "mean": 1311.3,
+      "median": 1262.0,
+      "p25": 1153.0,
+      "p75": 1428.0,
+      "min": 1042,
+      "max": 1820
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      8,
+      5,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.3,
+      38.1,
+      23.8,
+      4.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "all",
+     "participants": 437,
+     "rated": 437,
+     "unrated": 0,
+     "rating": {
+      "mean": 1340.2,
+      "median": 1325.0,
+      "p25": 1152.0,
+      "p75": 1481.0,
+      "min": 1000,
+      "max": 2037
+     },
+     "bandCounts": [
+      0,
+      0,
+      140,
+      134,
+      95,
+      68
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.0,
+      30.7,
+      21.7,
+      15.6
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "m",
+     "participants": 276,
+     "rated": 276,
+     "unrated": 0,
+     "rating": {
+      "mean": 1352.5,
+      "median": 1343.0,
+      "p25": 1154.2,
+      "p75": 1507.8,
+      "min": 1000,
+      "max": 2037
+     },
+     "bandCounts": [
+      0,
+      0,
+      87,
+      81,
+      59,
+      49
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      31.5,
+      29.3,
+      21.4,
+      17.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "f",
+     "participants": 161,
+     "rated": 161,
+     "unrated": 0,
+     "rating": {
+      "mean": 1319.0,
+      "median": 1301.0,
+      "p25": 1152.0,
+      "p75": 1462.0,
+      "min": 1000,
+      "max": 1898
+     },
+     "bandCounts": [
+      0,
+      0,
+      53,
+      53,
+      36,
+      19
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.9,
+      32.9,
+      22.4,
+      11.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "all",
+     "participants": 79,
+     "rated": 79,
+     "unrated": 0,
+     "rating": {
+      "mean": 1194.7,
+      "median": 1156.0,
+      "p25": 1048.5,
+      "p75": 1316.5,
+      "min": 1000,
+      "max": 1741
+     },
+     "bandCounts": [
+      0,
+      0,
+      47,
+      23,
+      6,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      59.5,
+      29.1,
+      7.6,
+      3.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "m",
+     "participants": 53,
+     "rated": 53,
+     "unrated": 0,
+     "rating": {
+      "mean": 1203.8,
+      "median": 1156.0,
+      "p25": 1047.0,
+      "p75": 1332.0,
+      "min": 1000,
+      "max": 1741
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      12,
+      5,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      62.3,
+      22.6,
+      9.4,
+      5.7
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "f",
+     "participants": 26,
+     "rated": 26,
+     "unrated": 0,
+     "rating": {
+      "mean": 1176.3,
+      "median": 1172.0,
+      "p25": 1053.5,
+      "p75": 1252.2,
+      "min": 1000,
+      "max": 1404
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      11,
+      1,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      53.8,
+      42.3,
+      3.8,
+      0.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "all",
+     "participants": 134,
+     "rated": 134,
+     "unrated": 0,
+     "rating": {
+      "mean": 1287.3,
+      "median": 1292.5,
+      "p25": 1130.2,
+      "p75": 1421.2,
+      "min": 1000,
+      "max": 1818
+     },
+     "bandCounts": [
+      0,
+      0,
+      46,
+      52,
+      29,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.3,
+      38.8,
+      21.6,
+      5.2
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "m",
+     "participants": 91,
+     "rated": 91,
+     "unrated": 0,
+     "rating": {
+      "mean": 1298.4,
+      "median": 1313.0,
+      "p25": 1137.0,
+      "p75": 1436.0,
+      "min": 1000,
+      "max": 1818
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      34,
+      21,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.0,
+      37.4,
+      23.1,
+      6.6
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "f",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1263.8,
+      "median": 1285.0,
+      "p25": 1130.5,
+      "p75": 1372.0,
+      "min": 1000,
+      "max": 1604
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      18,
+      8,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      37.2,
+      41.9,
+      18.6,
+      2.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "all",
+     "participants": 121,
+     "rated": 121,
+     "unrated": 0,
+     "rating": {
+      "mean": 1375.7,
+      "median": 1346.0,
+      "p25": 1190.0,
+      "p75": 1533.0,
+      "min": 1000,
+      "max": 1863
+     },
+     "bandCounts": [
+      0,
+      0,
+      32,
+      34,
+      32,
+      23
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      26.4,
+      28.1,
+      26.4,
+      19.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "m",
+     "participants": 78,
+     "rated": 78,
+     "unrated": 0,
+     "rating": {
+      "mean": 1390.3,
+      "median": 1360.0,
+      "p25": 1213.0,
+      "p75": 1552.2,
+      "min": 1000,
+      "max": 1863
+     },
+     "bandCounts": [
+      0,
+      0,
+      18,
+      24,
+      19,
+      17
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      23.1,
+      30.8,
+      24.4,
+      21.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "f",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1349.2,
+      "median": 1325.0,
+      "p25": 1173.0,
+      "p75": 1499.0,
+      "min": 1000,
+      "max": 1791
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      10,
+      13,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.6,
+      23.3,
+      30.2,
+      14.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "all",
+     "participants": 103,
+     "rated": 103,
+     "unrated": 0,
+     "rating": {
+      "mean": 1478.8,
+      "median": 1470.0,
+      "p25": 1294.5,
+      "p75": 1683.5,
+      "min": 1000,
+      "max": 2037
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      25,
+      28,
+      35
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      14.6,
+      24.3,
+      27.2,
+      34.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "m",
+     "participants": 54,
+     "rated": 54,
+     "unrated": 0,
+     "rating": {
+      "mean": 1535.4,
+      "median": 1515.5,
+      "p25": 1386.0,
+      "p75": 1743.5,
+      "min": 1000,
+      "max": 2037
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      11,
+      14,
+      23
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      11.1,
+      20.4,
+      25.9,
+      42.6
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "f",
+     "participants": 49,
+     "rated": 49,
+     "unrated": 0,
+     "rating": {
+      "mean": 1416.5,
+      "median": 1430.0,
+      "p25": 1249.0,
+      "p75": 1595.0,
+      "min": 1000,
+      "max": 1898
+     },
+     "bandCounts": [
+      0,
+      0,
+      9,
+      14,
+      14,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      18.4,
+      28.6,
+      28.6,
+      24.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "all",
+     "participants": 461,
+     "rated": 461,
+     "unrated": 0,
+     "rating": {
+      "mean": 1379.6,
+      "median": 1379.0,
+      "p25": 1204.0,
+      "p75": 1555.0,
+      "min": 1000,
+      "max": 2044
+     },
+     "bandCounts": [
+      0,
+      0,
+      115,
+      125,
+      125,
+      96
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.9,
+      27.1,
+      27.1,
+      20.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "m",
+     "participants": 304,
+     "rated": 304,
+     "unrated": 0,
+     "rating": {
+      "mean": 1384.1,
+      "median": 1370.5,
+      "p25": 1205.8,
+      "p75": 1571.5,
+      "min": 1000,
+      "max": 2044
+     },
+     "bandCounts": [
+      0,
+      0,
+      74,
+      85,
+      80,
+      65
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.3,
+      28.0,
+      26.3,
+      21.4
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "f",
+     "participants": 157,
+     "rated": 157,
+     "unrated": 0,
+     "rating": {
+      "mean": 1370.7,
+      "median": 1383.0,
+      "p25": 1197.0,
+      "p75": 1528.0,
+      "min": 1000,
+      "max": 1890
+     },
+     "bandCounts": [
+      0,
+      0,
+      41,
+      40,
+      45,
+      31
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      26.1,
+      25.5,
+      28.7,
+      19.7
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "all",
+     "participants": 66,
+     "rated": 66,
+     "unrated": 0,
+     "rating": {
+      "mean": 1203.2,
+      "median": 1210.0,
+      "p25": 1000.0,
+      "p75": 1340.8,
+      "min": 1000,
+      "max": 1549
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      20,
+      13,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      50.0,
+      30.3,
+      19.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "m",
+     "participants": 41,
+     "rated": 41,
+     "unrated": 0,
+     "rating": {
+      "mean": 1208.2,
+      "median": 1245.0,
+      "p25": 1000.0,
+      "p75": 1340.0,
+      "min": 1000,
+      "max": 1541
+     },
+     "bandCounts": [
+      0,
+      0,
+      20,
+      13,
+      8,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      48.8,
+      31.7,
+      19.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "f",
+     "participants": 25,
+     "rated": 25,
+     "unrated": 0,
+     "rating": {
+      "mean": 1195.0,
+      "median": 1170.0,
+      "p25": 1000.0,
+      "p75": 1356.0,
+      "min": 1000,
+      "max": 1549
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      7,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      52.0,
+      28.0,
+      20.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "all",
+     "participants": 151,
+     "rated": 151,
+     "unrated": 0,
+     "rating": {
+      "mean": 1314.9,
+      "median": 1307.0,
+      "p25": 1118.5,
+      "p75": 1473.0,
+      "min": 1000,
+      "max": 1812
+     },
+     "bandCounts": [
+      0,
+      0,
+      49,
+      42,
+      45,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.5,
+      27.8,
+      29.8,
+      9.9
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "m",
+     "participants": 102,
+     "rated": 102,
+     "unrated": 0,
+     "rating": {
+      "mean": 1345.1,
+      "median": 1358.5,
+      "p25": 1160.2,
+      "p75": 1524.8,
+      "min": 1000,
+      "max": 1812
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      25,
+      32,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      29.4,
+      24.5,
+      31.4,
+      14.7
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "f",
+     "participants": 49,
+     "rated": 49,
+     "unrated": 0,
+     "rating": {
+      "mean": 1252.1,
+      "median": 1267.0,
+      "p25": 1086.0,
+      "p75": 1407.0,
+      "min": 1000,
+      "max": 1537
+     },
+     "bandCounts": [
+      0,
+      0,
+      19,
+      17,
+      13,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      38.8,
+      34.7,
+      26.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "all",
+     "participants": 123,
+     "rated": 123,
+     "unrated": 0,
+     "rating": {
+      "mean": 1410.3,
+      "median": 1426.0,
+      "p25": 1247.0,
+      "p75": 1581.5,
+      "min": 1000,
+      "max": 1930
+     },
+     "bandCounts": [
+      0,
+      0,
+      24,
+      36,
+      35,
+      28
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      19.5,
+      29.3,
+      28.5,
+      22.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "m",
+     "participants": 83,
+     "rated": 83,
+     "unrated": 0,
+     "rating": {
+      "mean": 1412.6,
+      "median": 1443.0,
+      "p25": 1220.5,
+      "p75": 1601.5,
+      "min": 1000,
+      "max": 1930
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      23,
+      22,
+      21
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      20.5,
+      27.7,
+      26.5,
+      25.3
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "f",
+     "participants": 40,
+     "rated": 40,
+     "unrated": 0,
+     "rating": {
+      "mean": 1405.6,
+      "median": 1402.5,
+      "p25": 1289.2,
+      "p75": 1539.0,
+      "min": 1000,
+      "max": 1845
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      13,
+      13,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      17.5,
+      32.5,
+      32.5,
+      17.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "all",
+     "participants": 121,
+     "rated": 121,
+     "unrated": 0,
+     "rating": {
+      "mean": 1525.1,
+      "median": 1531.0,
+      "p25": 1362.0,
+      "p75": 1693.0,
+      "min": 1000,
+      "max": 2044
+     },
+     "bandCounts": [
+      0,
+      0,
+      9,
+      27,
+      32,
+      53
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      7.4,
+      22.3,
+      26.4,
+      43.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "m",
+     "participants": 78,
+     "rated": 78,
+     "unrated": 0,
+     "rating": {
+      "mean": 1497.2,
+      "median": 1506.0,
+      "p25": 1323.2,
+      "p75": 1688.2,
+      "min": 1012,
+      "max": 2044
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      24,
+      18,
+      29
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      9.0,
+      30.8,
+      23.1,
+      37.2
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "f",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1575.7,
+      "median": 1611.0,
+      "p25": 1448.0,
+      "p75": 1695.5,
+      "min": 1000,
+      "max": 1890
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      3,
+      14,
+      24
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      4.7,
+      7.0,
+      32.6,
+      55.8
+     ]
+    }
+   ],
+   "charts": {
+    "participants": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        251,
+        437,
+        461
+       ],
+       "u9": [
+        48,
+        79,
+        66
+       ],
+       "u11": [
+        84,
+        134,
+        151
+       ],
+       "u13": [
+        63,
+        121,
+        123
+       ],
+       "u15": [
+        56,
+        103,
+        121
+       ]
+      },
+      "m": {
+       "all": [
+        153,
+        276,
+        304
+       ],
+       "u9": [
+        32,
+        53,
+        41
+       ],
+       "u11": [
+        48,
+        91,
+        102
+       ],
+       "u13": [
+        38,
+        78,
+        83
+       ],
+       "u15": [
+        35,
+        54,
+        78
+       ]
+      },
+      "f": {
+       "all": [
+        98,
+        161,
+        157
+       ],
+       "u9": [
+        16,
+        26,
+        25
+       ],
+       "u11": [
+        36,
+        43,
+        49
+       ],
+       "u13": [
+        25,
+        43,
+        40
+       ],
+       "u15": [
+        21,
+        49,
+        43
+       ]
+      }
+     }
+    },
+    "ratingMedian": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1259.0,
+        1325.0,
+        1379.0
+       ],
+       "u9": [
+        1199.0,
+        1156.0,
+        1210.0
+       ],
+       "u11": [
+        1203.5,
+        1292.5,
+        1307.0
+       ],
+       "u13": [
+        1349.0,
+        1346.0,
+        1426.0
+       ],
+       "u15": [
+        1379.5,
+        1470.0,
+        1531.0
+       ]
+      },
+      "m": {
+       "all": [
+        1268.0,
+        1343.0,
+        1370.5
+       ],
+       "u9": [
+        1200.0,
+        1156.0,
+        1245.0
+       ],
+       "u11": [
+        1180.5,
+        1313.0,
+        1358.5
+       ],
+       "u13": [
+        1394.5,
+        1360.0,
+        1443.0
+       ],
+       "u15": [
+        1437.0,
+        1515.5,
+        1506.0
+       ]
+      },
+      "f": {
+       "all": [
+        1246.0,
+        1301.0,
+        1383.0
+       ],
+       "u9": [
+        1072.5,
+        1172.0,
+        1170.0
+       ],
+       "u11": [
+        1220.0,
+        1285.0,
+        1267.0
+       ],
+       "u13": [
+        1301.0,
+        1325.0,
+        1402.5
+       ],
+       "u15": [
+        1262.0,
+        1430.0,
+        1611.0
+       ]
+      }
+     }
+    },
+    "ratingMean": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1294.6,
+        1340.2,
+        1379.6
+       ],
+       "u9": [
+        1216.6,
+        1194.7,
+        1203.2
+       ],
+       "u11": [
+        1224.1,
+        1287.3,
+        1314.9
+       ],
+       "u13": [
+        1363.7,
+        1375.7,
+        1410.3
+       ],
+       "u15": [
+        1389.4,
+        1478.8,
+        1525.1
+       ]
+      },
+      "m": {
+       "all": [
+        1324.2,
+        1352.5,
+        1384.1
+       ],
+       "u9": [
+        1253.5,
+        1203.8,
+        1208.2
+       ],
+       "u11": [
+        1226.4,
+        1298.4,
+        1345.1
+       ],
+       "u13": [
+        1404.2,
+        1390.3,
+        1412.6
+       ],
+       "u15": [
+        1436.2,
+        1535.4,
+        1497.2
+       ]
+      },
+      "f": {
+       "all": [
+        1248.4,
+        1319.0,
+        1370.7
+       ],
+       "u9": [
+        1142.8,
+        1176.3,
+        1195.0
+       ],
+       "u11": [
+        1221.2,
+        1263.8,
+        1252.1
+       ],
+       "u13": [
+        1302.2,
+        1349.2,
+        1405.6
+       ],
+       "u15": [
+        1311.3,
+        1416.5,
+        1575.7
+       ]
+      }
+     }
+    },
+    "ratingP25": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1130.0,
+        1152.0,
+        1204.0
+       ],
+       "u9": [
+        1070.2,
+        1048.5,
+        1000.0
+       ],
+       "u11": [
+        1050.0,
+        1130.2,
+        1118.5
+       ],
+       "u13": [
+        1231.0,
+        1190.0,
+        1247.0
+       ],
+       "u15": [
+        1170.2,
+        1294.5,
+        1362.0
+       ]
+      },
+      "m": {
+       "all": [
+        1148.0,
+        1154.2,
+        1205.8
+       ],
+       "u9": [
+        1171.5,
+        1047.0,
+        1000.0
+       ],
+       "u11": [
+        1041.5,
+        1137.0,
+        1160.2
+       ],
+       "u13": [
+        1232.5,
+        1213.0,
+        1220.5
+       ],
+       "u15": [
+        1217.5,
+        1386.0,
+        1323.2
+       ]
+      },
+      "f": {
+       "all": [
+        1105.0,
+        1152.0,
+        1197.0
+       ],
+       "u9": [
+        1000.0,
+        1053.5,
+        1000.0
+       ],
+       "u11": [
+        1079.5,
+        1130.5,
+        1086.0
+       ],
+       "u13": [
+        1194.0,
+        1173.0,
+        1289.2
+       ],
+       "u15": [
+        1153.0,
+        1249.0,
+        1448.0
+       ]
+      }
+     }
+    },
+    "ratingP75": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1437.5,
+        1481.0,
+        1555.0
+       ],
+       "u9": [
+        1303.5,
+        1316.5,
+        1340.8
+       ],
+       "u11": [
+        1353.5,
+        1421.2,
+        1473.0
+       ],
+       "u13": [
+        1473.5,
+        1533.0,
+        1581.5
+       ],
+       "u15": [
+        1551.0,
+        1683.5,
+        1693.0
+       ]
+      },
+      "m": {
+       "all": [
+        1470.0,
+        1507.8,
+        1571.5
+       ],
+       "u9": [
+        1334.2,
+        1332.0,
+        1340.0
+       ],
+       "u11": [
+        1396.8,
+        1436.0,
+        1524.8
+       ],
+       "u13": [
+        1560.2,
+        1552.2,
+        1601.5
+       ],
+       "u15": [
+        1640.0,
+        1743.5,
+        1688.2
+       ]
+      },
+      "f": {
+       "all": [
+        1369.2,
+        1462.0,
+        1528.0
+       ],
+       "u9": [
+        1247.5,
+        1252.2,
+        1356.0
+       ],
+       "u11": [
+        1342.2,
+        1372.0,
+        1407.0
+       ],
+       "u13": [
+        1405.0,
+        1499.0,
+        1539.0
+       ],
+       "u15": [
+        1428.0,
+        1595.0,
+        1695.5
+       ]
+      }
+     }
+    },
+    "bands": {
+     "years": [
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         37.8,
+         31.5,
+         21.1,
+         9.6
+        ],
+        [
+         0.0,
+         0.0,
+         32.0,
+         30.7,
+         21.7,
+         15.6
+        ],
+        [
+         0.0,
+         0.0,
+         24.9,
+         27.1,
+         27.1,
+         20.8
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         52.1,
+         29.2,
+         16.7,
+         2.1
+        ],
+        [
+         0.0,
+         0.0,
+         59.5,
+         29.1,
+         7.6,
+         3.8
+        ],
+        [
+         0.0,
+         0.0,
+         50.0,
+         30.3,
+         19.7,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         50.0,
+         31.0,
+         15.5,
+         3.6
+        ],
+        [
+         0.0,
+         0.0,
+         34.3,
+         38.8,
+         21.6,
+         5.2
+        ],
+        [
+         0.0,
+         0.0,
+         32.5,
+         27.8,
+         29.8,
+         9.9
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         20.6,
+         38.1,
+         28.6,
+         12.7
+        ],
+        [
+         0.0,
+         0.0,
+         26.4,
+         28.1,
+         26.4,
+         19.0
+        ],
+        [
+         0.0,
+         0.0,
+         19.5,
+         29.3,
+         28.5,
+         22.8
+        ]
+       ],
+       "u15": [
+        [
+         0.0,
+         0.0,
+         26.8,
+         26.8,
+         25.0,
+         21.4
+        ],
+        [
+         0.0,
+         0.0,
+         14.6,
+         24.3,
+         27.2,
+         34.0
+        ],
+        [
+         0.0,
+         0.0,
+         7.4,
+         22.3,
+         26.4,
+         43.8
+        ]
+       ]
+      },
+      "m": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         35.3,
+         26.8,
+         22.9,
+         15.0
+        ],
+        [
+         0.0,
+         0.0,
+         31.5,
+         29.3,
          21.4,
+         17.8
+        ],
+        [
+         0.0,
+         0.0,
+         24.3,
+         28.0,
+         26.3,
+         21.4
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         46.9,
+         31.2,
+         18.8,
+         3.1
+        ],
+        [
+         0.0,
+         0.0,
+         62.3,
+         22.6,
+         9.4,
+         5.7
+        ],
+        [
+         0.0,
+         0.0,
+         48.8,
+         31.7,
+         19.5,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         52.1,
+         22.9,
+         18.8,
+         6.2
+        ],
+        [
+         0.0,
+         0.0,
+         33.0,
+         37.4,
+         23.1,
+         6.6
+        ],
+        [
+         0.0,
+         0.0,
+         29.4,
+         24.5,
+         31.4,
+         14.7
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         15.8,
+         34.2,
+         28.9,
+         21.1
+        ],
+        [
+         0.0,
+         0.0,
+         23.1,
+         30.8,
+         24.4,
+         21.8
+        ],
+        [
+         0.0,
+         0.0,
+         20.5,
+         27.7,
+         26.5,
+         25.3
+        ]
+       ],
+       "u15": [
+        [
+         0.0,
+         0.0,
+         22.9,
+         20.0,
+         25.7,
+         31.4
+        ],
+        [
+         0.0,
+         0.0,
+         11.1,
+         20.4,
+         25.9,
+         42.6
+        ],
+        [
+         0.0,
+         0.0,
+         9.0,
+         30.8,
+         23.1,
+         37.2
+        ]
+       ]
+      },
+      "f": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         41.8,
+         38.8,
+         18.4,
+         1.0
+        ],
+        [
+         0.0,
+         0.0,
+         32.9,
+         32.9,
+         22.4,
+         11.8
+        ],
+        [
+         0.0,
+         0.0,
+         26.1,
+         25.5,
+         28.7,
+         19.7
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         62.5,
+         25.0,
+         12.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         53.8,
+         42.3,
+         3.8,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         52.0,
+         28.0,
+         20.0,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         47.2,
+         41.7,
+         11.1,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         37.2,
+         41.9,
+         18.6,
+         2.3
+        ],
+        [
+         0.0,
+         0.0,
+         38.8,
+         34.7,
+         26.5,
+         0.0
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         28.0,
+         44.0,
+         28.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         32.6,
+         23.3,
+         30.2,
+         14.0
+        ],
+        [
+         0.0,
+         0.0,
+         17.5,
+         32.5,
+         32.5,
+         17.5
+        ]
+       ],
+       "u15": [
+        [
+         0.0,
+         0.0,
+         33.3,
+         38.1,
+         23.8,
+         4.8
+        ],
+        [
+         0.0,
+         0.0,
+         18.4,
+         28.6,
+         28.6,
+         24.5
+        ],
+        [
+         0.0,
+         0.0,
+         4.7,
+         7.0,
+         32.6,
+         55.8
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "kamchatkaCup": {
+   "id": "kamchatkaCup",
+   "title": "Кубок Камчатки",
+   "place": "Петропавловск-Камчатский",
+   "source": "ФШР (ratings.ruchess.ru) — проведённые турниры 2017–2019, 2023 и 2026",
+   "notes": [
+    "В статистике — классические этапы ДКР «Кубок Камчатки» в Петропавловске-Камчатском за 2017–2019, 2023 и 2026 годы.",
+    "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+    "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
+    "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+    "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+    "В 2017 году проводились только группы до 9 и до 11 лет; в 2019 году группа до 15 лет была объединённой (юноши и девушки).",
+    "За 2024–2025 годы классические турниры серии в базе ФШР не найдены; в 2026 году в базе ФШР нет отдельного турнира девочек до 11 лет.",
+    "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам."
+   ],
+   "years": [
+    2017,
+    2018,
+    2019,
+    2023,
+    2026
+   ],
+   "preliminaryYears": [],
+   "tournaments": [
+    {
+     "year": 2017,
+     "band": "u9",
+     "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
+     "id": 14951,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/14951"
+    },
+    {
+     "year": 2017,
+     "band": "u9",
+     "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
+     "id": 14952,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/14952"
+    },
+    {
+     "year": 2017,
+     "band": "u11",
+     "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
+     "id": 14949,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/14949"
+    },
+    {
+     "year": 2017,
+     "band": "u11",
+     "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
+     "id": 14950,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/14950"
+    },
+    {
+     "year": 2018,
+     "band": "u9",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди девочек до 9 лет",
+     "id": 31713,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31713"
+    },
+    {
+     "year": 2018,
+     "band": "u9",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди мальчиков до 9 лет",
+     "id": 31714,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31714"
+    },
+    {
+     "year": 2018,
+     "band": "u11",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди мальчиков до 11 лет",
+     "id": 31266,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31266"
+    },
+    {
+     "year": 2018,
+     "band": "u11",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди девочек до 11 лет",
+     "id": 31268,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31268"
+    },
+    {
+     "year": 2018,
+     "band": "u13",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди девушек до 13 лет",
+     "id": 31256,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31256"
+    },
+    {
+     "year": 2018,
+     "band": "u13",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди юношей до 13 лет",
+     "id": 31259,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31259"
+    },
+    {
+     "year": 2018,
+     "band": "u15",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди юношей до 15 лет",
+     "id": 31254,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31254"
+    },
+    {
+     "year": 2018,
+     "band": "u15",
+     "title": "Этап Кубка России по классическим шахматам \"Кубок Камчатки - 2018\" среди девушек до 15 лет",
+     "id": 31255,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31255"
+    },
+    {
+     "year": 2019,
+     "band": "u9",
+     "title": "Этап соревнований на Кубок России по шахматам \"Кубок Камчатки - 2019\" среди девочек до 9 лет",
+     "id": 53388,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53388"
+    },
+    {
+     "year": 2019,
+     "band": "u9",
+     "title": "Этап соревнований на Кубок России по шахматам среди мальчиков до 9 лет \"Кубок Камчатки - 2019\"",
+     "id": 53450,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53450"
+    },
+    {
+     "year": 2019,
+     "band": "u11",
+     "title": "Этап соревнований на Кубок России по шахматам среди девочек до 11 лет \"Кубок Камчатки - 2019\"",
+     "id": 53452,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53452"
+    },
+    {
+     "year": 2019,
+     "band": "u11",
+     "title": "Этап соревнований на Кубок России по шахматам среди мальчиков до 11 лет \"Кубок Камчатки - 2019\"",
+     "id": 53453,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53453"
+    },
+    {
+     "year": 2019,
+     "band": "u13",
+     "title": "Этап соревнований на Кубок России по шахматам среди девочек до 13 лет \"Кубок Камчатки - 2019\"",
+     "id": 53454,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53454"
+    },
+    {
+     "year": 2019,
+     "band": "u13",
+     "title": "Этап соревнований на Кубок России по шахматам среди мальчиков до 13 лет \"Кубок Камчатки - 2019\"",
+     "id": 53455,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53455"
+    },
+    {
+     "year": 2019,
+     "band": "u15",
+     "title": "Этап соревнований на Кубок России по шахматам среди юношей и девушек до 15 лет \"Кубок Камчатки - 2019\"",
+     "id": 53456,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/53456"
+    },
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (Мальчики до 9 лет)",
+     "id": 138437,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138437"
+    },
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (девочки до 9 лет)",
+     "id": 138441,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138441"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (мальчики - 11)",
+     "id": 138378,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138378"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (девочки до 11 лет)",
+     "id": 138438,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138438"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (мальчики-13)",
+     "id": 138377,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138377"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (девочки до 13 лет)",
+     "id": 138439,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138439"
+    },
+    {
+     "year": 2023,
+     "band": "u15",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" (юноши -15)",
+     "id": 138375,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138375"
+    },
+    {
+     "year": 2023,
+     "band": "u15",
+     "title": "Всероссийские соревнования по шахматам \"Кубок Камчатки\" среди девушек до 15 лет",
+     "id": 138440,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138440"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Кубок Камчатки - этап ДКР среди девочек до 9 лет",
+     "id": 237797,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237797"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Кубок Камчатки - этап ДКР среди мальчиков до 9 лет",
+     "id": 237798,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237798"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Кубок Камчатки - этап ДКР среди мальчиков до 11 лет",
+     "id": 238000,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238000"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Кубок Камчатки - этап ДКР среди девочек до 13 лет",
+     "id": 237986,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237986"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Кубок Камчатки - этап ДКР среди мальчиков до 13 лет",
+     "id": 237989,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237989"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Кубок Камчатки - этап ДКР среди девушек до 15 лет",
+     "id": 237970,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237970"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Кубок Камчатки - этап ДКР среди юношей до 15 лет",
+     "id": 237978,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/237978"
+    }
+   ],
+   "facts": [
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "all",
+     "participants": 99,
+     "rated": 99,
+     "unrated": 0,
+     "rating": {
+      "mean": 1345.6,
+      "median": 1354.0,
+      "p25": 1172.5,
+      "p75": 1554.0,
+      "min": 1000,
+      "max": 1861
+     },
+     "bandCounts": [
+      0,
+      0,
+      27,
+      28,
+      25,
+      19
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      27.3,
+      28.3,
+      25.3,
+      19.2
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "m",
+     "participants": 63,
+     "rated": 63,
+     "unrated": 0,
+     "rating": {
+      "mean": 1337.1,
+      "median": 1316.0,
+      "p25": 1048.5,
+      "p75": 1560.0,
+      "min": 1000,
+      "max": 1861
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      13,
+      16,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.3,
+      20.6,
+      25.4,
+      20.6
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "f",
+     "participants": 36,
+     "rated": 36,
+     "unrated": 0,
+     "rating": {
+      "mean": 1360.3,
+      "median": 1358.5,
+      "p25": 1250.0,
+      "p75": 1526.5,
+      "min": 1000,
+      "max": 1648
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      15,
+      9,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      16.7,
+      41.7,
+      25.0,
+      16.7
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "all",
+     "participants": 42,
+     "rated": 42,
+     "unrated": 0,
+     "rating": {
+      "mean": 1166.4,
+      "median": 1231.5,
+      "p25": 1000.0,
+      "p75": 1259.0,
+      "min": 1000,
+      "max": 1510
+     },
+     "bandCounts": [
+      0,
+      0,
+      20,
+      19,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      47.6,
+      45.2,
+      7.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "m",
+     "participants": 32,
+     "rated": 32,
+     "unrated": 0,
+     "rating": {
+      "mean": 1162.7,
+      "median": 1155.5,
+      "p25": 1000.0,
+      "p75": 1272.0,
+      "min": 1000,
+      "max": 1510
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      12,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      53.1,
+      37.5,
+      9.4,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "f",
+     "participants": 10,
+     "rated": 10,
+     "unrated": 0,
+     "rating": {
+      "mean": 1178.4,
+      "median": 1250.0,
+      "p25": 1061.0,
+      "p75": 1250.0,
+      "min": 1000,
+      "max": 1277
+     },
+     "bandCounts": [
+      0,
+      0,
+      3,
+      7,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      30.0,
+      70.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "all",
+     "participants": 57,
+     "rated": 57,
+     "unrated": 0,
+     "rating": {
+      "mean": 1477.6,
+      "median": 1519.0,
+      "p25": 1377.0,
+      "p75": 1627.0,
+      "min": 1000,
+      "max": 1861
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      9,
+      22,
+      19
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      12.3,
+      15.8,
+      38.6,
+      33.3
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "m",
+     "participants": 31,
+     "rated": 31,
+     "unrated": 0,
+     "rating": {
+      "mean": 1517.2,
+      "median": 1562.0,
+      "p25": 1431.5,
+      "p75": 1650.0,
+      "min": 1031,
+      "max": 1861
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      1,
+      13,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      12.9,
+      3.2,
+      41.9,
+      41.9
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "f",
+     "participants": 26,
+     "rated": 26,
+     "unrated": 0,
+     "rating": {
+      "mean": 1430.3,
+      "median": 1442.5,
+      "p25": 1323.2,
+      "p75": 1591.0,
+      "min": 1000,
+      "max": 1648
+     },
+     "bandCounts": [
+      0,
+      0,
+      3,
+      8,
+      9,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      11.5,
+      30.8,
+      34.6,
+      23.1
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "all",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "m",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "f",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "all",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "m",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "f",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "all",
+     "participants": 163,
+     "rated": 163,
+     "unrated": 0,
+     "rating": {
+      "mean": 1457.9,
+      "median": 1447.0,
+      "p25": 1283.0,
+      "p75": 1671.5,
+      "min": 1000,
+      "max": 2061
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      42,
+      35,
+      56
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      18.4,
+      25.8,
+      21.5,
+      34.4
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "m",
+     "participants": 103,
+     "rated": 103,
+     "unrated": 0,
+     "rating": {
+      "mean": 1511.0,
+      "median": 1528.0,
+      "p25": 1363.5,
+      "p75": 1683.0,
+      "min": 1000,
+      "max": 2061
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      18,
+      28,
+      43
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      13.6,
+      17.5,
+      27.2,
+      41.7
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "f",
+     "participants": 60,
+     "rated": 60,
+     "unrated": 0,
+     "rating": {
+      "mean": 1366.7,
+      "median": 1346.0,
+      "p25": 1191.0,
+      "p75": 1536.8,
+      "min": 1000,
+      "max": 2047
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      24,
+      7,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      26.7,
+      40.0,
+      11.7,
+      21.7
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "all",
+     "participants": 34,
+     "rated": 34,
+     "unrated": 0,
+     "rating": {
+      "mean": 1134.5,
+      "median": 1079.5,
+      "p25": 1000.0,
+      "p75": 1233.8,
+      "min": 1000,
+      "max": 1489
+     },
+     "bandCounts": [
+      0,
+      0,
+      24,
+      8,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.6,
+      23.5,
+      5.9,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "m",
+     "participants": 21,
+     "rated": 21,
+     "unrated": 0,
+     "rating": {
+      "mean": 1164.1,
+      "median": 1118.0,
+      "p25": 1000.0,
+      "p75": 1317.0,
+      "min": 1000,
+      "max": 1489
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      6,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      61.9,
+      28.6,
+      9.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "f",
+     "participants": 13,
+     "rated": 13,
+     "unrated": 0,
+     "rating": {
+      "mean": 1086.8,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1111.0,
+      "min": 1000,
+      "max": 1376
+     },
+     "bandCounts": [
+      0,
+      0,
+      11,
+      2,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      84.6,
+      15.4,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "all",
+     "participants": 60,
+     "rated": 60,
+     "unrated": 0,
+     "rating": {
+      "mean": 1409.8,
+      "median": 1401.5,
+      "p25": 1333.5,
+      "p75": 1488.2,
+      "min": 1099,
+      "max": 1776
+     },
+     "bandCounts": [
+      0,
+      0,
+      5,
+      25,
+      23,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      8.3,
+      41.7,
+      38.3,
+      11.7
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "m",
+     "participants": 37,
+     "rated": 37,
+     "unrated": 0,
+     "rating": {
+      "mean": 1463.4,
+      "median": 1455.0,
+      "p25": 1369.0,
+      "p75": 1516.0,
+      "min": 1182,
+      "max": 1776
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      11,
+      19,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      2.7,
+      29.7,
+      51.4,
+      16.2
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "f",
+     "participants": 23,
+     "rated": 23,
+     "unrated": 0,
+     "rating": {
+      "mean": 1323.8,
+      "median": 1330.0,
+      "p25": 1225.0,
+      "p75": 1395.5,
+      "min": 1099,
+      "max": 1639
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      14,
+      4,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      17.4,
+      60.9,
+      17.4,
+      4.3
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "all",
+     "participants": 40,
+     "rated": 40,
+     "unrated": 0,
+     "rating": {
+      "mean": 1654.0,
+      "median": 1672.0,
+      "p25": 1556.2,
+      "p75": 1773.0,
+      "min": 1245,
+      "max": 2061
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      6,
+      7,
+      27
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      15.0,
+      17.5,
+      67.5
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "m",
+     "participants": 28,
+     "rated": 28,
+     "unrated": 0,
+     "rating": {
+      "mean": 1688.9,
+      "median": 1672.0,
+      "p25": 1610.0,
+      "p75": 1773.0,
+      "min": 1293,
+      "max": 2061
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      1,
+      6,
+      21
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      3.6,
+      21.4,
+      75.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "f",
+     "participants": 12,
+     "rated": 12,
+     "unrated": 0,
+     "rating": {
+      "mean": 1572.5,
+      "median": 1619.5,
+      "p25": 1373.8,
+      "p75": 1725.5,
+      "min": 1245,
+      "max": 2047
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      5,
+      1,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      41.7,
+      8.3,
+      50.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "all",
+     "participants": 29,
+     "rated": 29,
+     "unrated": 0,
+     "rating": {
+      "mean": 1665.8,
+      "median": 1698.0,
+      "p25": 1610.0,
+      "p75": 1785.0,
+      "min": 1000,
+      "max": 1970
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      3,
+      3,
+      22
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      3.4,
+      10.3,
+      10.3,
+      75.9
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "m",
+     "participants": 17,
+     "rated": 17,
+     "unrated": 0,
+     "rating": {
+      "mean": 1750.2,
+      "median": 1761.0,
+      "p25": 1677.0,
+      "p75": 1785.0,
+      "min": 1597,
+      "max": 1970
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      1,
+      16
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      5.9,
+      94.1
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "f",
+     "participants": 12,
+     "rated": 12,
+     "unrated": 0,
+     "rating": {
+      "mean": 1546.2,
+      "median": 1566.0,
+      "p25": 1373.0,
+      "p75": 1739.2,
+      "min": 1000,
+      "max": 1965
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      3,
+      2,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      8.3,
+      25.0,
+      16.7,
+      50.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "all",
+     "participants": 157,
+     "rated": 157,
+     "unrated": 0,
+     "rating": {
+      "mean": 1415.8,
+      "median": 1404.0,
+      "p25": 1220.0,
+      "p75": 1600.0,
+      "min": 1000,
+      "max": 2076
+     },
+     "bandCounts": [
+      0,
+      0,
+      34,
+      43,
+      40,
+      40
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      21.7,
+      27.4,
+      25.5,
+      25.5
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "m",
+     "participants": 103,
+     "rated": 103,
+     "unrated": 0,
+     "rating": {
+      "mean": 1463.1,
+      "median": 1447.0,
+      "p25": 1272.5,
+      "p75": 1663.0,
+      "min": 1000,
+      "max": 2076
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      29,
+      27,
+      32
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      14.6,
+      28.2,
+      26.2,
+      31.1
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "f",
+     "participants": 54,
+     "rated": 54,
+     "unrated": 0,
+     "rating": {
+      "mean": 1325.7,
+      "median": 1305.5,
+      "p25": 1121.8,
+      "p75": 1474.5,
+      "min": 1000,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      19,
+      14,
+      13,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      35.2,
+      25.9,
+      24.1,
+      14.8
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "all",
+     "participants": 29,
+     "rated": 29,
+     "unrated": 0,
+     "rating": {
+      "mean": 1088.3,
+      "median": 1016.0,
+      "p25": 1000.0,
+      "p75": 1190.0,
+      "min": 1000,
+      "max": 1382
+     },
+     "bandCounts": [
+      0,
+      0,
+      22,
+      7,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      75.9,
+      24.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "m",
+     "participants": 18,
+     "rated": 18,
+     "unrated": 0,
+     "rating": {
+      "mean": 1119.2,
+      "median": 1082.5,
+      "p25": 1000.0,
+      "p75": 1215.2,
+      "min": 1000,
+      "max": 1382
+     },
+     "bandCounts": [
+      0,
+      0,
+      12,
+      6,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      66.7,
+      33.3,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "f",
+     "participants": 11,
+     "rated": 11,
+     "unrated": 0,
+     "rating": {
+      "mean": 1037.6,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1008.0,
+      "min": 1000,
+      "max": 1208
+     },
+     "bandCounts": [
+      0,
+      0,
+      10,
+      1,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      90.9,
+      9.1,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "all",
+     "participants": 60,
+     "rated": 60,
+     "unrated": 0,
+     "rating": {
+      "mean": 1351.7,
+      "median": 1325.0,
+      "p25": 1236.2,
+      "p75": 1436.5,
+      "min": 1000,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      10,
+      30,
+      13,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      16.7,
+      50.0,
+      21.7,
+      11.7
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "m",
+     "participants": 37,
+     "rated": 37,
+     "unrated": 0,
+     "rating": {
+      "mean": 1400.6,
+      "median": 1341.0,
+      "p25": 1289.0,
+      "p75": 1520.0,
+      "min": 1182,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      20,
+      8,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      5.4,
+      54.1,
+      21.6,
+      18.9
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "f",
+     "participants": 23,
+     "rated": 23,
+     "unrated": 0,
+     "rating": {
+      "mean": 1273.2,
+      "median": 1267.0,
+      "p25": 1158.0,
+      "p75": 1365.0,
+      "min": 1000,
+      "max": 1597
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      10,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.8,
+      43.5,
+      21.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "all",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1544.7,
+      "median": 1545.0,
+      "p25": 1460.0,
+      "p75": 1656.5,
+      "min": 1071,
+      "max": 2005
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      4,
+      22,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      4.7,
+      9.3,
+      51.2,
+      34.9
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "m",
+     "participants": 28,
+     "rated": 28,
+     "unrated": 0,
+     "rating": {
+      "mean": 1551.9,
+      "median": 1537.0,
+      "p25": 1478.2,
+      "p75": 1658.5,
+      "min": 1194,
+      "max": 2005
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      2,
+      16,
+      9
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      3.6,
+      7.1,
+      57.1,
+      32.1
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "f",
+     "participants": 15,
+     "rated": 15,
+     "unrated": 0,
+     "rating": {
+      "mean": 1531.2,
+      "median": 1556.0,
+      "p25": 1460.0,
+      "p75": 1653.0,
+      "min": 1071,
+      "max": 1831
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      2,
+      6,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      6.7,
+      13.3,
+      40.0,
+      40.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "all",
+     "participants": 25,
+     "rated": 25,
+     "unrated": 0,
+     "rating": {
+      "mean": 1728.1,
+      "median": 1768.0,
+      "p25": 1599.0,
+      "p75": 1869.0,
+      "min": 1288,
+      "max": 2076
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      2,
+      5,
+      18
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      8.0,
+      20.0,
+      72.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "m",
+     "participants": 20,
+     "rated": 20,
+     "unrated": 0,
+     "rating": {
+      "mean": 1764.0,
+      "median": 1775.0,
+      "p25": 1674.8,
+      "p75": 1880.0,
+      "min": 1384,
+      "max": 2076
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      1,
+      3,
+      16
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      5.0,
+      15.0,
+      80.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "f",
+     "participants": 5,
+     "rated": 5,
+     "unrated": 0,
+     "rating": {
+      "mean": 1584.4,
+      "median": 1599.0,
+      "p25": 1459.0,
+      "p75": 1612.0,
+      "min": 1288,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      1,
+      2,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      20.0,
+      40.0,
+      40.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "all",
+     "participants": 178,
+     "rated": 178,
+     "unrated": 0,
+     "rating": {
+      "mean": 1303.5,
+      "median": 1296.0,
+      "p25": 1170.2,
+      "p75": 1444.5,
+      "min": 1000,
+      "max": 1849
+     },
+     "bandCounts": [
+      0,
+      0,
+      56,
+      69,
+      37,
+      16
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      31.5,
+      38.8,
+      20.8,
+      9.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "m",
+     "participants": 117,
+     "rated": 117,
+     "unrated": 0,
+     "rating": {
+      "mean": 1333.9,
+      "median": 1339.0,
+      "p25": 1207.0,
+      "p75": 1451.0,
+      "min": 1000,
+      "max": 1849
+     },
+     "bandCounts": [
+      0,
+      0,
+      28,
+      51,
+      27,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      23.9,
+      43.6,
+      23.1,
+      9.4
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "f",
+     "participants": 61,
+     "rated": 61,
+     "unrated": 0,
+     "rating": {
+      "mean": 1245.2,
+      "median": 1243.0,
+      "p25": 1033.0,
+      "p75": 1395.0,
+      "min": 1000,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      28,
+      18,
+      10,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      45.9,
+      29.5,
+      16.4,
+      8.2
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "all",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1107.8,
+      "median": 1034.0,
+      "p25": 1000.0,
+      "p75": 1195.0,
+      "min": 1000,
+      "max": 1449
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      8,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      76.7,
+      18.6,
+      4.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "m",
+     "participants": 26,
+     "rated": 26,
+     "unrated": 0,
+     "rating": {
+      "mean": 1157.3,
+      "median": 1133.5,
+      "p25": 1000.0,
+      "p75": 1239.8,
+      "min": 1000,
+      "max": 1449
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      8,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      61.5,
+      30.8,
+      7.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "f",
+     "participants": 17,
+     "rated": 17,
+     "unrated": 0,
+     "rating": {
+      "mean": 1032.2,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1031.0,
+      "min": 1000,
+      "max": 1172
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      100.0,
+      0.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "all",
+     "participants": 55,
+     "rated": 55,
+     "unrated": 0,
+     "rating": {
+      "mean": 1268.8,
+      "median": 1256.0,
+      "p25": 1182.5,
+      "p75": 1352.5,
+      "min": 1000,
+      "max": 1594
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      27,
+      11,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      30.9,
+      49.1,
+      20.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "m",
+     "participants": 33,
+     "rated": 33,
+     "unrated": 0,
+     "rating": {
+      "mean": 1286.9,
+      "median": 1285.0,
+      "p25": 1204.0,
+      "p75": 1353.0,
+      "min": 1000,
+      "max": 1594
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      19,
+      6,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.2,
+      57.6,
+      18.2,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "f",
+     "participants": 22,
+     "rated": 22,
+     "unrated": 0,
+     "rating": {
+      "mean": 1241.7,
+      "median": 1239.0,
+      "p25": 1153.2,
+      "p75": 1328.8,
+      "min": 1000,
+      "max": 1507
+     },
+     "bandCounts": [
+      0,
+      0,
+      9,
+      8,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      40.9,
+      36.4,
+      22.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "all",
+     "participants": 50,
+     "rated": 50,
+     "unrated": 0,
+     "rating": {
+      "mean": 1380.7,
+      "median": 1364.0,
+      "p25": 1268.5,
+      "p75": 1497.0,
+      "min": 1046,
+      "max": 1747
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      24,
+      15,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      12.0,
+      48.0,
+      30.0,
+      10.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "m",
+     "participants": 37,
+     "rated": 37,
+     "unrated": 0,
+     "rating": {
+      "mean": 1386.4,
+      "median": 1371.0,
+      "p25": 1273.0,
+      "p75": 1488.0,
+      "min": 1046,
+      "max": 1747
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      17,
+      13,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      10.8,
+      45.9,
+      35.1,
+      8.1
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "f",
+     "participants": 13,
+     "rated": 13,
+     "unrated": 0,
+     "rating": {
+      "mean": 1364.7,
+      "median": 1337.0,
+      "p25": 1267.0,
+      "p75": 1529.0,
+      "min": 1063,
+      "max": 1637
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      7,
+      2,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.4,
+      53.8,
+      15.4,
+      15.4
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "all",
+     "participants": 30,
+     "rated": 30,
+     "unrated": 0,
+     "rating": {
+      "mean": 1518.8,
+      "median": 1497.0,
+      "p25": 1344.5,
+      "p75": 1710.5,
+      "min": 1238,
+      "max": 1849
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      10,
+      9,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      33.3,
+      30.0,
+      36.7
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "m",
+     "participants": 21,
+     "rated": 21,
+     "unrated": 0,
+     "rating": {
+      "mean": 1534.0,
+      "median": 1497.0,
+      "p25": 1361.0,
+      "p75": 1732.0,
+      "min": 1238,
+      "max": 1849
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      7,
+      6,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      33.3,
+      28.6,
+      38.1
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "f",
+     "participants": 9,
+     "rated": 9,
+     "unrated": 0,
+     "rating": {
+      "mean": 1483.2,
+      "median": 1497.0,
+      "p25": 1339.0,
+      "p75": 1601.0,
+      "min": 1269,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      3,
+      3,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      33.3,
+      33.3,
+      33.3
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "all",
+     "participants": 153,
+     "rated": 153,
+     "unrated": 0,
+     "rating": {
+      "mean": 1218.7,
+      "median": 1159.0,
+      "p25": 1039.0,
+      "p75": 1350.0,
+      "min": 1000,
+      "max": 1778
+     },
+     "bandCounts": [
+      0,
+      0,
+      85,
+      34,
+      27,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      55.6,
+      22.2,
+      17.6,
+      4.6
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "m",
+     "participants": 123,
+     "rated": 123,
+     "unrated": 0,
+     "rating": {
+      "mean": 1215.0,
+      "median": 1159.0,
+      "p25": 1040.0,
+      "p75": 1335.5,
+      "min": 1000,
+      "max": 1778
+     },
+     "bandCounts": [
+      0,
+      0,
+      71,
+      26,
+      20,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      57.7,
+      21.1,
+      16.3,
+      4.9
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "f",
+     "participants": 30,
+     "rated": 30,
+     "unrated": 0,
+     "rating": {
+      "mean": 1233.8,
+      "median": 1237.0,
+      "p25": 1013.0,
+      "p75": 1400.5,
+      "min": 1000,
+      "max": 1607
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      8,
+      7,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      46.7,
+      26.7,
+      23.3,
+      3.3
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "all",
+     "participants": 32,
+     "rated": 32,
+     "unrated": 0,
+     "rating": {
+      "mean": 1043.8,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1057.8,
+      "min": 1000,
+      "max": 1330
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      2,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      93.8,
+      6.2,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "m",
+     "participants": 22,
+     "rated": 22,
+     "unrated": 0,
+     "rating": {
+      "mean": 1046.8,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1059.2,
+      "min": 1000,
+      "max": 1330
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      1,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      95.5,
+      4.5,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "f",
+     "participants": 10,
+     "rated": 10,
+     "unrated": 0,
+     "rating": {
+      "mean": 1037.1,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1000.0,
+      "min": 1000,
+      "max": 1311
+     },
+     "bandCounts": [
+      0,
+      0,
+      9,
+      1,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      90.0,
+      10.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "all",
+     "participants": 44,
+     "rated": 44,
+     "unrated": 0,
+     "rating": {
+      "mean": 1150.4,
+      "median": 1121.5,
+      "p25": 1012.8,
+      "p75": 1228.2,
+      "min": 1000,
+      "max": 1580
+     },
+     "bandCounts": [
+      0,
+      0,
+      31,
+      9,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.5,
+      20.5,
+      9.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "m",
+     "participants": 44,
+     "rated": 44,
+     "unrated": 0,
+     "rating": {
+      "mean": 1150.4,
+      "median": 1121.5,
+      "p25": 1012.8,
+      "p75": 1228.2,
+      "min": 1000,
+      "max": 1580
+     },
+     "bandCounts": [
+      0,
+      0,
+      31,
+      9,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.5,
+      20.5,
+      9.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "f",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "all",
+     "participants": 53,
+     "rated": 53,
+     "unrated": 0,
+     "rating": {
+      "mean": 1273.8,
+      "median": 1269.0,
+      "p25": 1137.0,
+      "p75": 1401.0,
+      "min": 1000,
+      "max": 1735
+     },
+     "bandCounts": [
+      0,
+      0,
+      23,
+      16,
+      12,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      43.4,
+      30.2,
+      22.6,
+      3.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "m",
+     "participants": 44,
+     "rated": 44,
+     "unrated": 0,
+     "rating": {
+      "mean": 1281.3,
+      "median": 1281.5,
+      "p25": 1138.5,
+      "p75": 1413.2,
+      "min": 1000,
+      "max": 1735
+     },
+     "bandCounts": [
+      0,
+      0,
+      19,
+      13,
+      10,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      43.2,
+      29.5,
+      22.7,
+      4.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "f",
+     "participants": 9,
+     "rated": 9,
+     "unrated": 0,
+     "rating": {
+      "mean": 1237.0,
+      "median": 1201.0,
+      "p25": 1137.0,
+      "p75": 1380.0,
+      "min": 1052,
+      "max": 1462
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      3,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      44.4,
+      33.3,
+      22.2,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "all",
+     "participants": 24,
+     "rated": 24,
+     "unrated": 0,
+     "rating": {
+      "mean": 1455.4,
+      "median": 1435.0,
+      "p25": 1302.8,
+      "p75": 1570.5,
+      "min": 1135,
+      "max": 1778
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      7,
+      11,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      4.2,
+      29.2,
+      45.8,
+      20.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "m",
+     "participants": 13,
+     "rated": 13,
+     "unrated": 0,
+     "rating": {
+      "mean": 1493.8,
+      "median": 1440.0,
+      "p25": 1408.0,
+      "p75": 1651.0,
+      "min": 1266,
+      "max": 1778
+     },
+     "bandCounts": [
+      0,
+      0,
+      0,
+      3,
+      6,
+      4
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      0.0,
+      23.1,
+      46.2,
+      30.8
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "f",
+     "participants": 11,
+     "rated": 11,
+     "unrated": 0,
+     "rating": {
+      "mean": 1409.9,
+      "median": 1420.0,
+      "p25": 1282.5,
+      "p75": 1536.0,
+      "min": 1135,
+      "max": 1607
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      4,
+      5,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      9.1,
+      36.4,
+      45.5,
+      9.1
+     ]
+    }
+   ],
+   "charts": {
+    "participants": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        99,
+        163,
+        157,
+        178,
+        153
+       ],
+       "u9": [
+        42,
+        34,
+        29,
+        43,
+        32
+       ],
+       "u11": [
+        57,
+        60,
+        60,
+        55,
+        44
+       ],
+       "u13": [
+        0,
+        40,
+        43,
+        50,
+        53
+       ],
+       "u15": [
+        0,
+        29,
+        25,
+        30,
+        24
+       ]
+      },
+      "m": {
+       "all": [
+        63,
+        103,
+        103,
+        117,
+        123
+       ],
+       "u9": [
+        32,
+        21,
+        18,
+        26,
+        22
+       ],
+       "u11": [
+        31,
+        37,
+        37,
+        33,
+        44
+       ],
+       "u13": [
+        0,
+        28,
+        28,
+        37,
+        44
+       ],
+       "u15": [
+        0,
+        17,
+        20,
+        21,
+        13
+       ]
+      },
+      "f": {
+       "all": [
+        36,
+        60,
+        54,
+        61,
+        30
+       ],
+       "u9": [
+        10,
+        13,
+        11,
+        17,
+        10
+       ],
+       "u11": [
+        26,
+        23,
+        23,
+        22,
+        0
+       ],
+       "u13": [
+        0,
+        12,
+        15,
+        13,
+        9
+       ],
+       "u15": [
+        0,
+        12,
+        5,
+        9,
+        11
+       ]
+      }
+     }
+    },
+    "ratingMedian": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1354.0,
+        1447.0,
+        1404.0,
+        1296.0,
+        1159.0
+       ],
+       "u9": [
+        1231.5,
+        1079.5,
+        1016.0,
+        1034.0,
+        1000.0
+       ],
+       "u11": [
+        1519.0,
+        1401.5,
+        1325.0,
+        1256.0,
+        1121.5
+       ],
+       "u13": [
+        null,
+        1672.0,
+        1545.0,
+        1364.0,
+        1269.0
+       ],
+       "u15": [
+        null,
+        1698.0,
+        1768.0,
+        1497.0,
+        1435.0
+       ]
+      },
+      "m": {
+       "all": [
+        1316.0,
+        1528.0,
+        1447.0,
+        1339.0,
+        1159.0
+       ],
+       "u9": [
+        1155.5,
+        1118.0,
+        1082.5,
+        1133.5,
+        1000.0
+       ],
+       "u11": [
+        1562.0,
+        1455.0,
+        1341.0,
+        1285.0,
+        1121.5
+       ],
+       "u13": [
+        null,
+        1672.0,
+        1537.0,
+        1371.0,
+        1281.5
+       ],
+       "u15": [
+        null,
+        1761.0,
+        1775.0,
+        1497.0,
+        1440.0
+       ]
+      },
+      "f": {
+       "all": [
+        1358.5,
+        1346.0,
+        1305.5,
+        1243.0,
+        1237.0
+       ],
+       "u9": [
+        1250.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1442.5,
+        1330.0,
+        1267.0,
+        1239.0,
+        null
+       ],
+       "u13": [
+        null,
+        1619.5,
+        1556.0,
+        1337.0,
+        1201.0
+       ],
+       "u15": [
+        null,
+        1566.0,
+        1599.0,
+        1497.0,
+        1420.0
+       ]
+      }
+     }
+    },
+    "ratingMean": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1345.6,
+        1457.9,
+        1415.8,
+        1303.5,
+        1218.7
+       ],
+       "u9": [
+        1166.4,
+        1134.5,
+        1088.3,
+        1107.8,
+        1043.8
+       ],
+       "u11": [
+        1477.6,
+        1409.8,
+        1351.7,
+        1268.8,
+        1150.4
+       ],
+       "u13": [
+        null,
+        1654.0,
+        1544.7,
+        1380.7,
+        1273.8
+       ],
+       "u15": [
+        null,
+        1665.8,
+        1728.1,
+        1518.8,
+        1455.4
+       ]
+      },
+      "m": {
+       "all": [
+        1337.1,
+        1511.0,
+        1463.1,
+        1333.9,
+        1215.0
+       ],
+       "u9": [
+        1162.7,
+        1164.1,
+        1119.2,
+        1157.3,
+        1046.8
+       ],
+       "u11": [
+        1517.2,
+        1463.4,
+        1400.6,
+        1286.9,
+        1150.4
+       ],
+       "u13": [
+        null,
+        1688.9,
+        1551.9,
+        1386.4,
+        1281.3
+       ],
+       "u15": [
+        null,
+        1750.2,
+        1764.0,
+        1534.0,
+        1493.8
+       ]
+      },
+      "f": {
+       "all": [
+        1360.3,
+        1366.7,
+        1325.7,
+        1245.2,
+        1233.8
+       ],
+       "u9": [
+        1178.4,
+        1086.8,
+        1037.6,
+        1032.2,
+        1037.1
+       ],
+       "u11": [
+        1430.3,
+        1323.8,
+        1273.2,
+        1241.7,
+        null
+       ],
+       "u13": [
+        null,
+        1572.5,
+        1531.2,
+        1364.7,
+        1237.0
+       ],
+       "u15": [
+        null,
+        1546.2,
+        1584.4,
+        1483.2,
+        1409.9
+       ]
+      }
+     }
+    },
+    "ratingP25": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1172.5,
+        1283.0,
+        1220.0,
+        1170.2,
+        1039.0
+       ],
+       "u9": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1377.0,
+        1333.5,
+        1236.2,
+        1182.5,
+        1012.8
+       ],
+       "u13": [
+        null,
+        1556.2,
+        1460.0,
+        1268.5,
+        1137.0
+       ],
+       "u15": [
+        null,
+        1610.0,
+        1599.0,
+        1344.5,
+        1302.8
+       ]
+      },
+      "m": {
+       "all": [
+        1048.5,
+        1363.5,
+        1272.5,
+        1207.0,
+        1040.0
+       ],
+       "u9": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1431.5,
+        1369.0,
+        1289.0,
+        1204.0,
+        1012.8
+       ],
+       "u13": [
+        null,
+        1610.0,
+        1478.2,
+        1273.0,
+        1138.5
+       ],
+       "u15": [
+        null,
+        1677.0,
+        1674.8,
+        1361.0,
+        1408.0
+       ]
+      },
+      "f": {
+       "all": [
+        1250.0,
+        1191.0,
+        1121.8,
+        1033.0,
+        1013.0
+       ],
+       "u9": [
+        1061.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1323.2,
+        1225.0,
+        1158.0,
+        1153.2,
+        null
+       ],
+       "u13": [
+        null,
+        1373.8,
+        1460.0,
+        1267.0,
+        1137.0
+       ],
+       "u15": [
+        null,
+        1373.0,
+        1459.0,
+        1339.0,
+        1282.5
+       ]
+      }
+     }
+    },
+    "ratingP75": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1554.0,
+        1671.5,
+        1600.0,
+        1444.5,
+        1350.0
+       ],
+       "u9": [
+        1259.0,
+        1233.8,
+        1190.0,
+        1195.0,
+        1057.8
+       ],
+       "u11": [
+        1627.0,
+        1488.2,
+        1436.5,
+        1352.5,
+        1228.2
+       ],
+       "u13": [
+        null,
+        1773.0,
+        1656.5,
+        1497.0,
+        1401.0
+       ],
+       "u15": [
+        null,
+        1785.0,
+        1869.0,
+        1710.5,
+        1570.5
+       ]
+      },
+      "m": {
+       "all": [
+        1560.0,
+        1683.0,
+        1663.0,
+        1451.0,
+        1335.5
+       ],
+       "u9": [
+        1272.0,
+        1317.0,
+        1215.2,
+        1239.8,
+        1059.2
+       ],
+       "u11": [
+        1650.0,
+        1516.0,
+        1520.0,
+        1353.0,
+        1228.2
+       ],
+       "u13": [
+        null,
+        1773.0,
+        1658.5,
+        1488.0,
+        1413.2
+       ],
+       "u15": [
+        null,
+        1785.0,
+        1880.0,
+        1732.0,
+        1651.0
+       ]
+      },
+      "f": {
+       "all": [
+        1526.5,
+        1536.8,
+        1474.5,
+        1395.0,
+        1400.5
+       ],
+       "u9": [
+        1250.0,
+        1111.0,
+        1008.0,
+        1031.0,
+        1000.0
+       ],
+       "u11": [
+        1591.0,
+        1395.5,
+        1365.0,
+        1328.8,
+        null
+       ],
+       "u13": [
+        null,
+        1725.5,
+        1653.0,
+        1529.0,
+        1380.0
+       ],
+       "u15": [
+        null,
+        1739.2,
+        1612.0,
+        1601.0,
+        1536.0
+       ]
+      }
+     }
+    },
+    "bands": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2023,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         27.3,
+         28.3,
+         25.3,
+         19.2
+        ],
+        [
+         0.0,
+         0.0,
+         18.4,
+         25.8,
+         21.5,
+         34.4
+        ],
+        [
+         0.0,
+         0.0,
+         21.7,
+         27.4,
+         25.5,
+         25.5
+        ],
+        [
+         0.0,
+         0.0,
+         31.5,
+         38.8,
+         20.8,
+         9.0
+        ],
+        [
+         0.0,
+         0.0,
+         55.6,
+         22.2,
+         17.6,
+         4.6
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         47.6,
+         45.2,
+         7.1,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         70.6,
+         23.5,
+         5.9,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         75.9,
+         24.1,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         76.7,
+         18.6,
+         4.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         93.8,
+         6.2,
+         0.0,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         12.3,
+         15.8,
+         38.6,
+         33.3
+        ],
+        [
+         0.0,
+         0.0,
+         8.3,
+         41.7,
+         38.3,
+         11.7
+        ],
+        [
+         0.0,
+         0.0,
+         16.7,
+         50.0,
+         21.7,
+         11.7
+        ],
+        [
+         0.0,
+         0.0,
+         30.9,
+         49.1,
+         20.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         70.5,
+         20.5,
+         9.1,
+         0.0
+        ]
+       ],
+       "u13": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         15.0,
+         17.5,
+         67.5
+        ],
+        [
+         0.0,
+         0.0,
+         4.7,
+         9.3,
+         51.2,
+         34.9
+        ],
+        [
+         0.0,
+         0.0,
+         12.0,
+         48.0,
+         30.0,
+         10.0
+        ],
+        [
+         0.0,
+         0.0,
+         43.4,
+         30.2,
+         22.6,
+         3.8
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         3.4,
+         10.3,
+         10.3,
+         75.9
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         8.0,
+         20.0,
+         72.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         33.3,
+         30.0,
+         36.7
+        ],
+        [
+         0.0,
+         0.0,
+         4.2,
+         29.2,
+         45.8,
+         20.8
+        ]
+       ]
+      },
+      "m": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         33.3,
+         20.6,
+         25.4,
+         20.6
+        ],
+        [
+         0.0,
+         0.0,
+         13.6,
+         17.5,
+         27.2,
+         41.7
+        ],
+        [
+         0.0,
+         0.0,
+         14.6,
+         28.2,
+         26.2,
+         31.1
+        ],
+        [
+         0.0,
+         0.0,
+         23.9,
+         43.6,
+         23.1,
+         9.4
+        ],
+        [
+         0.0,
+         0.0,
+         57.7,
+         21.1,
+         16.3,
+         4.9
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         53.1,
+         37.5,
+         9.4,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         61.9,
+         28.6,
+         9.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         66.7,
+         33.3,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         61.5,
+         30.8,
+         7.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         95.5,
+         4.5,
+         0.0,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         12.9,
+         3.2,
+         41.9,
+         41.9
+        ],
+        [
+         0.0,
+         0.0,
+         2.7,
+         29.7,
+         51.4,
+         16.2
+        ],
+        [
+         0.0,
+         0.0,
+         5.4,
+         54.1,
+         21.6,
+         18.9
+        ],
+        [
+         0.0,
+         0.0,
+         24.2,
+         57.6,
+         18.2,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         70.5,
+         20.5,
+         9.1,
+         0.0
+        ]
+       ],
+       "u13": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         3.6,
+         21.4,
+         75.0
+        ],
+        [
+         0.0,
+         0.0,
+         3.6,
+         7.1,
+         57.1,
+         32.1
+        ],
+        [
+         0.0,
+         0.0,
+         10.8,
+         45.9,
+         35.1,
+         8.1
+        ],
+        [
+         0.0,
+         0.0,
+         43.2,
+         29.5,
+         22.7,
+         4.5
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         0.0,
+         5.9,
+         94.1
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         5.0,
+         15.0,
+         80.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         33.3,
+         28.6,
+         38.1
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         23.1,
+         46.2,
+         30.8
+        ]
+       ]
+      },
+      "f": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         16.7,
+         41.7,
+         25.0,
+         16.7
+        ],
+        [
+         0.0,
+         0.0,
+         26.7,
+         40.0,
+         11.7,
+         21.7
+        ],
+        [
+         0.0,
+         0.0,
+         35.2,
+         25.9,
+         24.1,
+         14.8
+        ],
+        [
+         0.0,
+         0.0,
+         45.9,
+         29.5,
+         16.4,
+         8.2
+        ],
+        [
+         0.0,
+         0.0,
+         46.7,
+         26.7,
+         23.3,
+         3.3
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         30.0,
+         70.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         84.6,
+         15.4,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         90.9,
+         9.1,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         100.0,
+         0.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         90.0,
+         10.0,
+         0.0,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         11.5,
+         30.8,
+         34.6,
+         23.1
+        ],
+        [
+         0.0,
+         0.0,
+         17.4,
+         60.9,
+         17.4,
+         4.3
+        ],
+        [
+         0.0,
+         0.0,
+         34.8,
+         43.5,
+         21.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         40.9,
+         36.4,
+         22.7,
+         0.0
+        ],
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ]
+       ],
+       "u13": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         41.7,
+         8.3,
+         50.0
+        ],
+        [
+         0.0,
+         0.0,
+         6.7,
+         13.3,
+         40.0,
+         40.0
+        ],
+        [
+         0.0,
+         0.0,
+         15.4,
+         53.8,
+         15.4,
+         15.4
+        ],
+        [
+         0.0,
+         0.0,
+         44.4,
+         33.3,
+         22.2,
+         0.0
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         8.3,
+         25.0,
+         16.7,
+         50.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         20.0,
+         40.0,
+         40.0
+        ],
+        [
+         0.0,
+         0.0,
+         0.0,
+         33.3,
+         33.3,
+         33.3
+        ],
+        [
+         0.0,
+         0.0,
+         9.1,
+         36.4,
+         45.5,
+         9.1
+        ]
+       ]
+      }
+     }
+    }
+   }
+  },
+  "mininCup": {
+   "id": "mininCup",
+   "title": "Кубок Минина и Пожарского",
+   "place": "Нижний Новгород",
+   "source": "ФШР (ratings.ruchess.ru) — проведённые турниры 2017–2019 и 2021–2026",
+   "notes": [
+    "В статистике — классические этапы ДКР «Кубок Минина и Пожарского» в Нижнем Новгороде за 2017–2019 и 2021–2026 годы.",
+    "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+    "Только классические турниры ДКР; рапид, блиц, open-турниры и чемпионаты ПФО среди взрослых не включены.",
+    "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+    "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+    "В 2017 году группа до 7 лет учтена в категории «до 9 лет», группы до 15 лет не было; в 2018 году не было отдельной группы девушек до 15 лет; в 2022 году группа до 15 лет была объединённой (юноши и девушки).",
+    "За 2020 год классические турниры серии в базе ФШР не найдены.",
+    "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам."
+   ],
+   "years": [
+    2017,
+    2018,
+    2019,
+    2021,
+    2022,
+    2023,
+    2024,
+    2025,
+    2026
+   ],
+   "preliminaryYears": [],
+   "tournaments": [
+    {
+     "year": 2017,
+     "band": "u9",
+     "title": "\"Кубок Минина и Пожарского\" открытый детский турнир по шахматам среди мальчиков и девочек до 7 лет",
+     "id": 13824,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/13824"
+    },
+    {
+     "year": 2017,
+     "band": "u9",
+     "title": "\"Кубок Минина и Пожарского\" открытый детский турнир по шахматам среди мальчиков и девочек до 9 лет",
+     "id": 13825,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/13825"
+    },
+    {
+     "year": 2017,
+     "band": "u11",
+     "title": "\"Кубок Минина и Пожарского\" открытый детский турнир по шахматам среди мальчиков и девочек до 11 лет",
+     "id": 13829,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/13829"
+    },
+    {
+     "year": 2017,
+     "band": "u13",
+     "title": "\"Кубок Минина и Пожарского\" открытый детский турнир по шахматам среди мальчиков и девочек до 13 лет",
+     "id": 13868,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/13868"
+    },
+    {
+     "year": 2018,
+     "band": "u9",
+     "title": "Кубок Минина и Пожарского-2018 этап Кубка России среди мальчиков до 9 лет",
+     "id": 31966,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31966"
+    },
+    {
+     "year": 2018,
+     "band": "u9",
+     "title": "Кубок Минина и Пожарского-2018 этап Кубка России среди девочек до 9 лет",
+     "id": 31967,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31967"
+    },
+    {
+     "year": 2018,
+     "band": "u11",
+     "title": "Кубок Минина и Пожарского - Этап Кубка России по шахматам среди мальчиков до 11 лет",
+     "id": 31999,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/31999"
+    },
+    {
+     "year": 2018,
+     "band": "u11",
+     "title": "Кубок Минина и Пожарского - этап Кубка России по шахматам среди девочек до 11 лет",
+     "id": 32015,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/32015"
+    },
+    {
+     "year": 2018,
+     "band": "u13",
+     "title": "Кубок Минина и Пожарского этап Кубка России по шахматам среди мальчиков до 13 лет",
+     "id": 32017,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/32017"
+    },
+    {
+     "year": 2018,
+     "band": "u13",
+     "title": "Кубок Минина и Пожарского этап Кубка России по шахматам среди девочек до 13 лет",
+     "id": 32018,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/32018"
+    },
+    {
+     "year": 2018,
+     "band": "u15",
+     "title": "Кубок Минина и Пожарского - этап Кубка России по шахматам среди юношей до 15 лет",
+     "id": 32028,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/32028"
+    },
+    {
+     "year": 2019,
+     "band": "u9",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди девочек до 9 лет",
+     "id": 54184,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54184"
+    },
+    {
+     "year": 2019,
+     "band": "u9",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди мальчиков до 9 лет",
+     "id": 54189,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54189"
+    },
+    {
+     "year": 2019,
+     "band": "u11",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди мальчиков до 11 лет",
+     "id": 54181,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54181"
+    },
+    {
+     "year": 2019,
+     "band": "u11",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди девочек до 11 лет",
+     "id": 54185,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54185"
+    },
+    {
+     "year": 2019,
+     "band": "u13",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди мальчиков до 13 лет",
+     "id": 54182,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54182"
+    },
+    {
+     "year": 2019,
+     "band": "u13",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди девочек до 13 лет",
+     "id": 54186,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54186"
+    },
+    {
+     "year": 2019,
+     "band": "u15",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди юношей до 15 лет",
+     "id": 54183,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54183"
+    },
+    {
+     "year": 2019,
+     "band": "u15",
+     "title": "Кубок Минина и Пожарского_2019 Этап Кубка России по шахматам среди девушек до 15 лет",
+     "id": 54187,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/54187"
+    },
+    {
+     "year": 2021,
+     "band": "u9",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди мальчиков до 9 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88064,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88064"
+    },
+    {
+     "year": 2021,
+     "band": "u9",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди девочек до 9 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88069,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88069"
+    },
+    {
+     "year": 2021,
+     "band": "u11",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди мальчиков до 11 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88065,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88065"
+    },
+    {
+     "year": 2021,
+     "band": "u11",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди девочек до 11 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88070,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88070"
+    },
+    {
+     "year": 2021,
+     "band": "u13",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди мальчиков до 13 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88066,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88066"
+    },
+    {
+     "year": 2021,
+     "band": "u13",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди девочек до 13 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88071,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88071"
+    },
+    {
+     "year": 2021,
+     "band": "u15",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди юношей до 15 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88067,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88067"
+    },
+    {
+     "year": 2021,
+     "band": "u15",
+     "title": "Всероссийские соревнования этапа Кубка России 2021 года по шахматам среди девушек до 15 лет в рамках фестиваля «Кубок Минина и Пожарского - 2021»",
+     "id": 88072,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/88072"
+    },
+    {
+     "year": 2022,
+     "band": "u9",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди мальчиков до 9 лет (2014-2017 г.р.)",
+     "id": 109522,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109522"
+    },
+    {
+     "year": 2022,
+     "band": "u9",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди девочек до 9 лет (2014-2017 г.р.)",
+     "id": 109526,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109526"
+    },
+    {
+     "year": 2022,
+     "band": "u11",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди мальчиков до 11 лет (2012-2013 г.р.)",
+     "id": 109523,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109523"
+    },
+    {
+     "year": 2022,
+     "band": "u11",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди девочек до 11 лет (2012-2013 г.р.)",
+     "id": 109527,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109527"
+    },
+    {
+     "year": 2022,
+     "band": "u13",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди мальчиков до 13 лет (2010-2011 г.р.)",
+     "id": 109524,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109524"
+    },
+    {
+     "year": 2022,
+     "band": "u13",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди девочек до 13 лет (2010-2011 г.р.)",
+     "id": 109528,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109528"
+    },
+    {
+     "year": 2022,
+     "band": "u15",
+     "title": "«Кубок Минина и Пожарского - 2022» Этап Кубка России по шахматам среди юношей и девушек до 15 лет (2008-2009 г.р.)",
+     "id": 109525,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/109525"
+    },
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 9 лет (2015-2018 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138870,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138870"
+    },
+    {
+     "year": 2023,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди девочек до 9 лет (2015-2018 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138875,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138875"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 11 лет (2013-2014 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138872,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138872"
+    },
+    {
+     "year": 2023,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди девочек до 11 лет (2013-2014 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138876,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138876"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 13 лет (2011-2012 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138873,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138873"
+    },
+    {
+     "year": 2023,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди девочек до 13 лет (2011-2012 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138877,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138877"
+    },
+    {
+     "year": 2023,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди юношей до 15 лет (2009-2010 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138874,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138874"
+    },
+    {
+     "year": 2023,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди девушек до 15 лет (2009-2010 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2023»",
+     "id": 138878,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/138878"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди девочек до 9 лет (2016–2019 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170074,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170074"
+    },
+    {
+     "year": 2024,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 9 лет (2016-2019 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 172141,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/172141"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 11 лет (2014–2015 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170071,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170071"
+    },
+    {
+     "year": 2024,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди девочек до 11 лет (2014–2015 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170075,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170075"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 13 лет (2012–2013 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170072,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170072"
+    },
+    {
+     "year": 2024,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди девочек до 13 лет (2012–2013 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170076,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170076"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди юношей до 15 лет (2010–2011 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170073,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170073"
+    },
+    {
+     "year": 2024,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди девушек до 15 лет (2010–2011 г.р.) в рамках фестиваля «Кубок Минина и Пожарского - 2024»",
+     "id": 170077,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/170077"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 9 лет (2017-2020 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203476,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203476"
+    },
+    {
+     "year": 2025,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди девочек до 9 лет (2017-2020 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203477,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203477"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 11 лет (2015-2016 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203481,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203481"
+    },
+    {
+     "year": 2025,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди девочек до 11 лет (2015-2016 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203482,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203482"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 13 лет (2013-2014 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203483,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203483"
+    },
+    {
+     "year": 2025,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди девочек до 13 лет (2013-2014 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203484,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203484"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди юношей до 15 лет (2011-2012 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203485,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203485"
+    },
+    {
+     "year": 2025,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди девушек до 15 лет (2011-2012 г.р.) «Кубок Минина и Пожарского - 2025»",
+     "id": 203486,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/203486"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди девочек до 9 лет (2018-2021 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238959,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238959"
+    },
+    {
+     "year": 2026,
+     "band": "u9",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 9 лет (2018-2021 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238963,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238963"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди девочек до 11 лет (2016-2017 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238960,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238960"
+    },
+    {
+     "year": 2026,
+     "band": "u11",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 11 лет (2016-2017 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238964,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238964"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди девочек до 13 лет (2014-2015 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238961,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238961"
+    },
+    {
+     "year": 2026,
+     "band": "u13",
+     "title": "Этап Кубка России по шахматам среди мальчиков до 13 лет (2014-2015 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238965,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238965"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди девушек до 15 лет (2012-2013 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238962,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238962"
+    },
+    {
+     "year": 2026,
+     "band": "u15",
+     "title": "Этап Кубка России по шахматам среди юношей до 15 лет (2012-2013 г.р.) в рамках фестиваля «Кубок Минина и Пожарского-2026»",
+     "id": 238966,
+     "source": "fshr",
+     "url": "https://ratings.ruchess.ru/tournaments/238966"
+    }
+   ],
+   "facts": [
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "all",
+     "participants": 167,
+     "rated": 167,
+     "unrated": 0,
+     "rating": {
+      "mean": 1090.4,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1129.5,
+      "min": 1000,
+      "max": 1823
+     },
+     "bandCounts": [
+      0,
+      0,
+      135,
+      22,
+      9,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      80.8,
+      13.2,
+      5.4,
+      0.6
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "m",
+     "participants": 130,
+     "rated": 130,
+     "unrated": 0,
+     "rating": {
+      "mean": 1093.8,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1137.0,
+      "min": 1000,
+      "max": 1823
+     },
+     "bandCounts": [
+      0,
+      0,
+      106,
+      15,
+      8,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      81.5,
+      11.5,
+      6.2,
+      0.8
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "all",
+     "gender": "f",
+     "participants": 37,
+     "rated": 37,
+     "unrated": 0,
+     "rating": {
+      "mean": 1078.7,
+      "median": 1003.0,
+      "p25": 1000.0,
+      "p75": 1101.0,
+      "min": 1000,
+      "max": 1549
+     },
+     "bandCounts": [
+      0,
+      0,
+      29,
+      7,
+      1,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      78.4,
+      18.9,
+      2.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "all",
+     "participants": 67,
+     "rated": 67,
+     "unrated": 0,
+     "rating": {
+      "mean": 1039.1,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1023.0,
+      "min": 1000,
+      "max": 1306
+     },
+     "bandCounts": [
+      0,
+      0,
+      61,
+      6,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      91.0,
+      9.0,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "m",
+     "participants": 49,
+     "rated": 49,
+     "unrated": 0,
+     "rating": {
+      "mean": 1044.4,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1062.0,
+      "min": 1000,
+      "max": 1306
+     },
+     "bandCounts": [
+      0,
+      0,
+      44,
+      5,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      89.8,
+      10.2,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u9",
+     "gender": "f",
+     "participants": 18,
+     "rated": 18,
+     "unrated": 0,
+     "rating": {
+      "mean": 1024.6,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1003.0,
+      "min": 1000,
+      "max": 1219
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      1,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      94.4,
+      5.6,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "all",
+     "participants": 53,
+     "rated": 53,
+     "unrated": 0,
+     "rating": {
+      "mean": 1108.1,
+      "median": 1031.0,
+      "p25": 1000.0,
+      "p75": 1162.0,
+      "min": 1000,
+      "max": 1592
+     },
+     "bandCounts": [
+      0,
+      0,
+      41,
+      8,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      77.4,
+      15.1,
+      7.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "m",
+     "participants": 40,
+     "rated": 40,
+     "unrated": 0,
+     "rating": {
+      "mean": 1099.2,
+      "median": 1013.5,
+      "p25": 1000.0,
+      "p75": 1124.8,
+      "min": 1000,
+      "max": 1592
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      4,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      82.5,
+      10.0,
+      7.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u11",
+     "gender": "f",
+     "participants": 13,
+     "rated": 13,
+     "unrated": 0,
+     "rating": {
+      "mean": 1135.5,
+      "median": 1073.0,
+      "p25": 1020.0,
+      "p75": 1215.0,
+      "min": 1000,
+      "max": 1549
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      4,
+      1,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      61.5,
+      30.8,
+      7.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "all",
+     "participants": 47,
+     "rated": 47,
+     "unrated": 0,
+     "rating": {
+      "mean": 1143.7,
+      "median": 1033.0,
+      "p25": 1000.0,
+      "p75": 1263.5,
+      "min": 1000,
+      "max": 1823
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      8,
+      5,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.2,
+      17.0,
+      10.6,
+      2.1
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "m",
+     "participants": 41,
+     "rated": 41,
+     "unrated": 0,
+     "rating": {
+      "mean": 1147.4,
+      "median": 1020.0,
+      "p25": 1000.0,
+      "p75": 1255.0,
+      "min": 1000,
+      "max": 1823
+     },
+     "bandCounts": [
+      0,
+      0,
+      29,
+      6,
+      5,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.7,
+      14.6,
+      12.2,
+      2.4
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u13",
+     "gender": "f",
+     "participants": 6,
+     "rated": 6,
+     "unrated": 0,
+     "rating": {
+      "mean": 1118.0,
+      "median": 1036.5,
+      "p25": 1008.2,
+      "p75": 1238.0,
+      "min": 1000,
+      "max": 1331
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      2,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      66.7,
+      33.3,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "all",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "m",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2017,
+     "category": "u15",
+     "gender": "f",
+     "participants": 0,
+     "rated": 0,
+     "unrated": 0,
+     "rating": null,
+     "bandCounts": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ],
+     "bands": [
+      0,
+      0,
+      0,
+      0,
+      0,
+      0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "all",
+     "participants": 274,
+     "rated": 274,
+     "unrated": 0,
+     "rating": {
+      "mean": 1157.6,
+      "median": 1066.0,
+      "p25": 1000.0,
+      "p75": 1276.2,
+      "min": 1000,
+      "max": 1952
+     },
+     "bandCounts": [
+      0,
+      0,
+      190,
+      47,
+      25,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      69.3,
+      17.2,
+      9.1,
+      4.4
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "m",
+     "participants": 203,
+     "rated": 203,
+     "unrated": 0,
+     "rating": {
+      "mean": 1157.4,
+      "median": 1057.0,
+      "p25": 1000.0,
+      "p75": 1276.0,
+      "min": 1000,
+      "max": 1952
+     },
+     "bandCounts": [
+      0,
+      0,
+      141,
+      35,
+      16,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      69.5,
+      17.2,
+      7.9,
+      5.4
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "all",
+     "gender": "f",
+     "participants": 71,
+     "rated": 71,
+     "unrated": 0,
+     "rating": {
+      "mean": 1158.3,
+      "median": 1076.0,
+      "p25": 1000.0,
+      "p75": 1274.5,
+      "min": 1000,
+      "max": 1657
+     },
+     "bandCounts": [
+      0,
+      0,
+      49,
+      12,
+      9,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      69.0,
+      16.9,
+      12.7,
+      1.4
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "all",
+     "participants": 74,
+     "rated": 74,
+     "unrated": 0,
+     "rating": {
+      "mean": 1088.0,
+      "median": 1035.0,
+      "p25": 1000.0,
+      "p75": 1115.8,
+      "min": 1000,
+      "max": 1461
+     },
+     "bandCounts": [
+      0,
+      0,
+      62,
+      8,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      83.8,
+      10.8,
+      5.4,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "m",
+     "participants": 50,
+     "rated": 50,
+     "unrated": 0,
+     "rating": {
+      "mean": 1077.8,
+      "median": 1022.0,
+      "p25": 1000.0,
+      "p75": 1115.8,
+      "min": 1000,
+      "max": 1461
+     },
+     "bandCounts": [
+      0,
+      0,
+      43,
+      5,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      86.0,
+      10.0,
+      4.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u9",
+     "gender": "f",
+     "participants": 24,
+     "rated": 24,
+     "unrated": 0,
+     "rating": {
+      "mean": 1109.3,
+      "median": 1062.5,
+      "p25": 1000.0,
+      "p75": 1131.0,
+      "min": 1000,
+      "max": 1451
+     },
+     "bandCounts": [
+      0,
+      0,
+      19,
+      3,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      79.2,
+      12.5,
+      8.3,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "all",
+     "participants": 92,
+     "rated": 92,
+     "unrated": 0,
+     "rating": {
+      "mean": 1120.1,
+      "median": 1027.0,
+      "p25": 1000.0,
+      "p75": 1210.0,
+      "min": 1000,
+      "max": 1583
+     },
+     "bandCounts": [
+      0,
+      0,
+      69,
+      16,
+      7,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      75.0,
+      17.4,
+      7.6,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "m",
+     "participants": 70,
+     "rated": 70,
+     "unrated": 0,
+     "rating": {
+      "mean": 1108.8,
+      "median": 1000.0,
+      "p25": 1000.0,
+      "p75": 1178.5,
+      "min": 1000,
+      "max": 1583
+     },
+     "bandCounts": [
+      0,
+      0,
+      54,
+      11,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      77.1,
+      15.7,
+      7.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u11",
+     "gender": "f",
+     "participants": 22,
+     "rated": 22,
+     "unrated": 0,
+     "rating": {
+      "mean": 1155.8,
+      "median": 1096.5,
+      "p25": 1006.8,
+      "p75": 1311.8,
+      "min": 1000,
+      "max": 1492
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      5,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      68.2,
+      22.7,
+      9.1,
+      0.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "all",
+     "participants": 67,
+     "rated": 67,
+     "unrated": 0,
+     "rating": {
+      "mean": 1178.3,
+      "median": 1067.0,
+      "p25": 1000.0,
+      "p75": 1292.0,
+      "min": 1000,
+      "max": 1709
+     },
+     "bandCounts": [
+      0,
+      0,
+      44,
+      13,
+      4,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      65.7,
+      19.4,
+      6.0,
+      9.0
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "m",
+     "participants": 51,
+     "rated": 51,
+     "unrated": 0,
+     "rating": {
+      "mean": 1185.1,
+      "median": 1067.0,
+      "p25": 1000.0,
+      "p75": 1317.5,
+      "min": 1000,
+      "max": 1709
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      10,
+      3,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      64.7,
+      19.6,
+      5.9,
+      9.8
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u13",
+     "gender": "f",
+     "participants": 16,
+     "rated": 16,
+     "unrated": 0,
+     "rating": {
+      "mean": 1156.8,
+      "median": 1124.0,
+      "p25": 1000.0,
+      "p75": 1230.5,
+      "min": 1000,
+      "max": 1657
+     },
+     "bandCounts": [
+      0,
+      0,
+      11,
+      3,
+      1,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      68.8,
+      18.8,
+      6.2,
+      6.2
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "all",
+     "participants": 41,
+     "rated": 41,
+     "unrated": 0,
+     "rating": {
+      "mean": 1333.9,
+      "median": 1346.0,
+      "p25": 1113.0,
+      "p75": 1504.0,
+      "min": 1000,
+      "max": 1952
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      10,
+      10,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      36.6,
+      24.4,
+      24.4,
+      14.6
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "m",
+     "participants": 32,
+     "rated": 32,
+     "unrated": 0,
+     "rating": {
+      "mean": 1344.0,
+      "median": 1361.0,
+      "p25": 1110.0,
+      "p75": 1508.8,
+      "min": 1000,
+      "max": 1952
+     },
+     "bandCounts": [
+      0,
+      0,
+      11,
+      9,
+      6,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.4,
+      28.1,
+      18.8,
+      18.8
+     ]
+    },
+    {
+     "year": 2018,
+     "category": "u15",
+     "gender": "f",
+     "participants": 9,
+     "rated": 9,
+     "unrated": 0,
+     "rating": {
+      "mean": 1297.8,
+      "median": 1230.0,
+      "p25": 1113.0,
+      "p75": 1504.0,
+      "min": 1000,
+      "max": 1592
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      1,
+      4,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      44.4,
+      11.1,
+      44.4,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "all",
+     "participants": 375,
+     "rated": 375,
+     "unrated": 0,
+     "rating": {
+      "mean": 1251.1,
+      "median": 1201.0,
+      "p25": 1054.5,
+      "p75": 1391.5,
+      "min": 1000,
+      "max": 2041
+     },
+     "bandCounts": [
+      0,
+      0,
+      184,
+      100,
+      54,
+      37
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      49.1,
+      26.7,
+      14.4,
+      9.9
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "m",
+     "participants": 277,
+     "rated": 277,
+     "unrated": 0,
+     "rating": {
+      "mean": 1250.0,
+      "median": 1200.0,
+      "p25": 1038.0,
+      "p75": 1391.0,
+      "min": 1000,
+      "max": 2041
+     },
+     "bandCounts": [
+      0,
+      0,
+      137,
+      73,
+      39,
+      28
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      49.5,
+      26.4,
+      14.1,
+      10.1
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "all",
+     "gender": "f",
+     "participants": 98,
+     "rated": 98,
+     "unrated": 0,
+     "rating": {
+      "mean": 1254.1,
+      "median": 1217.5,
+      "p25": 1075.8,
+      "p75": 1393.5,
+      "min": 1000,
+      "max": 1862
+     },
+     "bandCounts": [
+      0,
+      0,
+      47,
+      27,
+      15,
+      9
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      48.0,
+      27.6,
+      15.3,
+      9.2
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "all",
+     "participants": 88,
+     "rated": 88,
+     "unrated": 0,
+     "rating": {
+      "mean": 1137.1,
+      "median": 1104.5,
+      "p25": 1001.5,
+      "p75": 1226.2,
+      "min": 1000,
+      "max": 1696
+     },
+     "bandCounts": [
+      0,
+      0,
+      63,
+      21,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      71.6,
+      23.9,
+      3.4,
+      1.1
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "m",
+     "participants": 67,
+     "rated": 67,
+     "unrated": 0,
+     "rating": {
+      "mean": 1133.6,
+      "median": 1073.0,
+      "p25": 1000.0,
+      "p75": 1207.5,
+      "min": 1000,
+      "max": 1696
+     },
+     "bandCounts": [
+      0,
+      0,
+      49,
+      14,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      73.1,
+      20.9,
+      4.5,
+      1.5
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u9",
+     "gender": "f",
+     "participants": 21,
+     "rated": 21,
+     "unrated": 0,
+     "rating": {
+      "mean": 1148.3,
+      "median": 1133.0,
+      "p25": 1060.0,
+      "p75": 1266.0,
+      "min": 1000,
+      "max": 1395
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      7,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      66.7,
+      33.3,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "all",
+     "participants": 131,
+     "rated": 131,
+     "unrated": 0,
+     "rating": {
+      "mean": 1232.6,
+      "median": 1190.0,
+      "p25": 1040.5,
+      "p75": 1396.5,
+      "min": 1000,
+      "max": 1810
+     },
+     "bandCounts": [
+      0,
+      0,
+      67,
+      31,
+      25,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      51.1,
+      23.7,
+      19.1,
+      6.1
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "m",
+     "participants": 91,
+     "rated": 91,
+     "unrated": 0,
+     "rating": {
+      "mean": 1224.6,
+      "median": 1190.0,
+      "p25": 1035.5,
+      "p75": 1369.0,
+      "min": 1000,
+      "max": 1743
+     },
+     "bandCounts": [
+      0,
+      0,
+      46,
+      24,
+      16,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      50.5,
+      26.4,
+      17.6,
+      5.5
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u11",
+     "gender": "f",
+     "participants": 40,
+     "rated": 40,
+     "unrated": 0,
+     "rating": {
+      "mean": 1250.8,
+      "median": 1193.5,
+      "p25": 1105.8,
+      "p75": 1428.2,
+      "min": 1000,
+      "max": 1810
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      7,
+      9,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      52.5,
+      17.5,
+      22.5,
+      7.5
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "all",
+     "participants": 95,
+     "rated": 95,
+     "unrated": 0,
+     "rating": {
+      "mean": 1297.3,
+      "median": 1264.0,
+      "p25": 1114.5,
+      "p75": 1480.0,
+      "min": 1000,
+      "max": 1882
+     },
+     "bandCounts": [
+      0,
+      0,
+      37,
+      28,
+      15,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      38.9,
+      29.5,
+      15.8,
+      15.8
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "m",
+     "participants": 76,
+     "rated": 76,
+     "unrated": 0,
+     "rating": {
+      "mean": 1305.2,
+      "median": 1268.5,
+      "p25": 1081.8,
+      "p75": 1499.5,
+      "min": 1000,
+      "max": 1882
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      20,
+      12,
+      14
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      39.5,
+      26.3,
+      15.8,
+      18.4
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u13",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1265.4,
+      "median": 1242.0,
+      "p25": 1148.5,
+      "p75": 1319.0,
+      "min": 1000,
+      "max": 1720
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      8,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      36.8,
+      42.1,
+      15.8,
+      5.3
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "all",
+     "participants": 61,
+     "rated": 61,
+     "unrated": 0,
+     "rating": {
+      "mean": 1383.1,
+      "median": 1364.0,
+      "p25": 1177.0,
+      "p75": 1517.0,
+      "min": 1000,
+      "max": 2041
+     },
+     "bandCounts": [
+      0,
+      0,
+      17,
+      20,
+      11,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      27.9,
+      32.8,
+      18.0,
+      21.3
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "m",
+     "participants": 43,
+     "rated": 43,
+     "unrated": 0,
+     "rating": {
+      "mean": 1387.3,
+      "median": 1352.0,
+      "p25": 1183.5,
+      "p75": 1510.0,
+      "min": 1000,
+      "max": 2041
+     },
+     "bandCounts": [
+      0,
+      0,
+      12,
+      15,
+      8,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      27.9,
+      34.9,
+      18.6,
+      18.6
+     ]
+    },
+    {
+     "year": 2019,
+     "category": "u15",
+     "gender": "f",
+     "participants": 18,
+     "rated": 18,
+     "unrated": 0,
+     "rating": {
+      "mean": 1372.9,
+      "median": 1376.5,
+      "p25": 1103.8,
+      "p75": 1602.5,
+      "min": 1000,
+      "max": 1862
+     },
+     "bandCounts": [
+      0,
+      0,
+      5,
+      5,
+      3,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      27.8,
+      27.8,
+      16.7,
+      27.8
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "all",
+     "gender": "all",
+     "participants": 373,
+     "rated": 373,
+     "unrated": 0,
+     "rating": {
+      "mean": 1265.6,
+      "median": 1232.0,
+      "p25": 1068.0,
+      "p75": 1416.0,
+      "min": 1000,
+      "max": 2053
+     },
+     "bandCounts": [
+      0,
+      0,
+      166,
+      105,
+      68,
+      34
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      44.5,
+      28.2,
+      18.2,
+      9.1
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "all",
+     "gender": "m",
+     "participants": 281,
+     "rated": 281,
+     "unrated": 0,
+     "rating": {
+      "mean": 1275.3,
+      "median": 1232.0,
+      "p25": 1069.0,
+      "p75": 1436.0,
+      "min": 1000,
+      "max": 2053
+     },
+     "bandCounts": [
+      0,
+      0,
+      126,
+      72,
+      53,
+      30
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      44.8,
+      25.6,
+      18.9,
+      10.7
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "all",
+     "gender": "f",
+     "participants": 92,
+     "rated": 92,
+     "unrated": 0,
+     "rating": {
+      "mean": 1236.2,
+      "median": 1236.5,
+      "p25": 1059.0,
+      "p75": 1361.2,
+      "min": 1000,
+      "max": 1708
+     },
+     "bandCounts": [
+      0,
+      0,
+      40,
+      33,
+      15,
+      4
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      43.5,
+      35.9,
+      16.3,
+      4.3
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u9",
+     "gender": "all",
+     "participants": 69,
+     "rated": 69,
+     "unrated": 0,
+     "rating": {
+      "mean": 1103.9,
+      "median": 1068.0,
+      "p25": 1000.0,
+      "p75": 1177.0,
+      "min": 1000,
+      "max": 1460
+     },
+     "bandCounts": [
+      0,
+      0,
+      55,
+      12,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      79.7,
+      17.4,
+      2.9,
+      0.0
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u9",
+     "gender": "m",
+     "participants": 50,
+     "rated": 50,
+     "unrated": 0,
+     "rating": {
+      "mean": 1109.9,
+      "median": 1072.0,
+      "p25": 1000.0,
+      "p75": 1174.0,
+      "min": 1000,
+      "max": 1460
+     },
+     "bandCounts": [
+      0,
+      0,
+      39,
+      9,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      78.0,
+      18.0,
+      4.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u9",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1088.1,
+      "median": 1029.0,
+      "p25": 1000.0,
+      "p75": 1166.0,
+      "min": 1000,
+      "max": 1312
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      3,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      84.2,
+      15.8,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u11",
+     "gender": "all",
+     "participants": 128,
+     "rated": 128,
+     "unrated": 0,
+     "rating": {
+      "mean": 1215.8,
+      "median": 1197.5,
+      "p25": 1028.2,
+      "p75": 1356.0,
+      "min": 1000,
+      "max": 1706
+     },
+     "bandCounts": [
+      0,
+      0,
+      65,
+      40,
+      21,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      50.8,
+      31.2,
+      16.4,
+      1.6
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u11",
+     "gender": "m",
+     "participants": 96,
+     "rated": 96,
+     "unrated": 0,
+     "rating": {
+      "mean": 1228.9,
+      "median": 1206.0,
+      "p25": 1025.5,
+      "p75": 1384.2,
+      "min": 1000,
+      "max": 1706
+     },
+     "bandCounts": [
+      0,
+      0,
+      47,
+      29,
+      18,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      49.0,
+      30.2,
+      18.8,
+      2.1
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u11",
+     "gender": "f",
+     "participants": 32,
+     "rated": 32,
+     "unrated": 0,
+     "rating": {
+      "mean": 1176.3,
+      "median": 1121.0,
+      "p25": 1044.8,
+      "p75": 1323.0,
+      "min": 1000,
+      "max": 1513
+     },
+     "bandCounts": [
+      0,
+      0,
+      18,
+      11,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      56.2,
+      34.4,
+      9.4,
+      0.0
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u13",
+     "gender": "all",
+     "participants": 118,
+     "rated": 118,
+     "unrated": 0,
+     "rating": {
+      "mean": 1318.2,
+      "median": 1298.0,
+      "p25": 1153.2,
+      "p75": 1452.5,
+      "min": 1000,
+      "max": 1842
+     },
+     "bandCounts": [
+      0,
+      0,
+      37,
+      39,
+      27,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      31.4,
+      33.1,
+      22.9,
+      12.7
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u13",
+     "gender": "m",
+     "participants": 89,
+     "rated": 89,
+     "unrated": 0,
+     "rating": {
+      "mean": 1310.6,
+      "median": 1281.0,
+      "p25": 1126.0,
+      "p75": 1455.0,
+      "min": 1000,
+      "max": 1842
+     },
+     "bandCounts": [
+      0,
+      0,
+      33,
+      25,
+      18,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      37.1,
+      28.1,
+      20.2,
+      14.6
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u13",
+     "gender": "f",
+     "participants": 29,
+     "rated": 29,
+     "unrated": 0,
+     "rating": {
+      "mean": 1341.3,
+      "median": 1318.0,
+      "p25": 1262.0,
+      "p75": 1412.0,
+      "min": 1026,
+      "max": 1708
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      14,
+      9,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      13.8,
+      48.3,
+      31.0,
+      6.9
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u15",
+     "gender": "all",
+     "participants": 58,
+     "rated": 58,
+     "unrated": 0,
+     "rating": {
+      "mean": 1461.3,
+      "median": 1442.5,
+      "p25": 1268.2,
+      "p75": 1645.2,
+      "min": 1000,
+      "max": 2053
+     },
+     "bandCounts": [
+      0,
+      0,
+      9,
+      14,
+      18,
+      17
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.5,
+      24.1,
+      31.0,
+      29.3
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u15",
+     "gender": "m",
+     "participants": 46,
+     "rated": 46,
+     "unrated": 0,
+     "rating": {
+      "mean": 1483.5,
+      "median": 1458.5,
+      "p25": 1268.2,
+      "p75": 1665.5,
+      "min": 1000,
+      "max": 2053
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      9,
+      15,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.2,
+      19.6,
+      32.6,
+      32.6
+     ]
+    },
+    {
+     "year": 2021,
+     "category": "u15",
+     "gender": "f",
+     "participants": 12,
+     "rated": 12,
+     "unrated": 0,
+     "rating": {
+      "mean": 1376.2,
+      "median": 1389.5,
+      "p25": 1309.8,
+      "p75": 1508.0,
+      "min": 1000,
+      "max": 1659
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      5,
+      3,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      16.7,
+      41.7,
+      25.0,
+      16.7
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "all",
+     "gender": "all",
+     "participants": 352,
+     "rated": 352,
+     "unrated": 0,
+     "rating": {
+      "mean": 1250.0,
+      "median": 1215.0,
+      "p25": 1047.0,
+      "p75": 1405.5,
+      "min": 1000,
+      "max": 1794
+     },
+     "bandCounts": [
+      0,
+      0,
+      165,
+      94,
+      68,
+      25
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      46.9,
+      26.7,
+      19.3,
+      7.1
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "all",
+     "gender": "m",
+     "participants": 265,
+     "rated": 265,
+     "unrated": 0,
+     "rating": {
+      "mean": 1257.3,
+      "median": 1218.0,
+      "p25": 1047.0,
+      "p75": 1418.0,
+      "min": 1000,
+      "max": 1794
+     },
+     "bandCounts": [
+      0,
+      0,
+      123,
+      67,
+      55,
+      20
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      46.4,
+      25.3,
+      20.8,
+      7.5
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "all",
+     "gender": "f",
+     "participants": 87,
+     "rated": 87,
+     "unrated": 0,
+     "rating": {
+      "mean": 1227.7,
+      "median": 1207.0,
+      "p25": 1033.0,
+      "p75": 1341.5,
+      "min": 1000,
+      "max": 1685
+     },
+     "bandCounts": [
+      0,
+      0,
+      42,
+      27,
+      13,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      48.3,
+      31.0,
+      14.9,
+      5.7
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u9",
+     "gender": "all",
+     "participants": 59,
+     "rated": 59,
+     "unrated": 0,
+     "rating": {
+      "mean": 1134.8,
+      "median": 1060.0,
+      "p25": 1005.0,
+      "p75": 1197.5,
+      "min": 1000,
+      "max": 1614
+     },
+     "bandCounts": [
+      0,
+      0,
+      44,
+      11,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      74.6,
+      18.6,
+      5.1,
+      1.7
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u9",
+     "gender": "m",
+     "participants": 44,
+     "rated": 44,
+     "unrated": 0,
+     "rating": {
+      "mean": 1154.6,
+      "median": 1083.5,
+      "p25": 1018.5,
+      "p75": 1270.5,
+      "min": 1000,
+      "max": 1614
+     },
+     "bandCounts": [
+      0,
+      0,
+      30,
+      10,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      68.2,
+      22.7,
+      6.8,
+      2.3
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u9",
+     "gender": "f",
+     "participants": 15,
+     "rated": 15,
+     "unrated": 0,
+     "rating": {
+      "mean": 1076.7,
+      "median": 1056.0,
+      "p25": 1000.0,
+      "p75": 1129.5,
+      "min": 1000,
+      "max": 1338
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      1,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      93.3,
+      6.7,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u11",
+     "gender": "all",
+     "participants": 125,
+     "rated": 125,
+     "unrated": 0,
+     "rating": {
+      "mean": 1225.6,
+      "median": 1206.0,
+      "p25": 1045.0,
+      "p75": 1370.0,
+      "min": 1000,
+      "max": 1687
+     },
+     "bandCounts": [
+      0,
+      0,
+      60,
+      36,
+      24,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      48.0,
+      28.8,
+      19.2,
+      4.0
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u11",
+     "gender": "m",
+     "participants": 91,
+     "rated": 91,
+     "unrated": 0,
+     "rating": {
+      "mean": 1232.5,
+      "median": 1197.0,
+      "p25": 1047.0,
+      "p75": 1401.0,
+      "min": 1000,
+      "max": 1687
+     },
+     "bandCounts": [
+      0,
+      0,
+      46,
+      21,
+      19,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      50.5,
+      23.1,
+      20.9,
+      5.5
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u11",
+     "gender": "f",
+     "participants": 34,
+     "rated": 34,
+     "unrated": 0,
+     "rating": {
+      "mean": 1207.3,
+      "median": 1229.5,
+      "p25": 1007.5,
+      "p75": 1311.5,
+      "min": 1000,
+      "max": 1516
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      15,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      41.2,
+      44.1,
+      14.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u13",
+     "gender": "all",
+     "participants": 119,
+     "rated": 119,
+     "unrated": 0,
+     "rating": {
+      "mean": 1303.1,
+      "median": 1310.0,
+      "p25": 1110.0,
+      "p75": 1480.5,
+      "min": 1000,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      45,
+      29,
+      32,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      37.8,
+      24.4,
+      26.9,
+      10.9
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u13",
+     "gender": "m",
+     "participants": 88,
+     "rated": 88,
+     "unrated": 0,
+     "rating": {
+      "mean": 1304.3,
+      "median": 1318.5,
+      "p25": 1111.0,
+      "p75": 1480.2,
+      "min": 1000,
+      "max": 1779
+     },
+     "bandCounts": [
+      0,
+      0,
+      32,
+      22,
+      26,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      36.4,
+      25.0,
+      29.5,
+      9.1
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u13",
+     "gender": "f",
+     "participants": 31,
+     "rated": 31,
+     "unrated": 0,
+     "rating": {
+      "mean": 1299.8,
+      "median": 1306.0,
+      "p25": 1106.0,
+      "p75": 1476.5,
+      "min": 1000,
+      "max": 1685
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      7,
+      6,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      41.9,
+      22.6,
+      19.4,
+      16.1
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u15",
+     "gender": "all",
+     "participants": 49,
+     "rated": 49,
+     "unrated": 0,
+     "rating": {
+      "mean": 1321.9,
+      "median": 1300.0,
+      "p25": 1170.0,
+      "p75": 1491.0,
+      "min": 1000,
+      "max": 1794
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      18,
+      9,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.7,
+      36.7,
+      18.4,
+      12.2
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u15",
+     "gender": "m",
+     "participants": 42,
+     "rated": 42,
+     "unrated": 0,
+     "rating": {
+      "mean": 1320.3,
+      "median": 1313.5,
+      "p25": 1161.0,
+      "p75": 1480.0,
+      "min": 1000,
+      "max": 1794
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      14,
+      7,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      35.7,
+      33.3,
+      16.7,
+      14.3
+     ]
+    },
+    {
+     "year": 2022,
+     "category": "u15",
+     "gender": "f",
+     "participants": 7,
+     "rated": 7,
+     "unrated": 0,
+     "rating": {
+      "mean": 1331.3,
+      "median": 1295.0,
+      "p25": 1233.5,
+      "p75": 1433.5,
+      "min": 1145,
+      "max": 1545
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      4,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      14.3,
+      57.1,
+      28.6,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "all",
+     "participants": 445,
+     "rated": 445,
+     "unrated": 0,
+     "rating": {
+      "mean": 1297.7,
+      "median": 1287.0,
+      "p25": 1115.0,
+      "p75": 1436.0,
+      "min": 1000,
+      "max": 1986
+     },
+     "bandCounts": [
+      0,
+      0,
+      155,
+      150,
+      94,
+      46
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.8,
+      33.7,
+      21.1,
+      10.3
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "m",
+     "participants": 347,
+     "rated": 347,
+     "unrated": 0,
+     "rating": {
+      "mean": 1298.7,
+      "median": 1282.0,
+      "p25": 1114.5,
+      "p75": 1438.5,
+      "min": 1000,
+      "max": 1986
+     },
+     "bandCounts": [
+      0,
+      0,
+      124,
+      114,
+      69,
+      40
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      35.7,
+      32.9,
+      19.9,
+      11.5
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "all",
+     "gender": "f",
+     "participants": 98,
+     "rated": 98,
+     "unrated": 0,
+     "rating": {
+      "mean": 1294.2,
+      "median": 1338.5,
+      "p25": 1134.5,
+      "p75": 1425.0,
+      "min": 1000,
+      "max": 1690
+     },
+     "bandCounts": [
+      0,
+      0,
+      31,
+      36,
+      25,
+      6
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      31.6,
+      36.7,
+      25.5,
+      6.1
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "all",
+     "participants": 97,
+     "rated": 97,
+     "unrated": 0,
+     "rating": {
+      "mean": 1187.6,
+      "median": 1153.0,
+      "p25": 1000.0,
+      "p75": 1335.0,
+      "min": 1000,
+      "max": 1650
+     },
+     "bandCounts": [
+      0,
+      0,
+      55,
+      27,
+      13,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      56.7,
+      27.8,
+      13.4,
+      2.1
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "m",
+     "participants": 77,
+     "rated": 77,
+     "unrated": 0,
+     "rating": {
+      "mean": 1184.1,
+      "median": 1151.0,
+      "p25": 1000.0,
+      "p75": 1289.0,
+      "min": 1000,
+      "max": 1650
+     },
+     "bandCounts": [
+      0,
+      0,
+      44,
+      21,
+      10,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      57.1,
+      27.3,
+      13.0,
+      2.6
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u9",
+     "gender": "f",
+     "participants": 20,
+     "rated": 20,
+     "unrated": 0,
+     "rating": {
+      "mean": 1201.0,
+      "median": 1172.5,
+      "p25": 1056.0,
+      "p75": 1349.2,
+      "min": 1000,
+      "max": 1490
+     },
+     "bandCounts": [
+      0,
+      0,
+      11,
+      6,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      55.0,
+      30.0,
+      15.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "all",
+     "participants": 146,
+     "rated": 146,
+     "unrated": 0,
+     "rating": {
+      "mean": 1264.4,
+      "median": 1257.5,
+      "p25": 1093.8,
+      "p75": 1386.5,
+      "min": 1000,
+      "max": 1758
+     },
+     "bandCounts": [
+      0,
+      0,
+      56,
+      57,
+      25,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      38.4,
+      39.0,
+      17.1,
+      5.5
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "m",
+     "participants": 115,
+     "rated": 115,
+     "unrated": 0,
+     "rating": {
+      "mean": 1271.7,
+      "median": 1256.0,
+      "p25": 1103.5,
+      "p75": 1388.0,
+      "min": 1000,
+      "max": 1758
+     },
+     "bandCounts": [
+      0,
+      0,
+      44,
+      45,
+      18,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      38.3,
+      39.1,
+      15.7,
+      7.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u11",
+     "gender": "f",
+     "participants": 31,
+     "rated": 31,
+     "unrated": 0,
+     "rating": {
+      "mean": 1237.4,
+      "median": 1268.0,
+      "p25": 1031.0,
+      "p75": 1378.0,
+      "min": 1000,
+      "max": 1538
+     },
+     "bandCounts": [
+      0,
+      0,
+      12,
+      12,
+      7,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      38.7,
+      38.7,
+      22.6,
+      0.0
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "all",
+     "participants": 113,
+     "rated": 113,
+     "unrated": 0,
+     "rating": {
+      "mean": 1350.7,
+      "median": 1339.0,
+      "p25": 1200.0,
+      "p75": 1513.0,
+      "min": 1000,
+      "max": 1986
+     },
+     "bandCounts": [
+      0,
+      0,
+      28,
+      41,
+      28,
+      16
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.8,
+      36.3,
+      24.8,
+      14.2
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "m",
+     "participants": 85,
+     "rated": 85,
+     "unrated": 0,
+     "rating": {
+      "mean": 1364.4,
+      "median": 1340.0,
+      "p25": 1200.0,
+      "p75": 1522.0,
+      "min": 1000,
+      "max": 1986
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      28,
+      22,
+      14
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.7,
+      32.9,
+      25.9,
+      16.5
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u13",
+     "gender": "f",
+     "participants": 28,
+     "rated": 28,
+     "unrated": 0,
+     "rating": {
+      "mean": 1309.3,
+      "median": 1338.5,
+      "p25": 1191.8,
+      "p75": 1415.5,
+      "min": 1000,
+      "max": 1637
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      13,
+      6,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      25.0,
+      46.4,
+      21.4,
+      7.1
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "all",
+     "participants": 89,
+     "rated": 89,
+     "unrated": 0,
+     "rating": {
+      "mean": 1405.1,
+      "median": 1414.0,
+      "p25": 1250.0,
+      "p75": 1571.0,
+      "min": 1000,
+      "max": 1906
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      25,
+      28,
+      20
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      18.0,
+      28.1,
+      31.5,
+      22.5
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "m",
+     "participants": 70,
+     "rated": 70,
+     "unrated": 0,
+     "rating": {
+      "mean": 1389.5,
+      "median": 1400.0,
+      "p25": 1228.5,
+      "p75": 1562.2,
+      "min": 1000,
+      "max": 1906
+     },
+     "bandCounts": [
+      0,
+      0,
+      15,
+      20,
+      19,
+      16
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      21.4,
+      28.6,
+      27.1,
+      22.9
+     ]
+    },
+    {
+     "year": 2023,
+     "category": "u15",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1462.6,
+      "median": 1466.0,
+      "p25": 1393.5,
+      "p75": 1579.5,
+      "min": 1000,
+      "max": 1690
+     },
+     "bandCounts": [
+      0,
+      0,
+      1,
+      5,
+      9,
+      4
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      5.3,
+      26.3,
+      47.4,
+      21.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "all",
+     "participants": 332,
+     "rated": 332,
+     "unrated": 0,
+     "rating": {
+      "mean": 1312.0,
+      "median": 1287.0,
+      "p25": 1144.0,
+      "p75": 1477.8,
+      "min": 1000,
+      "max": 1869
+     },
+     "bandCounts": [
+      0,
+      0,
+      114,
+      107,
+      71,
+      40
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.3,
+      32.2,
+      21.4,
+      12.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "m",
+     "participants": 252,
+     "rated": 252,
+     "unrated": 0,
+     "rating": {
+      "mean": 1323.3,
+      "median": 1298.5,
+      "p25": 1142.5,
+      "p75": 1496.2,
+      "min": 1000,
+      "max": 1869
+     },
+     "bandCounts": [
+      0,
+      0,
+      87,
+      75,
+      54,
+      36
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.5,
+      29.8,
+      21.4,
+      14.3
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "all",
+     "gender": "f",
+     "participants": 80,
+     "rated": 80,
+     "unrated": 0,
+     "rating": {
+      "mean": 1276.4,
+      "median": 1263.5,
+      "p25": 1161.0,
+      "p75": 1410.8,
+      "min": 1000,
+      "max": 1744
+     },
+     "bandCounts": [
+      0,
+      0,
+      27,
+      32,
+      17,
+      4
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.8,
+      40.0,
+      21.2,
+      5.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "all",
+     "participants": 76,
+     "rated": 76,
+     "unrated": 0,
+     "rating": {
+      "mean": 1172.2,
+      "median": 1146.5,
+      "p25": 1025.5,
+      "p75": 1250.0,
+      "min": 1000,
+      "max": 1651
+     },
+     "bandCounts": [
+      0,
+      0,
+      50,
+      15,
+      10,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      65.8,
+      19.7,
+      13.2,
+      1.3
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "m",
+     "participants": 57,
+     "rated": 57,
+     "unrated": 0,
+     "rating": {
+      "mean": 1182.3,
+      "median": 1154.0,
+      "p25": 1034.0,
+      "p75": 1278.0,
+      "min": 1000,
+      "max": 1651
+     },
+     "bandCounts": [
+      0,
+      0,
+      34,
+      14,
+      8,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      59.6,
+      24.6,
+      14.0,
+      1.8
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u9",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1141.9,
+      "median": 1106.0,
+      "p25": 1030.0,
+      "p75": 1181.5,
+      "min": 1000,
+      "max": 1541
+     },
+     "bandCounts": [
+      0,
+      0,
+      16,
+      1,
+      2,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      84.2,
+      5.3,
+      10.5,
+      0.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "all",
+     "participants": 101,
+     "rated": 101,
+     "unrated": 0,
+     "rating": {
+      "mean": 1305.7,
+      "median": 1298.0,
+      "p25": 1147.0,
+      "p75": 1451.0,
+      "min": 1000,
+      "max": 1828
+     },
+     "bandCounts": [
+      0,
+      0,
+      31,
+      40,
+      22,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      30.7,
+      39.6,
+      21.8,
+      7.9
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "m",
+     "participants": 79,
+     "rated": 79,
+     "unrated": 0,
+     "rating": {
+      "mean": 1309.0,
+      "median": 1299.0,
+      "p25": 1127.0,
+      "p75": 1459.5,
+      "min": 1000,
+      "max": 1828
+     },
+     "bandCounts": [
+      0,
+      0,
+      27,
+      27,
+      17,
+      8
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.2,
+      34.2,
+      21.5,
+      10.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u11",
+     "gender": "f",
+     "participants": 22,
+     "rated": 22,
+     "unrated": 0,
+     "rating": {
+      "mean": 1294.1,
+      "median": 1275.0,
+      "p25": 1213.0,
+      "p75": 1346.5,
+      "min": 1000,
+      "max": 1587
+     },
+     "bandCounts": [
+      0,
+      0,
+      4,
+      13,
+      5,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      18.2,
+      59.1,
+      22.7,
+      0.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "all",
+     "participants": 92,
+     "rated": 92,
+     "unrated": 0,
+     "rating": {
+      "mean": 1358.2,
+      "median": 1334.0,
+      "p25": 1193.8,
+      "p75": 1531.0,
+      "min": 1000,
+      "max": 1821
+     },
+     "bandCounts": [
+      0,
+      0,
+      25,
+      33,
+      17,
+      17
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      27.2,
+      35.9,
+      18.5,
+      18.5
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "m",
+     "participants": 68,
+     "rated": 68,
+     "unrated": 0,
+     "rating": {
+      "mean": 1376.5,
+      "median": 1349.5,
+      "p25": 1183.0,
+      "p75": 1566.8,
+      "min": 1000,
+      "max": 1821
+     },
+     "bandCounts": [
+      0,
+      0,
+      20,
+      21,
+      12,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      29.4,
+      30.9,
+      17.6,
+      22.1
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u13",
+     "gender": "f",
+     "participants": 24,
+     "rated": 24,
+     "unrated": 0,
+     "rating": {
+      "mean": 1306.3,
+      "median": 1285.0,
+      "p25": 1216.8,
+      "p75": 1426.8,
+      "min": 1000,
+      "max": 1698
+     },
+     "bandCounts": [
+      0,
+      0,
+      5,
+      12,
+      5,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      20.8,
+      50.0,
+      20.8,
+      8.3
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "all",
+     "participants": 63,
+     "rated": 63,
+     "unrated": 0,
+     "rating": {
+      "mean": 1423.3,
+      "median": 1457.0,
+      "p25": 1253.0,
+      "p75": 1552.0,
+      "min": 1000,
+      "max": 1869
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      19,
+      22,
+      14
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      12.7,
+      30.2,
+      34.9,
+      22.2
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "m",
+     "participants": 48,
+     "rated": 48,
+     "unrated": 0,
+     "rating": {
+      "mean": 1439.0,
+      "median": 1472.5,
+      "p25": 1253.0,
+      "p75": 1575.5,
+      "min": 1028,
+      "max": 1869
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      13,
+      17,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      12.5,
+      27.1,
+      35.4,
+      25.0
+     ]
+    },
+    {
+     "year": 2024,
+     "category": "u15",
+     "gender": "f",
+     "participants": 15,
+     "rated": 15,
+     "unrated": 0,
+     "rating": {
+      "mean": 1372.8,
+      "median": 1344.0,
+      "p25": 1264.0,
+      "p75": 1521.0,
+      "min": 1000,
+      "max": 1744
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      6,
+      5,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      13.3,
+      40.0,
+      33.3,
+      13.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "all",
+     "participants": 292,
+     "rated": 292,
+     "unrated": 0,
+     "rating": {
+      "mean": 1335.1,
+      "median": 1313.0,
+      "p25": 1146.8,
+      "p75": 1493.0,
+      "min": 1000,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      96,
+      92,
+      63,
+      41
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      32.9,
+      31.5,
+      21.6,
+      14.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "m",
+     "participants": 218,
+     "rated": 218,
+     "unrated": 0,
+     "rating": {
+      "mean": 1348.8,
+      "median": 1313.5,
+      "p25": 1164.2,
+      "p75": 1504.5,
+      "min": 1000,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      67,
+      69,
+      46,
+      36
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      30.7,
+      31.7,
+      21.1,
+      16.5
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "all",
+     "gender": "f",
+     "participants": 74,
+     "rated": 74,
+     "unrated": 0,
+     "rating": {
+      "mean": 1294.6,
+      "median": 1313.0,
+      "p25": 1125.2,
+      "p75": 1452.2,
+      "min": 1000,
+      "max": 1692
+     },
+     "bandCounts": [
+      0,
+      0,
+      29,
+      23,
+      17,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      39.2,
+      31.1,
+      23.0,
+      6.8
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "all",
+     "participants": 44,
+     "rated": 44,
+     "unrated": 0,
+     "rating": {
+      "mean": 1116.4,
+      "median": 1054.5,
+      "p25": 1000.0,
+      "p75": 1172.8,
+      "min": 1000,
+      "max": 1704
+     },
+     "bandCounts": [
+      0,
+      0,
+      34,
+      9,
+      0,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      77.3,
+      20.5,
+      0.0,
+      2.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "m",
+     "participants": 29,
+     "rated": 29,
+     "unrated": 0,
+     "rating": {
+      "mean": 1132.6,
+      "median": 1099.0,
+      "p25": 1000.0,
+      "p75": 1223.0,
+      "min": 1000,
+      "max": 1704
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      7,
+      0,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      72.4,
+      24.1,
+      0.0,
+      3.4
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u9",
+     "gender": "f",
+     "participants": 15,
+     "rated": 15,
+     "unrated": 0,
+     "rating": {
+      "mean": 1085.1,
+      "median": 1044.0,
+      "p25": 1000.0,
+      "p75": 1120.0,
+      "min": 1000,
+      "max": 1388
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      2,
+      0,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      86.7,
+      13.3,
+      0.0,
+      0.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "all",
+     "participants": 100,
+     "rated": 100,
+     "unrated": 0,
+     "rating": {
+      "mean": 1303.3,
+      "median": 1275.0,
+      "p25": 1148.5,
+      "p75": 1448.2,
+      "min": 1000,
+      "max": 1867
+     },
+     "bandCounts": [
+      0,
+      0,
+      35,
+      36,
+      18,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      35.0,
+      36.0,
+      18.0,
+      11.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "m",
+     "participants": 81,
+     "rated": 81,
+     "unrated": 0,
+     "rating": {
+      "mean": 1317.6,
+      "median": 1282.0,
+      "p25": 1164.0,
+      "p75": 1469.0,
+      "min": 1000,
+      "max": 1867
+     },
+     "bandCounts": [
+      0,
+      0,
+      28,
+      27,
+      15,
+      11
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.6,
+      33.3,
+      18.5,
+      13.6
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u11",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1242.2,
+      "median": 1262.0,
+      "p25": 1051.0,
+      "p75": 1348.0,
+      "min": 1000,
+      "max": 1590
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      9,
+      3,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      36.8,
+      47.4,
+      15.8,
+      0.0
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "all",
+     "participants": 84,
+     "rated": 84,
+     "unrated": 0,
+     "rating": {
+      "mean": 1406.5,
+      "median": 1407.0,
+      "p25": 1282.5,
+      "p75": 1550.0,
+      "min": 1000,
+      "max": 1863
+     },
+     "bandCounts": [
+      0,
+      0,
+      13,
+      29,
+      30,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.5,
+      34.5,
+      35.7,
+      14.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "m",
+     "participants": 63,
+     "rated": 63,
+     "unrated": 0,
+     "rating": {
+      "mean": 1394.4,
+      "median": 1388.0,
+      "p25": 1263.5,
+      "p75": 1541.5,
+      "min": 1000,
+      "max": 1863
+     },
+     "bandCounts": [
+      0,
+      0,
+      11,
+      22,
+      21,
+      9
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      17.5,
+      34.9,
+      33.3,
+      14.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u13",
+     "gender": "f",
+     "participants": 21,
+     "rated": 21,
+     "unrated": 0,
+     "rating": {
+      "mean": 1442.9,
+      "median": 1444.0,
+      "p25": 1365.0,
+      "p75": 1577.0,
+      "min": 1086,
+      "max": 1692
+     },
+     "bandCounts": [
+      0,
+      0,
+      2,
+      7,
+      9,
+      3
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      9.5,
+      33.3,
+      42.9,
+      14.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "all",
+     "participants": 64,
+     "rated": 64,
+     "unrated": 0,
+     "rating": {
+      "mean": 1441.2,
+      "median": 1404.0,
+      "p25": 1239.0,
+      "p75": 1627.2,
+      "min": 1000,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      14,
+      18,
+      15,
+      17
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      21.9,
+      28.1,
+      23.4,
+      26.6
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "m",
+     "participants": 45,
+     "rated": 45,
+     "unrated": 0,
+     "rating": {
+      "mean": 1480.3,
+      "median": 1417.0,
+      "p25": 1294.0,
+      "p75": 1742.0,
+      "min": 1000,
+      "max": 1964
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      13,
+      10,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      15.6,
+      28.9,
+      22.2,
+      33.3
+     ]
+    },
+    {
+     "year": 2025,
+     "category": "u15",
+     "gender": "f",
+     "participants": 19,
+     "rated": 19,
+     "unrated": 0,
+     "rating": {
+      "mean": 1348.7,
+      "median": 1354.0,
+      "p25": 1166.5,
+      "p75": 1489.5,
+      "min": 1125,
+      "max": 1685
+     },
+     "bandCounts": [
+      0,
+      0,
+      7,
+      5,
+      5,
+      2
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      36.8,
+      26.3,
+      26.3,
+      10.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "all",
+     "participants": 412,
+     "rated": 412,
+     "unrated": 0,
+     "rating": {
+      "mean": 1302.0,
+      "median": 1291.5,
+      "p25": 1121.5,
+      "p75": 1450.0,
+      "min": 1000,
+      "max": 1916
+     },
+     "bandCounts": [
+      0,
+      0,
+      143,
+      133,
+      88,
+      48
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.7,
+      32.3,
+      21.4,
+      11.7
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "m",
+     "participants": 305,
+     "rated": 305,
+     "unrated": 0,
+     "rating": {
+      "mean": 1318.1,
+      "median": 1304.0,
+      "p25": 1142.0,
+      "p75": 1480.0,
+      "min": 1000,
+      "max": 1916
+     },
+     "bandCounts": [
+      0,
+      0,
+      101,
+      95,
+      68,
+      41
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.1,
+      31.1,
+      22.3,
+      13.4
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "all",
+     "gender": "f",
+     "participants": 107,
+     "rated": 107,
+     "unrated": 0,
+     "rating": {
+      "mean": 1256.0,
+      "median": 1272.0,
+      "p25": 1022.0,
+      "p75": 1402.5,
+      "min": 1000,
+      "max": 1652
+     },
+     "bandCounts": [
+      0,
+      0,
+      42,
+      38,
+      20,
+      7
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      39.3,
+      35.5,
+      18.7,
+      6.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "all",
+     "participants": 96,
+     "rated": 96,
+     "unrated": 0,
+     "rating": {
+      "mean": 1154.5,
+      "median": 1125.5,
+      "p25": 1000.0,
+      "p75": 1278.8,
+      "min": 1000,
+      "max": 1612
+     },
+     "bandCounts": [
+      0,
+      0,
+      61,
+      27,
+      7,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      63.5,
+      28.1,
+      7.3,
+      1.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "m",
+     "participants": 66,
+     "rated": 66,
+     "unrated": 0,
+     "rating": {
+      "mean": 1166.9,
+      "median": 1135.5,
+      "p25": 1012.0,
+      "p75": 1284.2,
+      "min": 1000,
+      "max": 1612
+     },
+     "bandCounts": [
+      0,
+      0,
+      40,
+      19,
+      6,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      60.6,
+      28.8,
+      9.1,
+      1.5
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u9",
+     "gender": "f",
+     "participants": 30,
+     "rated": 30,
+     "unrated": 0,
+     "rating": {
+      "mean": 1127.2,
+      "median": 1036.5,
+      "p25": 1000.0,
+      "p75": 1255.5,
+      "min": 1000,
+      "max": 1496
+     },
+     "bandCounts": [
+      0,
+      0,
+      21,
+      8,
+      1,
+      0
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      70.0,
+      26.7,
+      3.3,
+      0.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "all",
+     "participants": 139,
+     "rated": 139,
+     "unrated": 0,
+     "rating": {
+      "mean": 1295.1,
+      "median": 1284.0,
+      "p25": 1159.0,
+      "p75": 1428.5,
+      "min": 1000,
+      "max": 1856
+     },
+     "bandCounts": [
+      0,
+      0,
+      48,
+      49,
+      28,
+      14
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      34.5,
+      35.3,
+      20.1,
+      10.1
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "m",
+     "participants": 109,
+     "rated": 109,
+     "unrated": 0,
+     "rating": {
+      "mean": 1312.3,
+      "median": 1305.0,
+      "p25": 1172.0,
+      "p75": 1455.0,
+      "min": 1000,
+      "max": 1856
+     },
+     "bandCounts": [
+      0,
+      0,
+      36,
+      35,
+      25,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      33.0,
+      32.1,
+      22.9,
+      11.9
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u11",
+     "gender": "f",
+     "participants": 30,
+     "rated": 30,
+     "unrated": 0,
+     "rating": {
+      "mean": 1232.7,
+      "median": 1251.0,
+      "p25": 1120.5,
+      "p75": 1344.2,
+      "min": 1000,
+      "max": 1614
+     },
+     "bandCounts": [
+      0,
+      0,
+      12,
+      14,
+      3,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      40.0,
+      46.7,
+      10.0,
+      3.3
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "all",
+     "participants": 102,
+     "rated": 102,
+     "unrated": 0,
+     "rating": {
+      "mean": 1337.3,
+      "median": 1339.5,
+      "p25": 1195.8,
+      "p75": 1488.2,
+      "min": 1000,
+      "max": 1899
+     },
+     "bandCounts": [
+      0,
+      0,
+      26,
+      35,
+      28,
+      13
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      25.5,
+      34.3,
+      27.5,
+      12.7
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "m",
+     "participants": 77,
+     "rated": 77,
+     "unrated": 0,
+     "rating": {
+      "mean": 1348.1,
+      "median": 1323.0,
+      "p25": 1193.0,
+      "p75": 1542.0,
+      "min": 1000,
+      "max": 1899
+     },
+     "bandCounts": [
+      0,
+      0,
+      20,
+      25,
+      20,
+      12
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      26.0,
+      32.5,
+      26.0,
+      15.6
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u13",
+     "gender": "f",
+     "participants": 25,
+     "rated": 25,
+     "unrated": 0,
+     "rating": {
+      "mean": 1304.2,
+      "median": 1357.0,
+      "p25": 1205.0,
+      "p75": 1450.0,
+      "min": 1000,
+      "max": 1607
+     },
+     "bandCounts": [
+      0,
+      0,
+      6,
+      10,
+      8,
+      1
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      24.0,
+      40.0,
+      32.0,
+      4.0
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "all",
+     "participants": 75,
+     "rated": 75,
+     "unrated": 0,
+     "rating": {
+      "mean": 1455.4,
+      "median": 1441.0,
+      "p25": 1310.5,
+      "p75": 1610.0,
+      "min": 1000,
+      "max": 1916
+     },
+     "bandCounts": [
+      0,
+      0,
+      8,
+      22,
+      25,
+      20
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      10.7,
+      29.3,
+      33.3,
+      26.7
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "m",
+     "participants": 53,
+     "rated": 53,
+     "unrated": 0,
+     "rating": {
+      "mean": 1474.8,
+      "median": 1441.0,
+      "p25": 1338.0,
+      "p75": 1641.0,
+      "min": 1000,
+      "max": 1916
+     },
+     "bandCounts": [
+      0,
+      0,
+      5,
+      16,
+      17,
+      15
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      9.4,
+      30.2,
+      32.1,
+      28.3
+     ]
+    },
+    {
+     "year": 2026,
+     "category": "u15",
+     "gender": "f",
+     "participants": 22,
+     "rated": 22,
+     "unrated": 0,
+     "rating": {
+      "mean": 1408.7,
+      "median": 1439.0,
+      "p25": 1296.2,
+      "p75": 1573.0,
+      "min": 1000,
+      "max": 1652
+     },
+     "bandCounts": [
+      0,
+      0,
+      3,
+      6,
+      8,
+      5
+     ],
+     "bands": [
+      0.0,
+      0.0,
+      13.6,
+      27.3,
+      36.4,
+      22.7
+     ]
+    }
+   ],
+   "charts": {
+    "participants": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        167,
+        274,
+        375,
+        373,
+        352,
+        445,
+        332,
+        292,
+        412
+       ],
+       "u9": [
+        67,
+        74,
+        88,
+        69,
+        59,
+        97,
+        76,
+        44,
+        96
+       ],
+       "u11": [
+        53,
+        92,
+        131,
+        128,
+        125,
+        146,
+        101,
+        100,
+        139
+       ],
+       "u13": [
+        47,
+        67,
+        95,
+        118,
+        119,
+        113,
+        92,
+        84,
+        102
+       ],
+       "u15": [
+        0,
+        41,
+        61,
+        58,
+        49,
+        89,
+        63,
+        64,
+        75
+       ]
+      },
+      "m": {
+       "all": [
+        130,
+        203,
+        277,
+        281,
+        265,
+        347,
+        252,
+        218,
+        305
+       ],
+       "u9": [
+        49,
+        50,
+        67,
+        50,
+        44,
+        77,
+        57,
+        29,
+        66
+       ],
+       "u11": [
+        40,
+        70,
+        91,
+        96,
+        91,
+        115,
+        79,
+        81,
+        109
+       ],
+       "u13": [
+        41,
+        51,
+        76,
+        89,
+        88,
+        85,
+        68,
+        63,
+        77
+       ],
+       "u15": [
+        0,
+        32,
+        43,
+        46,
+        42,
+        70,
+        48,
+        45,
+        53
+       ]
+      },
+      "f": {
+       "all": [
+        37,
+        71,
+        98,
+        92,
+        87,
+        98,
+        80,
+        74,
+        107
+       ],
+       "u9": [
+        18,
+        24,
+        21,
+        19,
+        15,
+        20,
+        19,
+        15,
+        30
+       ],
+       "u11": [
+        13,
+        22,
+        40,
+        32,
+        34,
+        31,
+        22,
+        19,
+        30
+       ],
+       "u13": [
+        6,
+        16,
+        19,
+        29,
+        31,
+        28,
+        24,
+        21,
+        25
+       ],
+       "u15": [
+        0,
+        9,
+        18,
+        12,
+        7,
+        19,
+        15,
+        19,
+        22
+       ]
+      }
+     }
+    },
+    "ratingMedian": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1000.0,
+        1066.0,
+        1201.0,
+        1232.0,
+        1215.0,
+        1287.0,
+        1287.0,
+        1313.0,
+        1291.5
+       ],
+       "u9": [
+        1000.0,
+        1035.0,
+        1104.5,
+        1068.0,
+        1060.0,
+        1153.0,
+        1146.5,
+        1054.5,
+        1125.5
+       ],
+       "u11": [
+        1031.0,
+        1027.0,
+        1190.0,
+        1197.5,
+        1206.0,
+        1257.5,
+        1298.0,
+        1275.0,
+        1284.0
+       ],
+       "u13": [
+        1033.0,
+        1067.0,
+        1264.0,
+        1298.0,
+        1310.0,
+        1339.0,
+        1334.0,
+        1407.0,
+        1339.5
+       ],
+       "u15": [
+        null,
+        1346.0,
+        1364.0,
+        1442.5,
+        1300.0,
+        1414.0,
+        1457.0,
+        1404.0,
+        1441.0
+       ]
+      },
+      "m": {
+       "all": [
+        1000.0,
+        1057.0,
+        1200.0,
+        1232.0,
+        1218.0,
+        1282.0,
+        1298.5,
+        1313.5,
+        1304.0
+       ],
+       "u9": [
+        1000.0,
+        1022.0,
+        1073.0,
+        1072.0,
+        1083.5,
+        1151.0,
+        1154.0,
+        1099.0,
+        1135.5
+       ],
+       "u11": [
+        1013.5,
+        1000.0,
+        1190.0,
+        1206.0,
+        1197.0,
+        1256.0,
+        1299.0,
+        1282.0,
+        1305.0
+       ],
+       "u13": [
+        1020.0,
+        1067.0,
+        1268.5,
+        1281.0,
+        1318.5,
+        1340.0,
+        1349.5,
+        1388.0,
+        1323.0
+       ],
+       "u15": [
+        null,
+        1361.0,
+        1352.0,
+        1458.5,
+        1313.5,
+        1400.0,
+        1472.5,
+        1417.0,
+        1441.0
+       ]
+      },
+      "f": {
+       "all": [
+        1003.0,
+        1076.0,
+        1217.5,
+        1236.5,
+        1207.0,
+        1338.5,
+        1263.5,
+        1313.0,
+        1272.0
+       ],
+       "u9": [
+        1000.0,
+        1062.5,
+        1133.0,
+        1029.0,
+        1056.0,
+        1172.5,
+        1106.0,
+        1044.0,
+        1036.5
+       ],
+       "u11": [
+        1073.0,
+        1096.5,
+        1193.5,
+        1121.0,
+        1229.5,
+        1268.0,
+        1275.0,
+        1262.0,
+        1251.0
+       ],
+       "u13": [
+        1036.5,
+        1124.0,
+        1242.0,
+        1318.0,
+        1306.0,
+        1338.5,
+        1285.0,
+        1444.0,
+        1357.0
+       ],
+       "u15": [
+        null,
+        1230.0,
+        1376.5,
+        1389.5,
+        1295.0,
+        1466.0,
+        1344.0,
+        1354.0,
+        1439.0
+       ]
+      }
+     }
+    },
+    "ratingMean": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1090.4,
+        1157.6,
+        1251.1,
+        1265.6,
+        1250.0,
+        1297.7,
+        1312.0,
+        1335.1,
+        1302.0
+       ],
+       "u9": [
+        1039.1,
+        1088.0,
+        1137.1,
+        1103.9,
+        1134.8,
+        1187.6,
+        1172.2,
+        1116.4,
+        1154.5
+       ],
+       "u11": [
+        1108.1,
+        1120.1,
+        1232.6,
+        1215.8,
+        1225.6,
+        1264.4,
+        1305.7,
+        1303.3,
+        1295.1
+       ],
+       "u13": [
+        1143.7,
+        1178.3,
+        1297.3,
+        1318.2,
+        1303.1,
+        1350.7,
+        1358.2,
+        1406.5,
+        1337.3
+       ],
+       "u15": [
+        null,
+        1333.9,
+        1383.1,
+        1461.3,
+        1321.9,
+        1405.1,
+        1423.3,
+        1441.2,
+        1455.4
+       ]
+      },
+      "m": {
+       "all": [
+        1093.8,
+        1157.4,
+        1250.0,
+        1275.3,
+        1257.3,
+        1298.7,
+        1323.3,
+        1348.8,
+        1318.1
+       ],
+       "u9": [
+        1044.4,
+        1077.8,
+        1133.6,
+        1109.9,
+        1154.6,
+        1184.1,
+        1182.3,
+        1132.6,
+        1166.9
+       ],
+       "u11": [
+        1099.2,
+        1108.8,
+        1224.6,
+        1228.9,
+        1232.5,
+        1271.7,
+        1309.0,
+        1317.6,
+        1312.3
+       ],
+       "u13": [
+        1147.4,
+        1185.1,
+        1305.2,
+        1310.6,
+        1304.3,
+        1364.4,
+        1376.5,
+        1394.4,
+        1348.1
+       ],
+       "u15": [
+        null,
+        1344.0,
+        1387.3,
+        1483.5,
+        1320.3,
+        1389.5,
+        1439.0,
+        1480.3,
+        1474.8
+       ]
+      },
+      "f": {
+       "all": [
+        1078.7,
+        1158.3,
+        1254.1,
+        1236.2,
+        1227.7,
+        1294.2,
+        1276.4,
+        1294.6,
+        1256.0
+       ],
+       "u9": [
+        1024.6,
+        1109.3,
+        1148.3,
+        1088.1,
+        1076.7,
+        1201.0,
+        1141.9,
+        1085.1,
+        1127.2
+       ],
+       "u11": [
+        1135.5,
+        1155.8,
+        1250.8,
+        1176.3,
+        1207.3,
+        1237.4,
+        1294.1,
+        1242.2,
+        1232.7
+       ],
+       "u13": [
+        1118.0,
+        1156.8,
+        1265.4,
+        1341.3,
+        1299.8,
+        1309.3,
+        1306.3,
+        1442.9,
+        1304.2
+       ],
+       "u15": [
+        null,
+        1297.8,
+        1372.9,
+        1376.2,
+        1331.3,
+        1462.6,
+        1372.8,
+        1348.7,
+        1408.7
+       ]
+      }
+     }
+    },
+    "ratingP25": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1000.0,
+        1000.0,
+        1054.5,
+        1068.0,
+        1047.0,
+        1115.0,
+        1144.0,
+        1146.8,
+        1121.5
+       ],
+       "u9": [
+        1000.0,
+        1000.0,
+        1001.5,
+        1000.0,
+        1005.0,
+        1000.0,
+        1025.5,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1000.0,
+        1000.0,
+        1040.5,
+        1028.2,
+        1045.0,
+        1093.8,
+        1147.0,
+        1148.5,
+        1159.0
+       ],
+       "u13": [
+        1000.0,
+        1000.0,
+        1114.5,
+        1153.2,
+        1110.0,
+        1200.0,
+        1193.8,
+        1282.5,
+        1195.8
+       ],
+       "u15": [
+        null,
+        1113.0,
+        1177.0,
+        1268.2,
+        1170.0,
+        1250.0,
+        1253.0,
+        1239.0,
+        1310.5
+       ]
+      },
+      "m": {
+       "all": [
+        1000.0,
+        1000.0,
+        1038.0,
+        1069.0,
+        1047.0,
+        1114.5,
+        1142.5,
+        1164.2,
+        1142.0
+       ],
+       "u9": [
+        1000.0,
+        1000.0,
+        1000.0,
+        1000.0,
+        1018.5,
+        1000.0,
+        1034.0,
+        1000.0,
+        1012.0
+       ],
+       "u11": [
+        1000.0,
+        1000.0,
+        1035.5,
+        1025.5,
+        1047.0,
+        1103.5,
+        1127.0,
+        1164.0,
+        1172.0
+       ],
+       "u13": [
+        1000.0,
+        1000.0,
+        1081.8,
+        1126.0,
+        1111.0,
+        1200.0,
+        1183.0,
+        1263.5,
+        1193.0
+       ],
+       "u15": [
+        null,
+        1110.0,
+        1183.5,
+        1268.2,
+        1161.0,
+        1228.5,
+        1253.0,
+        1294.0,
+        1338.0
+       ]
+      },
+      "f": {
+       "all": [
+        1000.0,
+        1000.0,
+        1075.8,
+        1059.0,
+        1033.0,
+        1134.5,
+        1161.0,
+        1125.2,
+        1022.0
+       ],
+       "u9": [
+        1000.0,
+        1000.0,
+        1060.0,
+        1000.0,
+        1000.0,
+        1056.0,
+        1030.0,
+        1000.0,
+        1000.0
+       ],
+       "u11": [
+        1020.0,
+        1006.8,
+        1105.8,
+        1044.8,
+        1007.5,
+        1031.0,
+        1213.0,
+        1051.0,
+        1120.5
+       ],
+       "u13": [
+        1008.2,
+        1000.0,
+        1148.5,
+        1262.0,
+        1106.0,
+        1191.8,
+        1216.8,
+        1365.0,
+        1205.0
+       ],
+       "u15": [
+        null,
+        1113.0,
+        1103.8,
+        1309.8,
+        1233.5,
+        1393.5,
+        1264.0,
+        1166.5,
+        1296.2
+       ]
+      }
+     }
+    },
+    "ratingP75": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        1129.5,
+        1276.2,
+        1391.5,
+        1416.0,
+        1405.5,
+        1436.0,
+        1477.8,
+        1493.0,
+        1450.0
+       ],
+       "u9": [
+        1023.0,
+        1115.8,
+        1226.2,
+        1177.0,
+        1197.5,
+        1335.0,
+        1250.0,
+        1172.8,
+        1278.8
+       ],
+       "u11": [
+        1162.0,
+        1210.0,
+        1396.5,
+        1356.0,
+        1370.0,
+        1386.5,
+        1451.0,
+        1448.2,
+        1428.5
+       ],
+       "u13": [
+        1263.5,
+        1292.0,
+        1480.0,
+        1452.5,
+        1480.5,
+        1513.0,
+        1531.0,
+        1550.0,
+        1488.2
+       ],
+       "u15": [
+        null,
+        1504.0,
+        1517.0,
+        1645.2,
+        1491.0,
+        1571.0,
+        1552.0,
+        1627.2,
+        1610.0
+       ]
+      },
+      "m": {
+       "all": [
+        1137.0,
+        1276.0,
+        1391.0,
+        1436.0,
+        1418.0,
+        1438.5,
+        1496.2,
+        1504.5,
+        1480.0
+       ],
+       "u9": [
+        1062.0,
+        1115.8,
+        1207.5,
+        1174.0,
+        1270.5,
+        1289.0,
+        1278.0,
+        1223.0,
+        1284.2
+       ],
+       "u11": [
+        1124.8,
+        1178.5,
+        1369.0,
+        1384.2,
+        1401.0,
+        1388.0,
+        1459.5,
+        1469.0,
+        1455.0
+       ],
+       "u13": [
+        1255.0,
+        1317.5,
+        1499.5,
+        1455.0,
+        1480.2,
+        1522.0,
+        1566.8,
+        1541.5,
+        1542.0
+       ],
+       "u15": [
+        null,
+        1508.8,
+        1510.0,
+        1665.5,
+        1480.0,
+        1562.2,
+        1575.5,
+        1742.0,
+        1641.0
+       ]
+      },
+      "f": {
+       "all": [
+        1101.0,
+        1274.5,
+        1393.5,
+        1361.2,
+        1341.5,
+        1425.0,
+        1410.8,
+        1452.2,
+        1402.5
+       ],
+       "u9": [
+        1003.0,
+        1131.0,
+        1266.0,
+        1166.0,
+        1129.5,
+        1349.2,
+        1181.5,
+        1120.0,
+        1255.5
+       ],
+       "u11": [
+        1215.0,
+        1311.8,
+        1428.2,
+        1323.0,
+        1311.5,
+        1378.0,
+        1346.5,
+        1348.0,
+        1344.2
+       ],
+       "u13": [
+        1238.0,
+        1230.5,
+        1319.0,
+        1412.0,
+        1476.5,
+        1415.5,
+        1426.8,
+        1577.0,
+        1450.0
+       ],
+       "u15": [
+        null,
+        1504.0,
+        1602.5,
+        1508.0,
+        1433.5,
+        1579.5,
+        1521.0,
+        1489.5,
+        1573.0
+       ]
+      }
+     }
+    },
+    "bands": {
+     "years": [
+      2017,
+      2018,
+      2019,
+      2021,
+      2022,
+      2023,
+      2024,
+      2025,
+      2026
+     ],
+     "series": {
+      "all": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         80.8,
+         13.2,
+         5.4,
+         0.6
+        ],
+        [
+         0.0,
+         0.0,
+         69.3,
+         17.2,
+         9.1,
+         4.4
+        ],
+        [
+         0.0,
+         0.0,
+         49.1,
+         26.7,
+         14.4,
+         9.9
+        ],
+        [
+         0.0,
+         0.0,
+         44.5,
+         28.2,
+         18.2,
+         9.1
+        ],
+        [
+         0.0,
+         0.0,
+         46.9,
+         26.7,
+         19.3,
+         7.1
+        ],
+        [
+         0.0,
+         0.0,
+         34.8,
+         33.7,
+         21.1,
+         10.3
+        ],
+        [
+         0.0,
+         0.0,
+         34.3,
+         32.2,
+         21.4,
+         12.0
+        ],
+        [
+         0.0,
+         0.0,
+         32.9,
+         31.5,
+         21.6,
+         14.0
+        ],
+        [
+         0.0,
+         0.0,
+         34.7,
+         32.3,
+         21.4,
+         11.7
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         91.0,
+         9.0,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         83.8,
+         10.8,
+         5.4,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         71.6,
+         23.9,
+         3.4,
+         1.1
+        ],
+        [
+         0.0,
+         0.0,
+         79.7,
+         17.4,
+         2.9,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         74.6,
+         18.6,
+         5.1,
+         1.7
+        ],
+        [
+         0.0,
+         0.0,
+         56.7,
+         27.8,
+         13.4,
+         2.1
+        ],
+        [
+         0.0,
+         0.0,
+         65.8,
+         19.7,
+         13.2,
+         1.3
+        ],
+        [
+         0.0,
+         0.0,
+         77.3,
+         20.5,
+         0.0,
+         2.3
+        ],
+        [
+         0.0,
+         0.0,
+         63.5,
+         28.1,
+         7.3,
+         1.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         77.4,
+         15.1,
+         7.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         75.0,
+         17.4,
+         7.6,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         51.1,
+         23.7,
+         19.1,
+         6.1
+        ],
+        [
+         0.0,
+         0.0,
+         50.8,
+         31.2,
+         16.4,
+         1.6
+        ],
+        [
+         0.0,
+         0.0,
+         48.0,
+         28.8,
+         19.2,
+         4.0
+        ],
+        [
+         0.0,
+         0.0,
+         38.4,
+         39.0,
+         17.1,
+         5.5
+        ],
+        [
+         0.0,
+         0.0,
+         30.7,
+         39.6,
+         21.8,
+         7.9
+        ],
+        [
+         0.0,
+         0.0,
+         35.0,
+         36.0,
+         18.0,
+         11.0
+        ],
+        [
+         0.0,
+         0.0,
+         34.5,
+         35.3,
+         20.1,
+         10.1
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         70.2,
+         17.0,
+         10.6,
+         2.1
+        ],
+        [
+         0.0,
+         0.0,
+         65.7,
+         19.4,
+         6.0,
+         9.0
+        ],
+        [
+         0.0,
+         0.0,
+         38.9,
+         29.5,
+         15.8,
+         15.8
+        ],
+        [
+         0.0,
+         0.0,
+         31.4,
+         33.1,
+         22.9,
+         12.7
+        ],
+        [
+         0.0,
+         0.0,
+         37.8,
+         24.4,
+         26.9,
+         10.9
+        ],
+        [
+         0.0,
+         0.0,
+         24.8,
+         36.3,
+         24.8,
+         14.2
+        ],
+        [
+         0.0,
+         0.0,
+         27.2,
+         35.9,
+         18.5,
+         18.5
+        ],
+        [
+         0.0,
+         0.0,
+         15.5,
+         34.5,
+         35.7,
+         14.3
+        ],
+        [
+         0.0,
+         0.0,
+         25.5,
+         34.3,
+         27.5,
+         12.7
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         36.6,
+         24.4,
+         24.4,
+         14.6
+        ],
+        [
+         0.0,
+         0.0,
+         27.9,
+         32.8,
+         18.0,
+         21.3
+        ],
+        [
+         0.0,
+         0.0,
+         15.5,
+         24.1,
+         31.0,
+         29.3
+        ],
+        [
+         0.0,
+         0.0,
+         32.7,
+         36.7,
+         18.4,
+         12.2
+        ],
+        [
+         0.0,
+         0.0,
+         18.0,
+         28.1,
+         31.5,
+         22.5
+        ],
+        [
+         0.0,
+         0.0,
+         12.7,
+         30.2,
+         34.9,
+         22.2
+        ],
+        [
+         0.0,
+         0.0,
+         21.9,
+         28.1,
+         23.4,
+         26.6
+        ],
+        [
+         0.0,
+         0.0,
+         10.7,
+         29.3,
+         33.3,
+         26.7
+        ]
+       ]
+      },
+      "m": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         81.5,
+         11.5,
+         6.2,
+         0.8
+        ],
+        [
+         0.0,
+         0.0,
+         69.5,
+         17.2,
+         7.9,
+         5.4
+        ],
+        [
+         0.0,
+         0.0,
+         49.5,
+         26.4,
+         14.1,
+         10.1
+        ],
+        [
+         0.0,
+         0.0,
+         44.8,
+         25.6,
+         18.9,
+         10.7
+        ],
+        [
+         0.0,
+         0.0,
+         46.4,
+         25.3,
+         20.8,
+         7.5
+        ],
+        [
+         0.0,
+         0.0,
+         35.7,
+         32.9,
+         19.9,
+         11.5
+        ],
+        [
+         0.0,
+         0.0,
+         34.5,
+         29.8,
+         21.4,
+         14.3
+        ],
+        [
+         0.0,
+         0.0,
+         30.7,
+         31.7,
+         21.1,
+         16.5
+        ],
+        [
+         0.0,
+         0.0,
+         33.1,
+         31.1,
+         22.3,
+         13.4
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         89.8,
+         10.2,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         86.0,
+         10.0,
+         4.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         73.1,
+         20.9,
+         4.5,
+         1.5
+        ],
+        [
+         0.0,
+         0.0,
+         78.0,
+         18.0,
+         4.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         68.2,
+         22.7,
+         6.8,
+         2.3
+        ],
+        [
+         0.0,
+         0.0,
+         57.1,
+         27.3,
+         13.0,
+         2.6
+        ],
+        [
+         0.0,
+         0.0,
+         59.6,
+         24.6,
+         14.0,
+         1.8
+        ],
+        [
+         0.0,
+         0.0,
+         72.4,
+         24.1,
+         0.0,
+         3.4
+        ],
+        [
+         0.0,
+         0.0,
+         60.6,
+         28.8,
+         9.1,
+         1.5
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         82.5,
+         10.0,
+         7.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         77.1,
+         15.7,
+         7.1,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         50.5,
+         26.4,
+         17.6,
+         5.5
+        ],
+        [
+         0.0,
+         0.0,
+         49.0,
+         30.2,
+         18.8,
+         2.1
+        ],
+        [
+         0.0,
+         0.0,
+         50.5,
+         23.1,
+         20.9,
+         5.5
+        ],
+        [
+         0.0,
+         0.0,
+         38.3,
+         39.1,
+         15.7,
+         7.0
+        ],
+        [
+         0.0,
+         0.0,
+         34.2,
+         34.2,
+         21.5,
+         10.1
+        ],
+        [
+         0.0,
+         0.0,
+         34.6,
+         33.3,
+         18.5,
+         13.6
+        ],
+        [
+         0.0,
+         0.0,
+         33.0,
+         32.1,
+         22.9,
+         11.9
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         70.7,
+         14.6,
+         12.2,
+         2.4
+        ],
+        [
+         0.0,
+         0.0,
+         64.7,
+         19.6,
+         5.9,
+         9.8
+        ],
+        [
+         0.0,
+         0.0,
+         39.5,
+         26.3,
+         15.8,
+         18.4
+        ],
+        [
+         0.0,
+         0.0,
+         37.1,
+         28.1,
+         20.2,
+         14.6
+        ],
+        [
+         0.0,
+         0.0,
+         36.4,
+         25.0,
+         29.5,
+         9.1
+        ],
+        [
+         0.0,
+         0.0,
+         24.7,
+         32.9,
+         25.9,
+         16.5
+        ],
+        [
+         0.0,
+         0.0,
+         29.4,
+         30.9,
+         17.6,
+         22.1
+        ],
+        [
+         0.0,
+         0.0,
+         17.5,
+         34.9,
+         33.3,
+         14.3
+        ],
+        [
+         0.0,
+         0.0,
+         26.0,
+         32.5,
+         26.0,
+         15.6
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         34.4,
+         28.1,
+         18.8,
+         18.8
+        ],
+        [
+         0.0,
+         0.0,
+         27.9,
+         34.9,
+         18.6,
+         18.6
+        ],
+        [
+         0.0,
+         0.0,
+         15.2,
+         19.6,
+         32.6,
+         32.6
+        ],
+        [
+         0.0,
+         0.0,
+         35.7,
+         33.3,
+         16.7,
+         14.3
+        ],
+        [
+         0.0,
+         0.0,
+         21.4,
+         28.6,
+         27.1,
+         22.9
+        ],
+        [
+         0.0,
+         0.0,
+         12.5,
+         27.1,
+         35.4,
+         25.0
+        ],
+        [
+         0.0,
+         0.0,
+         15.6,
+         28.9,
+         22.2,
+         33.3
+        ],
+        [
+         0.0,
+         0.0,
+         9.4,
+         30.2,
+         32.1,
+         28.3
+        ]
+       ]
+      },
+      "f": {
+       "all": [
+        [
+         0.0,
+         0.0,
+         78.4,
+         18.9,
+         2.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         69.0,
+         16.9,
+         12.7,
+         1.4
+        ],
+        [
+         0.0,
+         0.0,
+         48.0,
+         27.6,
+         15.3,
+         9.2
+        ],
+        [
+         0.0,
+         0.0,
+         43.5,
+         35.9,
+         16.3,
+         4.3
+        ],
+        [
+         0.0,
+         0.0,
+         48.3,
+         31.0,
+         14.9,
+         5.7
+        ],
+        [
+         0.0,
+         0.0,
+         31.6,
+         36.7,
+         25.5,
+         6.1
+        ],
+        [
+         0.0,
+         0.0,
+         33.8,
+         40.0,
+         21.2,
+         5.0
+        ],
+        [
+         0.0,
+         0.0,
+         39.2,
+         31.1,
+         23.0,
+         6.8
+        ],
+        [
+         0.0,
+         0.0,
+         39.3,
+         35.5,
+         18.7,
+         6.5
+        ]
+       ],
+       "u9": [
+        [
+         0.0,
+         0.0,
+         94.4,
+         5.6,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         79.2,
+         12.5,
+         8.3,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         66.7,
+         33.3,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         84.2,
+         15.8,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         93.3,
+         6.7,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         55.0,
+         30.0,
+         15.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         84.2,
+         5.3,
+         10.5,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         86.7,
+         13.3,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         70.0,
+         26.7,
+         3.3,
+         0.0
+        ]
+       ],
+       "u11": [
+        [
+         0.0,
+         0.0,
+         61.5,
+         30.8,
+         7.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         68.2,
+         22.7,
+         9.1,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         52.5,
+         17.5,
+         22.5,
+         7.5
+        ],
+        [
+         0.0,
+         0.0,
+         56.2,
+         34.4,
+         9.4,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         41.2,
+         44.1,
+         14.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         38.7,
+         38.7,
+         22.6,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         18.2,
+         59.1,
+         22.7,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         36.8,
+         47.4,
+         15.8,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         40.0,
+         46.7,
+         10.0,
+         3.3
+        ]
+       ],
+       "u13": [
+        [
+         0.0,
+         0.0,
+         66.7,
+         33.3,
+         0.0,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         68.8,
+         18.8,
+         6.2,
+         6.2
+        ],
+        [
+         0.0,
+         0.0,
+         36.8,
+         42.1,
+         15.8,
+         5.3
+        ],
+        [
+         0.0,
+         0.0,
+         13.8,
+         48.3,
+         31.0,
+         6.9
+        ],
+        [
+         0.0,
+         0.0,
+         41.9,
+         22.6,
+         19.4,
+         16.1
+        ],
+        [
+         0.0,
+         0.0,
+         25.0,
+         46.4,
+         21.4,
+         7.1
+        ],
+        [
+         0.0,
+         0.0,
+         20.8,
+         50.0,
+         20.8,
+         8.3
+        ],
+        [
+         0.0,
+         0.0,
+         9.5,
+         33.3,
          42.9,
-         28.6
+         14.3
+        ],
+        [
+         0.0,
+         0.0,
+         24.0,
+         40.0,
+         32.0,
+         4.0
+        ]
+       ],
+       "u15": [
+        [
+         0,
+         0,
+         0,
+         0,
+         0,
+         0
+        ],
+        [
+         0.0,
+         0.0,
+         44.4,
+         11.1,
+         44.4,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         27.8,
+         27.8,
+         16.7,
+         27.8
+        ],
+        [
+         0.0,
+         0.0,
+         16.7,
+         41.7,
+         25.0,
+         16.7
+        ],
+        [
+         0.0,
+         0.0,
+         14.3,
+         57.1,
+         28.6,
+         0.0
+        ],
+        [
+         0.0,
+         0.0,
+         5.3,
+         26.3,
+         47.4,
+         21.1
+        ],
+        [
+         0.0,
+         0.0,
+         13.3,
+         40.0,
+         33.3,
+         13.3
+        ],
+        [
+         0.0,
+         0.0,
+         36.8,
+         26.3,
+         26.3,
+         10.5
+        ],
+        [
+         0.0,
+         0.0,
+         13.6,
+         27.3,
+         36.4,
+         22.7
         ]
        ]
       }

@@ -1,15 +1,20 @@
 #!/usr/bin/env python3
 """Генерирует stats.js для окна статистики серий «Снежная королева» и «Кубок Снегурочки».
 
-Данные берутся со стартовых списков классических турниров ДКР на Chess-Results
-(tnr*.aspx?lan=11&art=0&zeilen=99999). Скрипт использует только стандартную
-библиотеку Python 3 и кэширует скачанные страницы во временной папке.
+Проведённые классические турниры ДКР (2023–2026) берутся из ФШР
+(ratings.ruchess.ru/tournaments/<id>). Для 2027 года ФШР-турниров ещё нет,
+поэтому используется предварительный стартовый список Chess-Results
+(tnr*.aspx?lan=11&art=0&zeilen=99999); он меняется по мере регистрации,
+поэтому статистику 2027 года нужно периодически пересобирать.
+Скрипт использует только стандартную библиотеку Python 3 и кэширует
+скачанные страницы во временной папке.
 
 Запуск:
     python tools/build_stats.py
     python tools/build_stats.py --cache .stats-cache
 """
 import argparse
+import datetime
 import html
 import json
 import math
@@ -21,43 +26,130 @@ import urllib.request
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 
-# TNR классических турниров ДКР по сезонам и возрастным категориям.
-# Категории: u9 / u11 / u13 / u15 — «до 9 / 11 / 13 / 15 лет» (мальчики и девочки вместе).
-MAP = {
+# Проведённые классические турниры ДКР по сезонам: ID турнира ФШР → возрастная
+# категория. Категории: u9 / u11 / u13 / u15 — «до 9 / 11 / 13 / 15 лет»
+# (мальчики и девочки вместе).
+FSHR_MAP = {
     "snowQueen": {
-        2027: [1555025, 1566324, 1566571, 1566561, 1566176, 1566180, 1566998, 1566178],
-        2026: [1323185, 1323187, 1323253, 1323313, 1323323, 1323331, 1324691],
-        2025: [1084277, 1084316, 1084317, 1084319, 1085951, 1087222, 1087228, 1087239],
-        2024: [868303, 868305, 868306, 868307, 868308, 868310, 868311, 868312],
-        2023: [706473, 706477, 706480, 706481, 706486, 706487, 706494],
+        2023: {
+            131232: "u9", 131233: "u11", 131234: "u13", 131235: "u15",
+            131236: "u9", 131237: "u11", 131238: "u13",
+        },
+        2024: {
+            162310: "u15", 162311: "u13", 162312: "u11", 162313: "u9",
+            162314: "u15", 162315: "u13", 162316: "u11", 162317: "u9",
+        },
+        2025: {
+            194975: "u13", 194976: "u13", 194977: "u9", 194978: "u11",
+            194979: "u15", 194980: "u9", 194981: "u11", 194982: "u15",
+        },
+        2026: {
+            230297: "u15", 230298: "u11", 230299: "u13", 230300: "u15",
+            230301: "u11", 230302: "u13", 230303: "u9",
+        },
     },
     "snegurochkaCup": {
-        2027: [1572453],
-        2026: [1316995, 1316998, 1316999, 1317006, 1317007, 1317008, 1317011, 1317014],
-        2025: [1079781, 1079783, 1079784, 1079785, 1079787, 1079788, 1079790, 1079791],
-        2024: [852675, 852676, 852677, 852678, 852679, 852680, 852682, 852683],
+        2024: {
+            163254: "u9", 163256: "u11", 163257: "u13", 163261: "u15",
+            163264: "u15", 163266: "u13", 163267: "u9", 163269: "u11",
+        },
+        2025: {
+            195976: "u9", 195977: "u11", 195978: "u13", 195979: "u15",
+            195980: "u9", 195981: "u11", 195982: "u13", 195983: "u15",
+        },
+        2026: {
+            230864: "u15", 230865: "u9", 230867: "u15", 230873: "u9",
+            230874: "u11", 230875: "u13", 230888: "u11", 230889: "u13",
+        },
+    },
+    "titanCup": {
+        2024: {
+            167612: "u9", 167613: "u11", 167614: "u13", 167615: "u15",
+            167616: "u9", 167617: "u11", 167618: "u13", 167619: "u15",
+        },
+        2025: {
+            200793: "u9", 200794: "u11", 200796: "u13", 200797: "u13",
+            200798: "u15", 200799: "u15", 200800: "u9", 201075: "u11",
+        },
+        2026: {
+            236090: "u9", 236091: "u9", 236092: "u11", 236093: "u11",
+            236095: "u13", 236096: "u13", 236098: "u15", 236099: "u15",
+        },
+    },
+    "kamchatkaCup": {
+        2017: {14949: "u11", 14950: "u11", 14951: "u9", 14952: "u9"},
+        2018: {
+            31254: "u15", 31255: "u15", 31256: "u13", 31259: "u13",
+            31266: "u11", 31268: "u11", 31713: "u9", 31714: "u9",
+        },
+        2019: {
+            53388: "u9", 53450: "u9", 53452: "u11", 53453: "u11",
+            53454: "u13", 53455: "u13", 53456: "u15",
+        },
+        2023: {
+            138375: "u15", 138377: "u13", 138378: "u11", 138437: "u9",
+            138438: "u11", 138439: "u13", 138440: "u15", 138441: "u9",
+        },
+        2026: {
+            237797: "u9", 237798: "u9", 237970: "u15", 237978: "u15",
+            237986: "u13", 237989: "u13", 238000: "u11",
+        },
+    },
+    "mininCup": {
+        2017: {13824: "u9", 13825: "u9", 13829: "u11", 13868: "u13"},
+        2018: {
+            31966: "u9", 31967: "u9", 31999: "u11", 32015: "u11",
+            32017: "u13", 32018: "u13", 32028: "u15",
+        },
+        2019: {
+            54181: "u11", 54182: "u13", 54183: "u15", 54184: "u9",
+            54185: "u11", 54186: "u13", 54187: "u15", 54189: "u9",
+        },
+        2021: {
+            88064: "u9", 88065: "u11", 88066: "u13", 88067: "u15",
+            88069: "u9", 88070: "u11", 88071: "u13", 88072: "u15",
+        },
+        2022: {
+            109522: "u9", 109523: "u11", 109524: "u13", 109525: "u15",
+            109526: "u9", 109527: "u11", 109528: "u13",
+        },
+        2023: {
+            138870: "u9", 138872: "u11", 138873: "u13", 138874: "u15",
+            138875: "u9", 138876: "u11", 138877: "u13", 138878: "u15",
+        },
+        2024: {
+            170071: "u11", 170072: "u13", 170073: "u15", 170074: "u9",
+            170075: "u11", 170076: "u13", 170077: "u15", 172141: "u9",
+        },
+        2025: {
+            203476: "u9", 203477: "u9", 203481: "u11", 203482: "u11",
+            203483: "u13", 203484: "u13", 203485: "u15", 203486: "u15",
+        },
+        2026: {
+            238959: "u9", 238960: "u11", 238961: "u13", 238962: "u15",
+            238963: "u9", 238964: "u11", 238965: "u13", 238966: "u15",
+        },
     },
 }
 
-# TNR-группы, у которых категория не определяется по заголовку страницы:
-# 2026 «Снежная королева» — объединённые группы и отдельные турниры по возрастам.
+# 2027 год ещё не заведён в базе ФШР — предварительные заявленные списки
+# Chess-Results (TNR). Регистрация продолжается, поэтому 2027 год нужно
+# регулярно пересобирать этим же скриптом.
+MAP = {
+    "snowQueen": {
+        2027: [1555025, 1566324, 1566571, 1566561, 1566176, 1566180, 1566998, 1566178],
+    },
+    "snegurochkaCup": {
+        2027: [1575323, 1575325, 1575326, 1575331, 1575332, 1575334, 1575337, 1575346],
+    },
+}
+
+# TNR-группы 2027 года на Chess-Results → возрастная категория.
 BAND_OVERRIDES = {
-    "1323185": "u13", "1323187": "u11", "1323253": "u9", "1323313": "u11",
-    "1323323": "u13", "1323331": "u15", "1324691": "u15",
-    "706473": "u9", "706477": "u9", "706480": "u11", "706481": "u13",
-    "706486": "u11", "706487": "u13", "706494": "u15",
-    "1084277": "u13", "1084316": "u15", "1084317": "u15", "1084319": "u11",
-    "1085951": "u13", "1087222": "u9", "1087228": "u9", "1087239": "u11",
-    "868303": "u9", "868305": "u11", "868306": "u13", "868307": "u15",
-    "868308": "u9", "868310": "u11", "868311": "u13", "868312": "u15",
     "1555025": "u15", "1566324": "u13", "1566571": "u13", "1566561": "u15",
     "1566176": "u11", "1566180": "u9", "1566998": "u9", "1566178": "u11",
-    "1316995": "u9", "1316998": "u11", "1316999": "u13", "1317006": "u15",
-    "1317007": "u9", "1317008": "u11", "1317011": "u13", "1317014": "u15",
-    "1079781": "u9", "1079783": "u11", "1079784": "u13", "1079785": "u15",
-    "1079787": "u9", "1079788": "u11", "1079790": "u13", "1079791": "u15",
-    "852675": "u9", "852676": "u11", "852677": "u13", "852678": "u15",
-    "852679": "u9", "852680": "u11", "852682": "u13", "852683": "u15",
+    "1575323": "u9", "1575325": "u11", "1575326": "u13", "1575331": "u15",
+    "1575332": "u9", "1575334": "u11", "1575337": "u13", "1575346": "u15",
 }
 
 # Для сводного стартового списка 2027 года (Кубок Снегурочки) категория в столбце «Гр».
@@ -80,6 +172,9 @@ GENDERS = [("all", "Все"), ("m", "Мальчики"), ("f", "Девочки")
 SERIES_META = {
     "snowQueen": {"title": "Снежная королева", "place": "Хабаровск"},
     "snegurochkaCup": {"title": "Кубок Снегурочки", "place": "Кострома"},
+    "titanCup": {"title": "Кубок Титанов", "place": "Верхняя Салда"},
+    "kamchatkaCup": {"title": "Кубок Камчатки", "place": "Петропавловск-Камчатский"},
+    "mininCup": {"title": "Кубок Минина и Пожарского", "place": "Нижний Новгород"},
 }
 
 
@@ -121,6 +216,68 @@ def parse_page(raw):
             if cells:
                 rows.append(cells)
     return event_title, headers, rows
+
+
+def fetch_fshr_page(fshr_id, cache_dir):
+    path = os.path.join(cache_dir, "fshr_tournaments", f"{fshr_id}.html")
+    if os.path.exists(path) and os.path.getsize(path) > 1000:
+        return open(path, encoding="utf-8").read()
+    url = f"https://ratings.ruchess.ru/tournaments/{fshr_id}"
+    req = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"})
+    text = ""
+    for attempt in range(5):
+        try:
+            with urllib.request.urlopen(req, timeout=40) as resp:
+                text = resp.read().decode("utf-8", "replace")
+            break
+        except Exception:
+            if attempt == 4:
+                raise
+            time.sleep(2 * (attempt + 1))
+    os.makedirs(os.path.dirname(path), exist_ok=True)
+    with open(path, "w", encoding="utf-8", newline="\n") as fh:
+        fh.write(text)
+    time.sleep(0.2)
+    return text
+
+
+def parse_fshr_page(raw):
+    """Возвращает (название, заголовки, строки) со страницы турнира ratings.ruchess.ru.
+
+    Каждая строка — dict с полями cells (текст ячеек) и national_id (ID ФШР из
+    ссылки /people/<id> в ячейке имени, если есть).
+    """
+    def cell_text(fragment):
+        return " ".join(html.unescape(re.sub("<[^>]+>", " ", fragment)).replace("\u00a0", " ").split())
+
+    h1 = re.search(r"<h1[^>]*>(.*?)</h1>", raw, re.S | re.I)
+    title = cell_text(h1.group(1)) if h1 else ""
+    table = None
+    for m in re.finditer(r"<table[^>]*>(.*?)</table>", raw, re.S | re.I):
+        body = m.group(1)
+        if re.search(r"<td[^>]*>", body, re.I):
+            table = body
+            break
+    headers, rows = [], []
+    if table:
+        trs = re.findall(r"<tr[^>]*>(.*?)</tr>", table, re.S | re.I)
+        for tr in trs:
+            if re.search(r"<th[^>]*>", tr, re.I):
+                headers = [cell_text(c) for c in re.findall(r"<th[^>]*>(.*?)</th>", tr, re.S | re.I)]
+                break
+        for tr in trs:
+            raw_cells = re.findall(r"<td[^>]*>(.*?)</td>", tr, re.S | re.I)
+            if len(raw_cells) < 4:
+                continue
+            cells = [cell_text(c) for c in raw_cells]
+            nid = ""
+            for c in raw_cells:
+                mm = re.search(r"/people/(\d+)", c)
+                if mm:
+                    nid = mm.group(1)
+                    break
+            rows.append({"cells": cells, "national_id": nid})
+    return title, headers, rows
 
 
 def col_index(headers, names):
@@ -210,24 +367,31 @@ def fetch_fshr_sex(national_id, cache_dir):
     sub = os.path.join(cache_dir, "fshr")
     os.makedirs(sub, exist_ok=True)
     path = os.path.join(sub, f"{national_id}.txt")
-    if os.path.exists(path):
+    if os.path.exists(path) and os.path.getsize(path) > 0:
         text = open(path, encoding="utf-8").read()
     else:
         req = urllib.request.Request(
             f"https://ratings.ruchess.ru/people/{national_id}",
             headers={"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64)"},
         )
-        try:
-            with urllib.request.urlopen(req, timeout=40) as resp:
-                raw = resp.read().decode("utf-8", "replace")
-            text = " ".join(html.unescape(re.sub("<[^>]+>", " ", raw)).split())
-            i = text.find("Общая информация")
-            text = text[i:i + 600] if i >= 0 else text[:600]
-        except Exception:
-            text = ""
-        with open(path, "w", encoding="utf-8", newline="\n") as fh:
-            fh.write(text)
-        time.sleep(0.08)
+        text = ""
+        for attempt in range(4):
+            try:
+                with urllib.request.urlopen(req, timeout=40) as resp:
+                    raw = resp.read().decode("utf-8", "replace")
+                text = " ".join(html.unescape(re.sub("<[^>]+>", " ", raw)).split())
+                i = text.find("Общая информация")
+                text = text[i:i + 600] if i >= 0 else text[:600]
+                break
+            except Exception:
+                text = ""
+                if attempt < 3:
+                    time.sleep(1.5 * (attempt + 1))
+        # Пустой ответ не кэшируем, чтобы при следующем запуске повторить запрос.
+        if text.strip():
+            with open(path, "w", encoding="utf-8", newline="\n") as fh:
+                fh.write(text)
+        time.sleep(0.12)
     m = re.search(r"Пол\s*:\s*([МЖ])", text)
     if not m:
         return None
@@ -291,11 +455,66 @@ def stats_for(rows):
 def collect(cache_dir):
     rows_by = {}
     warnings = []
+    tournaments = {}
+    # Проведённые турниры — ФШР.
+    for series, years in FSHR_MAP.items():
+        for year, fshr_ids in years.items():
+            for fshr_id, band in fshr_ids.items():
+                title, headers, rows = parse_fshr_page(fetch_fshr_page(fshr_id, cache_dir))
+                tournaments.setdefault((series, year), []).append({
+                    "year": year,
+                    "band": band,
+                    "title": title,
+                    "id": fshr_id,
+                    "source": "fshr",
+                    "url": f"https://ratings.ruchess.ru/tournaments/{fshr_id}",
+                })
+                norm_headers = [re.sub(r"\s+", "", h).lower() for h in headers]
+                page_gender = title_gender(title)
+                name_i = next((i for i, h in enumerate(norm_headers) if "имя" in h), None)
+                rating_i = next((i for i, h in enumerate(norm_headers) if h.startswith("rнач")), None)
+                if rating_i is None:
+                    rating_i = next((i for i, h in enumerate(norm_headers) if "нач" in h), None)
+                if name_i is None or rating_i is None:
+                    warnings.append(f"FSHR {fshr_id}: не найдены столбцы ({headers})")
+                    continue
+                for row in rows:
+                    cells = row["cells"]
+                    if len(cells) <= max(name_i, rating_i):
+                        warnings.append(f"FSHR {fshr_id}: короткая строка {cells}")
+                        continue
+                    name = cells[name_i]
+                    # Пол определяем по профилю ФШР (в т.ч. в «мальчишеских» группах
+                    # могут играть девочки); при отсутствии профиля — по названию группы
+                    # или отчеству.
+                    sex = fetch_fshr_sex(row["national_id"], cache_dir)
+                    if sex not in ("m", "f"):
+                        if page_gender in ("m", "f"):
+                            sex = page_gender
+                        else:
+                            sex = infer_patronymic_gender(name)
+                    if sex not in ("m", "f"):
+                        warnings.append(f"FSHR {fshr_id}: не удалось определить пол: {name}")
+                    rows_by.setdefault((series, year, band), []).append({
+                        "name": name,
+                        "rating": parse_rating(cells[rating_i]),
+                        "gender": sex if sex in ("m", "f") else None,
+                    })
+    # 2027 — предварительные стартовые списки Chess-Results (в ФШР турниров ещё нет).
     for series, years in MAP.items():
         for year, tnrs in years.items():
             for tnr in tnrs:
                 title, headers, rows = parse_page(fetch_page(tnr, cache_dir))
                 band = BAND_OVERRIDES.get(str(tnr))
+                if band:
+                    tournaments.setdefault((series, year), []).append({
+                        "year": year,
+                        "band": band,
+                        "title": title,
+                        "id": tnr,
+                        "source": "chess-results",
+                        "url": f"https://chess-results.com/tnr{tnr}.aspx?lan=11&art=0&zeilen=99999",
+                    })
                 page_gender = title_gender(title)
                 name_i = col_index(headers, ["Имя"])
                 rating_i = col_index(headers, ["Рейт.Нац."])
@@ -335,24 +554,24 @@ def collect(cache_dir):
                         "rating": parse_rating(row[rating_i]),
                         "gender": row_gender if row_gender in ("m", "f") else None,
                     })
-    return rows_by, warnings
+    return rows_by, warnings, tournaments
 
 
 def build(cache_dir):
-    rows_by, warnings = collect(cache_dir)
+    rows_by, warnings, tournaments = collect(cache_dir)
     if warnings:
         print("Предупреждения:")
         for w in warnings[:20]:
             print("  -", w)
     data = {
-        "meta": {"updated": "2026-12-25"},
+        "meta": {"updated": datetime.date.today().isoformat()},
         "categories": [{"id": i, "label": label} for i, label in CATS],
         "genders": [{"id": i, "label": label} for i, label in GENDERS],
         "bands": [{"id": i, "label": label} for i, label in BANDS],
         "series": {},
     }
-    for key in ["snowQueen", "snegurochkaCup"]:
-        years = sorted(MAP[key])
+    for key in ["snowQueen", "snegurochkaCup", "titanCup", "kamchatkaCup", "mininCup"]:
+        years = sorted(set(FSHR_MAP.get(key, {})) | set(MAP.get(key, {})))
         facts = []
         for year in years:
             cat_rows = {"all": []}
@@ -384,27 +603,67 @@ def build(cache_dir):
             }
 
         if key == "snowQueen":
-            source = "ФШР — проведённые турниры 2023–2026; Chess-Results — планируемый 2027 год (заявленные участники)"
+            source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2023–2026; Chess-Results — планируемый 2027 год (заявленные участники)"
             notes = [
                 "В статистике — классические этапы ДКР «Снежная королева» в Хабаровске за 2023–2027 годы.",
-                "Проведённые турниры 2023–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results.",
+                "Проведённые турниры 2023–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results (обновляется по мере регистрации).",
                 "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
                 "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
                 "В 2023 году группа «ЮД-15» и в 2026 году группа «до 9 лет» были объединёнными; пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по отчеству.",
-                "2027 год — планирующийся турнир: состав участников предварительный.",
+                "2027 год — планирующийся турнир: состав участников предварительный и обновляется по мере регистрации на Chess-Results.",
                 "2022 год не включён: проводился детский фестиваль с другим форматом групп.",
             ]
-        else:
-            source = "ФШР — проведённые турниры 2024–2026; Chess-Results — планируемый 2027 год (заявленные участники)"
+        elif key == "snegurochkaCup":
+            source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2024–2026; Chess-Results — планируемый 2027 год (заявленные участники)"
             notes = [
                 "В статистике — классические этапы ДКР «Кубок Снегурочки» в Костроме за 2024–2027 годы.",
-                "Проведённые турниры 2024–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results.",
+                "Проведённые турниры 2024–2026 — данные ФШР; 2027 год — предварительные заявленные участники с Chess-Results (обновляется по мере регистрации).",
                 "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
                 "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
-                "В 2027 году участники распределены по полу по столбцу «Гр» стартового списка.",
-                "2027 год — планирующийся турнир: состав участников предварительный.",
-                "За 2022–2023 годы классические турниры серии в стартовых списках Chess-Results не найдены, поэтому статистика начинается с 2024 года.",
+                "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+                "2027 год — планирующийся турнир: состав участников предварительный и обновляется по мере регистрации на Chess-Results.",
+                "За 2022–2023 годы классические турниры серии в стартовых списках не найдены, поэтому статистика начинается с 2024 года.",
             ]
+        elif key == "titanCup":
+            source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2024–2026"
+            notes = [
+                "В статистике — классические этапы ДКР «Кубок Титанов» в Верхней Салде за 2024–2026 годы.",
+                "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+                "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
+                "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+                "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+                "2027 год в базе ФШР ещё не опубликован и в статистику серии пока не входит.",
+            ]
+        elif key == "kamchatkaCup":
+            source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2017–2019, 2023 и 2026"
+            notes = [
+                "В статистике — классические этапы ДКР «Кубок Камчатки» в Петропавловске-Камчатском за 2017–2019, 2023 и 2026 годы.",
+                "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+                "Только классические турниры ДКР; рапид, блиц и open-турниры не включены.",
+                "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+                "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+                "В 2017 году проводились только группы до 9 и до 11 лет; в 2019 году группа до 15 лет была объединённой (юноши и девушки).",
+                "За 2024–2025 годы классические турниры серии в базе ФШР не найдены; в 2026 году в базе ФШР нет отдельного турнира девочек до 11 лет.",
+                "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам.",
+            ]
+        else:
+            source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2017–2019 и 2021–2026"
+            notes = [
+                "В статистике — классические этапы ДКР «Кубок Минина и Пожарского» в Нижнем Новгороде за 2017–2019 и 2021–2026 годы.",
+                "Все проведённые турниры — данные ФШР (ratings.ruchess.ru).",
+                "Только классические турниры ДКР; рапид, блиц, open-турниры и чемпионаты ПФО среди взрослых не включены.",
+                "Возрастные группы объединены до 9, 11, 13 и 15 лет; мальчики и девочки считаются вместе в фильтре «Все».",
+                "Пол участников определён по профилям ФШР (ratings.ruchess.ru), при отсутствии профиля — по названию группы или отчеству.",
+                "В 2017 году группа до 7 лет учтена в категории «до 9 лет», группы до 15 лет не было; в 2018 году не было отдельной группы девушек до 15 лет; в 2022 году группа до 15 лет была объединённой (юноши и девушки).",
+                "За 2020 год классические турниры серии в базе ФШР не найдены.",
+                "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам.",
+            ]
+        band_order = {cat_id: i for i, (cat_id, _) in enumerate(CATS)}
+        series_tournaments = [
+            t
+            for y in years
+            for t in sorted(tournaments.get((key, y), []), key=lambda x: (band_order.get(x["band"], 99), str(x["id"])))
+        ]
         data["series"][key] = {
             "id": key,
             "title": SERIES_META[key]["title"],
@@ -413,6 +672,7 @@ def build(cache_dir):
             "notes": notes,
             "years": years,
             "preliminaryYears": [y for y in years if y in PRELIMINARY_YEARS],
+            "tournaments": series_tournaments,
             "facts": facts,
             "charts": {
                 "participants": chart(lambda f: f["participants"]),
@@ -438,10 +698,10 @@ def build(cache_dir):
 def main():
     ap = argparse.ArgumentParser(description=__doc__)
     ap.add_argument("--cache", default=os.path.join(tempfile.gettempdir(), "dkr-map-stats-cache"),
-                    help="папка для кэша скачанных страниц Chess-Results")
+                    help="папка для кэша скачанных страниц ФШР и Chess-Results")
     args = ap.parse_args()
     data = build(args.cache)
-    js = ("// Сгенерировано скриптом tools/build_stats.py из стартовых списков Chess-Results.\n"
+    js = ("// Сгенерировано скриптом tools/build_stats.py: проведённые турниры — ФШР, 2027 — заявки Chess-Results.\n"
           "// Не редактировать вручную.\n"
           "window.DKR_STATS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
     target = os.path.join(ROOT, "stats.js")

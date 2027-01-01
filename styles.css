@@ -94,7 +94,7 @@ h2{font-size:1.32rem;line-height:1.25;letter-spacing:-.025em}
 #clear{min-height:28px;padding:4px;margin-right:-6px}
 #results{overflow-y:auto;scrollbar-width:thin;scrollbar-color:#cddbd3 transparent;scroll-padding-block:10px;overflow-wrap:break-word}
 .month-heading{margin:0;background:#f4f7f4;padding:8px 22px;color:#546a5f;font-size:.875rem;font-weight:700;position:sticky;top:0;z-index:1}
-.event{display:flex;width:100%;align-items:center;text-align:left;gap:17px;padding:17px 22px;border-bottom:1px solid #e9eee9}
+.event{display:flex;width:100%;align-items:center;text-align:left;gap:17px;padding:17px 22px;border-bottom:1px solid #e9eee9;cursor:pointer}
 .event:hover,.event.hot{background:#f0f7f2}
 .event:focus-visible{outline-offset:-3px}
 .day{font-variant-numeric:tabular-nums;display:grid;flex:none;justify-items:center;color:var(--green);min-width:66px;background:var(--soft);border-radius:11px;padding:9px 5px;font-weight:700;line-height:1.3}
@@ -125,6 +125,10 @@ dialog a{color:var(--green);text-decoration:underline;text-underline-offset:3px}
 .footnote{font-size:.875rem;color:var(--muted)}
 .event-mark{display:flex;align-items:center;justify-content:center;flex:none;margin-left:auto;width:1.65rem;height:1.65rem;border-radius:9px;background:var(--soft);color:#55786b}
 .event-mark .icon{width:1rem;height:1rem}
+.event-stats{display:flex;align-items:center;justify-content:center;flex:none;margin-left:auto;width:1.65rem;height:1.65rem;border-radius:9px;background:#e2f1e9;color:var(--green);transition:background .16s,color .16s}
+.event-mark+.event-stats{margin-left:6px}
+.event-stats:hover{background:var(--green);color:#fff}
+.event-stats .icon{width:1rem;height:1rem}
 .detail-links{display:grid;gap:8px;margin-top:18px}
 .detail-links-title{font-size:.85rem;font-weight:700;color:var(--muted)}
 dialog a.detail-link{display:flex;align-items:center;gap:10px;padding:11px 13px;border-radius:12px;background:#f2f7f4;border:1px solid #e1ece5;color:var(--green);font-size:.94rem;font-weight:700;line-height:1.35;text-decoration:none;transition:background .16s,border-color .16s}
@@ -321,4 +325,43 @@ body:has(.stats-dialog[open]){overflow:hidden}
 @media(max-width:365px){
   .stats-head h2{font-size:1.3rem}
   .stats-sub{font-size:.78rem}
+}
+.stats-tournaments{display:grid;gap:8px}
+.stats-tournament-year{border:1px solid #e6efe9;border-radius:10px;background:#fbfdfb;overflow:hidden}
+.stats-tournament-year-head{display:flex;align-items:baseline;gap:10px;padding:9px 12px;margin:0;cursor:pointer;list-style:none;user-select:none}
+.stats-tournament-year-head::-webkit-details-marker{display:none}
+.stats-tournament-year-head::before{content:'▸';flex:none;width:14px;color:var(--green);font-size:.85rem;line-height:1;transition:transform .15s}
+.stats-tournament-year[open] .stats-tournament-year-head::before{content:'▾'}
+.stats-tournament-year-head:hover{background:#f0f7f2}
+.stats-tournament-year-head b{font-size:.95rem;color:var(--green);font-variant-numeric:tabular-nums}
+.stats-tournament-year-head span{font-size:.78rem;color:var(--muted)}
+.stats-tournament-year .stats-tournament-links{padding:2px 8px 9px 12px}
+.stats-tournament-links{list-style:none;margin:0;padding:0;display:grid;gap:5px}
+.stats-tournament-links li{display:grid;grid-template-columns:82px minmax(0,1fr);gap:8px;align-items:start}
+.stats-tournament-band{font-size:.78rem;font-weight:700;color:#3c5a4f;padding-top:6px}
+.stats-tournament-links a{display:flex;justify-content:space-between;align-items:baseline;gap:10px;padding:6px 9px;border-radius:8px;background:#f4f8f5;border:1px solid #e6efe9;color:var(--green);font-size:.84rem;line-height:1.35;transition:background .15s,border-color .15s}
+.stats-tournament-links a:hover{background:#e9f3ed;border-color:#cfe0d6}
+.stats-tournament-links a span{min-width:0;overflow-wrap:anywhere}
+.stats-tournament-links a small{flex:none;color:var(--muted);font-size:.73rem;white-space:nowrap}
+@media(max-width:520px){
+  .stats-tournament-links li{grid-template-columns:1fr;gap:0}
+  .stats-tournament-band{padding-top:4px}
+  .stats-tournament-links a{flex-direction:column;gap:2px}
+}
+/* Страница новостей обновлений */
+.news-page{max-width:860px;margin:0 auto;padding-bottom:40px}
+.news-intro{margin:clamp(22px,3.5vh,40px) 0 22px}
+.news-intro h1{font-size:clamp(1.8rem,3.2vw,2.7rem)}
+.news-intro p{margin-top:8px;color:var(--muted)}
+.news-list{display:grid;gap:16px}
+.news-item{border:1px solid var(--rule);border-radius:18px;background:#fff;padding:20px 22px}
+.news-date{display:inline-block;font-size:.8rem;font-weight:700;color:var(--green);background:var(--soft);padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.news-item h2{font:700 1.25rem/1.3 var(--serif);letter-spacing:-.02em;margin-bottom:9px}
+.news-item ul{margin:0;padding-left:20px;display:grid;gap:7px;color:#2c4a40;font-size:.95rem}
+.news-item p{margin-top:8px;color:#2c4a40}
+.news-back{display:inline-flex;align-items:center;gap:8px;color:var(--green);font-weight:700;margin-top:22px}
+.news-back:hover{text-decoration:underline}
+@media(max-width:520px){
+  .news-item{padding:16px 16px 15px;border-radius:15px}
+  .news-intro h1{font-size:1.75rem}
 }

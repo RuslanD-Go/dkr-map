@@ -133,7 +133,8 @@
       }else if(month&&e.s[0]!==last&&shown.some(t=>t.s[0]!==month)){
         results.append(html('h3','month-heading',e.s[0]===month?'Начинаются в этом месяце':'С прошлого месяца'));last=e.s[0];
       }
-      const b=html('button','event'),same=e.s[0]===e.e[0];
+      const b=html('div','event'),same=e.s[0]===e.e[0];
+      b.setAttribute('role','button');b.setAttribute('tabindex','0');
       const day=html('span','day'+(e.final?' final':'')+(same?'':' two'));
       if(same)day.append(html('span','',e.s[1]+'–'+e.e[1]),html('small','',sm[e.s[0]]));
       else day.append(html('span','',e.s[1]+' '+sm[e.s[0]]),html('span','',e.e[1]+' '+sm[e.e[0]]));
@@ -141,8 +142,19 @@
       name.append(html('span','city',e.city),html('span','event-name',e.title));
       b.setAttribute('aria-label',e.city+', '+when(e)+', '+e.title);
       b.append(day,name);
-      if(eventLinks(e).length){const mark=html('span','event-mark');mark.title='Есть ссылки и положение';mark.setAttribute('aria-hidden','true');mark.innerHTML=icon('link');b.append(mark)}
+      if(eventLinks(e).length){const mark=html('span','event-mark');mark.title='Есть подробная информация о турнире: положение, ссылки и примечания';mark.setAttribute('aria-hidden','true');mark.innerHTML=icon('detail');b.append(mark)}
+      const series=window.DKR_STATS&&e.series&&window.DKR_STATS.series[e.series];
+      if(series){
+        const st=html('a','event-stats');
+        st.href='#stats='+encodeURIComponent(e.series);
+        st.title='Статистика серии «'+series.title+'»: '+series.years[0]+'–'+series.years[series.years.length-1]+' · участники и рейтинги по годам';
+        st.setAttribute('aria-label',st.title);
+        st.innerHTML=icon('chart');
+        st.onclick=ev=>ev.stopPropagation();
+        b.append(st);
+      }
       b.onclick=()=>detail(e);
+      b.onkeydown=ev=>{if(ev.key==='Enter'||ev.key===' '){if(ev.target!==b)return;ev.preventDefault();detail(e)}};
       b.onpointerenter=()=>highlight([e.city]);b.onpointerleave=()=>highlight([]);
       b.onfocus=()=>highlight([e.city]);b.onblur=()=>highlight([]);
       rows.set(e.id,b);results.append(b);
@@ -476,7 +488,7 @@
       '<p>Число на метке показывает, сколько турниров находится рядом. В оранжевой группе есть финал. Нажмите на группу, чтобы увидеть места проведения.</p>'+
       '<p>Для «Подмосковной весны» указан Одинцовский район, для «Шоколадного кубка» — Чувашская Республика. Ромбами отмечены примерные места проведения.</p>'+
       '<p>В карточках этапов собраны ссылки на сайты турниров, положения и другие материалы организаторов, если они уже опубликованы. Значок ссылки в списке показывает, что в карточке турнира есть дополнительные материалы.</p>'+
-      '<p>Для «Снежной королевы» и «Кубка Снегурочки» в карточке этапа открывается статистика серии: участники, рейтинги и возрастные группы по годам.</p>'+
+      '<p>Для «Снежной королевы», «Кубка Снегурочки», «Кубка Титанов», «Кубка Камчатки» и «Кубка Минина и Пожарского» в карточке этапа открывается статистика серии: участники, рейтинги и возрастные группы по годам, а также список турниров по годам со ссылками на ФШР.</p>'+
       '<p>Сайт независимый. Данные не обновляются автоматически. Перед поездкой проверьте положение турнира на <a href="https://ruchess.ru/" target="_blank" rel="noopener noreferrer">сайте ФШР</a> или у организаторов.</p>'+
       '<p class="footnote">Географическая основа — <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
   };
@@ -734,6 +746,20 @@
     const filterLabel=statsCategoryLabel(statsCategory)+(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'');
     const seriesSource=series.source||data.meta.source||'';
     const notes=(series.notes||data.meta.notes||[]).map(n=>'<li>'+esc(n)+'</li>').join('');
+    const tournamentYears=new Map();
+    for(const t of (series.tournaments||[]))if(!tournamentYears.has(t.year))tournamentYears.set(t.year,[]);
+    for(const t of (series.tournaments||[]))tournamentYears.get(t.year).push(t);
+    let tournamentRows='';
+    for(const [year,list] of tournamentYears){
+      const pre=prelim.has(year);
+      tournamentRows+='<details class="stats-tournament-year"><summary class="stats-tournament-year-head"><b>'+year+(pre?'*':'')+'</b><span>'+list.length+' '+(list.length===1?'турнир':'турниров')+(pre?' · предварительные заявки':'')+'</span></summary><ul class="stats-tournament-links">';
+      for(const t of list){
+        const isFshr=t.source==='fshr';
+        tournamentRows+='<li><span class="stats-tournament-band">'+esc(statsCategoryLabel(t.band))+'</span><a href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer"><span>'+esc(t.title)+'</span><small>'+(isFshr?'ФШР':'Chess-Results')+' ↗</small></a></li>';
+      }
+      tournamentRows+='</ul></details>';
+    }
+    const tournamentsCard=tournamentRows?'<div class="stats-card"><div class="stats-card-head"><h3>Турниры по годам</h3><span class="stats-card-note">ссылки на карточки турниров на сайте ФШР'+(prelim.size?'; 2027 — предварительные списки Chess-Results':'')+'</span></div><div class="stats-tournaments">'+tournamentRows+'</div></div>':'';
     statsBody.innerHTML='<div class="stats-controls">'+
       '<div class="stats-control-group"><div class="stats-controls-label">Возрастная группа</div><div class="stats-chips" role="group" aria-label="Возрастная группа">'+chips+'</div></div>'+
       '<div class="stats-control-group"><div class="stats-controls-label">Пол</div><div class="stats-chips" role="group" aria-label="Пол">'+genderChips+'</div></div>'+
@@ -743,6 +769,7 @@
       '<div class="stats-card"><div class="stats-card-head"><h3>Рейтинг по годам</h3><span class="stats-card-note">медиана, среднее и диапазон P25–P75</span></div><div class="chart-box" id="chartRating"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Структура рейтингов</h3><span class="stats-card-note">доля участников по корзинам рейтинга</span></div><div id="chartBands"></div></div>'+
       '<div class="stats-card"><div class="stats-card-head"><h3>Годы и возрастные группы</h3><span class="stats-card-note">участники и медианный рейтинг'+esc(statsGender!=='all'?' · '+statsGenderLabel(statsGender):'')+'</span></div><div id="statsMatrix" class="stats-table"></div></div>'+
+      tournamentsCard+
       '<div class="stats-notes"><p><b>Источник:</b> '+esc(seriesSource)+' · обновлено '+esc(data.meta.updated||'')+'</p><ul>'+notes+'</ul></div>'+
       '<div class="stats-tip" id="statsTip" role="status" hidden></div>';
     statsBody.querySelectorAll('[data-cat]').forEach(b=>{b.onclick=()=>{statsCategory=b.getAttribute('data-cat');renderStats()}});
