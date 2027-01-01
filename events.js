@@ -6,7 +6,7 @@ window.DKR_EVENTS = [
   {"id":53,"city":"Петропавловск-Камчатский","title":"Кубок Камчатки","fest":"","s":[3,19],"e":[3,27],"final":false,"note":"ЕКП2","series":"kamchatkaCup"},
   {"id":54,"city":"Нижний Новгород","title":"Кубок Минина и Пожарского — 2027","fest":"","s":[3,19],"e":[3,29],"final":false,"note":null,"series":"mininCup"},
   {"id":58,"city":"Казань","title":"Мемориал В. П. Яндемирова","fest":"Проходная пешка","s":[3,27],"e":[4,4],"final":false,"note":"ЕКП1","series":"yandemirovCup"},
-  {"id":59,"city":"Воронеж","title":"Имени Петра Великого","fest":"","s":[3,29],"e":[4,5],"final":false,"note":"ЕКП2"},
+  {"id":59,"city":"Воронеж","title":"Имени Петра Великого","fest":"","s":[3,29],"e":[4,5],"final":false,"note":"ЕКП2","series":"peterGreatCup"},
   {"id":61,"city":"Ставрополь","title":"Град Креста","fest":"Проходная пешка","s":[4,3],"e":[4,11],"final":false,"note":"ЕКП1"},
   {"id":64,"city":"Барнаул","title":"XVII Кубок Алтая","fest":"Интеллектуалы Сибири","s":[4,29],"e":[5,6],"final":false,"note":"ЕКП1"},
   {"id":65,"city":"Астрахань","title":"Кубок дельты Волги","fest":"","s":[4,30],"e":[5,6],"final":false,"note":null},
