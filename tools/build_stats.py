@@ -320,6 +320,26 @@ for key, history in HISTORIES.items():
             ids[tid] = "u" + re.search(r"\d+$", label).group()
 
 
+# У этих старых секций совпадают названия в ФШР. Используем обозначения
+# только в подписях к ссылкам, сохраняя исходный расчёт по полу.
+LINK_SECTIONS = {
+    **SECTION_LABELS,
+    # Кубок Камчатки, 2017
+    14951: "Д9", 14952: "М9", 14949: "М11", 14950: "Д11",
+    # Кубок дельты Волги, 2025 и 2026
+    208305: "МД9", 208308: "Д11", 208310: "М11", 208307: "М13",
+    208862: "Д13", 208306: "Ю15", 208309: "Д15",
+    243330: "МД9", 243331: "М11", 243258: "Д13", 243332: "М13",
+    243259: "Д15", 243333: "Ю15",
+}
+
+
+def add_section_labels(tournaments):
+    for tournament in tournaments:
+        if tournament["source"] == "fshr" and tournament["id"] in LINK_SECTIONS:
+            tournament["section"] = LINK_SECTIONS[tournament["id"]]
+
+
 def section_gender(tid, title):
     label = SECTION_LABELS.get(tid)
     if not label:
@@ -883,9 +903,7 @@ def assemble(rows_by, tournaments, keys):
             for y in years
             for t in sorted(tournaments.get((key, y), []), key=lambda x: (band_order.get(x["band"], 99), str(x["id"])))
         ]
-        for tournament in series_tournaments:
-            if tournament["source"] == "fshr" and tournament["id"] in SECTION_LABELS:
-                tournament["section"] = SECTION_LABELS[tournament["id"]]
+        add_section_labels(series_tournaments)
         data["series"][key] = {
             "id": key,
             "title": SERIES_META[key]["title"],

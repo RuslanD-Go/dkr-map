@@ -9864,7 +9864,8 @@ window.DKR_STATS = {
      "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
      "id": 14951,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/14951"
+     "url": "https://ratings.ruchess.ru/tournaments/14951",
+     "section": "Д9"
     },
     {
      "year": 2017,
@@ -9872,7 +9873,8 @@ window.DKR_STATS = {
      "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
      "id": 14952,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/14952"
+     "url": "https://ratings.ruchess.ru/tournaments/14952",
+     "section": "М9"
     },
     {
      "year": 2017,
@@ -9880,7 +9882,8 @@ window.DKR_STATS = {
      "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
      "id": 14949,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/14949"
+     "url": "https://ratings.ruchess.ru/tournaments/14949",
+     "section": "М11"
     },
     {
      "year": 2017,
@@ -9888,7 +9891,8 @@ window.DKR_STATS = {
      "title": "Этап кубка России по классическим шахматам - \"Кубок Камчатки-2017\"",
      "id": 14950,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/14950"
+     "url": "https://ratings.ruchess.ru/tournaments/14950",
+     "section": "Д11"
     },
     {
      "year": 2018,
@@ -39245,7 +39249,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208305,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208305"
+     "url": "https://ratings.ruchess.ru/tournaments/208305",
+     "section": "МД9"
     },
     {
      "year": 2025,
@@ -39253,7 +39258,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208308,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208308"
+     "url": "https://ratings.ruchess.ru/tournaments/208308",
+     "section": "Д11"
     },
     {
      "year": 2025,
@@ -39261,7 +39267,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208310,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208310"
+     "url": "https://ratings.ruchess.ru/tournaments/208310",
+     "section": "М11"
     },
     {
      "year": 2025,
@@ -39269,7 +39276,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208307,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208307"
+     "url": "https://ratings.ruchess.ru/tournaments/208307",
+     "section": "М13"
     },
     {
      "year": 2025,
@@ -39277,7 +39285,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208862,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208862"
+     "url": "https://ratings.ruchess.ru/tournaments/208862",
+     "section": "Д13"
     },
     {
      "year": 2025,
@@ -39285,7 +39294,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208306,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208306"
+     "url": "https://ratings.ruchess.ru/tournaments/208306",
+     "section": "Ю15"
     },
     {
      "year": 2025,
@@ -39293,7 +39303,8 @@ window.DKR_STATS = {
      "title": "Этап Кубка России 2025 года по шахматам \"Кубок дельты Волги\"",
      "id": 208309,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/208309"
+     "url": "https://ratings.ruchess.ru/tournaments/208309",
+     "section": "Д15"
     },
     {
      "year": 2026,
@@ -39301,7 +39312,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243330,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243330"
+     "url": "https://ratings.ruchess.ru/tournaments/243330",
+     "section": "МД9"
     },
     {
      "year": 2026,
@@ -39309,7 +39321,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243331,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243331"
+     "url": "https://ratings.ruchess.ru/tournaments/243331",
+     "section": "М11"
     },
     {
      "year": 2026,
@@ -39325,7 +39338,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243258,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243258"
+     "url": "https://ratings.ruchess.ru/tournaments/243258",
+     "section": "Д13"
     },
     {
      "year": 2026,
@@ -39333,7 +39347,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243332,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243332"
+     "url": "https://ratings.ruchess.ru/tournaments/243332",
+     "section": "М13"
     },
     {
      "year": 2026,
@@ -39341,7 +39356,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243259,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243259"
+     "url": "https://ratings.ruchess.ru/tournaments/243259",
+     "section": "Д15"
     },
     {
      "year": 2026,
@@ -39349,7 +39365,8 @@ window.DKR_STATS = {
      "title": "этап Кубка России 2026 года по шахматам \"Кубок дельты Волги\"",
      "id": 243333,
      "source": "fshr",
-     "url": "https://ratings.ruchess.ru/tournaments/243333"
+     "url": "https://ratings.ruchess.ru/tournaments/243333",
+     "section": "Ю15"
     }
    ],
    "facts": [
