@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
-"""Генерирует stats.js для окна статистики серий «Снежная королева» и «Кубок Снегурочки».
+"""Генерирует stats.js для окон статистики серий ДКР.
 
-Проведённые классические турниры ДКР (2023–2026) берутся из ФШР
+Проведённые классические турниры ДКР берутся из ФШР
 (ratings.ruchess.ru/tournaments/<id>). Для 2027 года ФШР-турниров ещё нет,
 поэтому используется предварительный стартовый список Chess-Results
 (tnr*.aspx?lan=11&art=0&zeilen=99999); он меняется по мере регистрации,
@@ -297,6 +297,37 @@ SERIES_META = {
     "deltaVolgaCup": {"title": "Кубок дельты Волги", "place": "Астрахань"},
 }
 
+# У финалов сезон может отличаться от календарного года проведения.
+# В совместных секциях указываем верхнюю возрастную границу турнира.
+with open(os.path.join(ROOT, "tools", "fshr_series.json"), encoding="utf-8") as fh:
+    HISTORIES = json.load(fh)
+
+SECTION_LABELS = {}
+known_ids = {tid for seasons in FSHR_MAP.values() for ids in seasons.values() for tid in ids}
+for key, history in HISTORIES.items():
+    if key in SERIES_META:
+        raise ValueError(f"Повтор серии {key}")
+    SERIES_META[key] = history
+    FSHR_MAP[key] = {}
+    for season, sections in history["seasons"].items():
+        ids = FSHR_MAP[key][int(season)] = {}
+        for external_id, label in sections.items():
+            tid = int(external_id)
+            if tid in known_ids or not re.fullmatch(r"(?:(?:М|МД)(?:9|11|13)|(?:Ю|ЮД)15|Д(?:9|11|13|15|11–15))", label):
+                raise ValueError(f"Проверьте секцию ФШР {tid} ({label})")
+            known_ids.add(tid)
+            SECTION_LABELS[tid] = label
+            ids[tid] = "u" + re.search(r"\d+$", label).group()
+
+
+def section_gender(tid, title):
+    label = SECTION_LABELS.get(tid)
+    if not label:
+        return title_gender(title)
+    if label.startswith(("МД", "ЮД")):
+        return "mixed"
+    return "f" if label.startswith("Д") else "m"
+
 
 def fetch_page(tnr, cache_dir):
     path = os.path.join(cache_dir, f"{tnr}.html")
@@ -581,6 +612,8 @@ def collect(cache_dir):
         for year, fshr_ids in years.items():
             for fshr_id, band in fshr_ids.items():
                 title, headers, rows = parse_fshr_page(fetch_fshr_page(fshr_id, cache_dir))
+                if not rows or not title or re.search(r"[╨╤�]", title):
+                    raise ValueError(f"ФШР {fshr_id} — проверьте заголовок и таблицу участников")
                 tournaments.setdefault((series, year), []).append({
                     "year": year,
                     "band": band,
@@ -590,14 +623,13 @@ def collect(cache_dir):
                     "url": f"https://ratings.ruchess.ru/tournaments/{fshr_id}",
                 })
                 norm_headers = [re.sub(r"\s+", "", h).lower() for h in headers]
-                page_gender = title_gender(title)
+                page_gender = section_gender(fshr_id, title)
                 name_i = next((i for i, h in enumerate(norm_headers) if "имя" in h), None)
                 rating_i = next((i for i, h in enumerate(norm_headers) if h.startswith("rнач")), None)
                 if rating_i is None:
                     rating_i = next((i for i, h in enumerate(norm_headers) if "нач" in h), None)
                 if name_i is None or rating_i is None:
-                    warnings.append(f"FSHR {fshr_id}: не найдены столбцы ({headers})")
-                    continue
+                    raise ValueError(f"ФШР {fshr_id} — не найдены столбцы ({headers})")
                 for row in rows:
                     cells = row["cells"]
                     if len(cells) <= max(name_i, rating_i):
@@ -683,6 +715,11 @@ def build(cache_dir):
         print("Предупреждения:")
         for w in warnings[:20]:
             print("  -", w)
+    return assemble(rows_by, tournaments, SERIES_META)
+
+
+def assemble(rows_by, tournaments, keys):
+    """Считает одинаковые показатели для страниц ФШР и выгрузки из базы."""
     data = {
         "meta": {"updated": datetime.date.today().isoformat()},
         "categories": [{"id": i, "label": label} for i, label in CATS],
@@ -690,7 +727,7 @@ def build(cache_dir):
         "bands": [{"id": i, "label": label} for i, label in BANDS],
         "series": {},
     }
-    for key in ["snowQueen", "snegurochkaCup", "titanCup", "kamchatkaCup", "mininCup", "yandemirovCup", "peterGreatCup", "gradKrestaCup", "altaiCup", "deltaVolgaCup"]:
+    for key in keys:
         years = sorted(set(FSHR_MAP.get(key, {})) | set(MAP.get(key, {})))
         facts = []
         for year in years:
@@ -821,7 +858,7 @@ def build(cache_dir):
                 "За 2018–2019 годы классические турниры серии в базе ФШР не найдены; в 2020 году в базе шесть групп, в 2017 году группа до 15 лет была объединённой (юноши и девушки).",
                 "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам.",
             ]
-        else:
+        elif key == "deltaVolgaCup":
             source = "ФШР (ratings.ruchess.ru) — проведённые турниры 2025–2026"
             notes = [
                 "В статистике — классические этапы ДКР «Кубок дельты Волги» в Астрахани за 2025–2026 годы.",
@@ -832,12 +869,23 @@ def build(cache_dir):
                 "В 2025–2026 годах группа до 9 лет была объединённой (мальчики и девочки); отдельной группы девочек до 9 лет нет.",
                 "За 2027 год турниры ФШР ещё не опубликованы, поэтому серия показана по завершённым сезонам.",
             ]
+        else:
+            source = "ФШР (ratings.ruchess.ru) · сезоны " + ", ".join(map(str, years))
+            notes = [
+                "Учитываются классические турниры ДКР в группах до 9, 11, 13 и 15 лет. Блиц, быстрые шахматы и открытые турниры исключены.",
+                "Участники посчитаны по стартовым спискам каждого турнира. Для рейтингов используется значение перед началом турнира.",
+                "Пол берётся из профиля ФШР. Если данных нет, используется категория турнира или отчество. Участники с неизвестным полом входят только в общий итог.",
+                *HISTORIES[key].get("notes", []),
+            ]
         band_order = {cat_id: i for i, (cat_id, _) in enumerate(CATS)}
         series_tournaments = [
             t
             for y in years
             for t in sorted(tournaments.get((key, y), []), key=lambda x: (band_order.get(x["band"], 99), str(x["id"])))
         ]
+        for tournament in series_tournaments:
+            if tournament["source"] == "fshr" and tournament["id"] in SECTION_LABELS:
+                tournament["section"] = SECTION_LABELS[tournament["id"]]
         data["series"][key] = {
             "id": key,
             "title": SERIES_META[key]["title"],
@@ -875,6 +923,10 @@ def main():
                     help="папка для кэша скачанных страниц ФШР и Chess-Results")
     args = ap.parse_args()
     data = build(args.cache)
+    save(data)
+
+
+def save(data):
     js = ("// Сгенерировано скриптом tools/build_stats.py: проведённые турниры — ФШР, 2027 — заявки Chess-Results.\n"
           "// Не редактировать вручную.\n"
           "window.DKR_STATS = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")

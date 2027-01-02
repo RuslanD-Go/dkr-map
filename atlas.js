@@ -37,6 +37,7 @@
   let statsSeries=null,statsCategory='all',statsGender='all',statsReturn=null,statsBackRequested=false;
   const rows=new Map();
   const onPhone=()=>matchMedia('(max-width:740px)').matches;
+  const seriesPeriod=series=>series.years.length===1?series.years[0]:series.years[0]+'–'+series.years[series.years.length-1];
   for(let [key,d] of Object.entries({shore:geo.outer,borders:geo.inside,grid:geo.grid,water:geo.water}))id(key).setAttribute('d',d);
   const paths=new Map(Object.entries(geo.group).map(([code,d])=>[code,draw(regionLayer,'path',{d,'fill-rule':'evenodd',class:'region'})]));
   const controls=months.map((text,m)=>{
@@ -147,7 +148,7 @@
       if(series){
         const st=html('a','event-stats');
         st.href='#stats='+encodeURIComponent(e.series);
-        st.title='Статистика серии «'+series.title+'»: '+series.years[0]+'–'+series.years[series.years.length-1]+' · участники и рейтинги по годам';
+        st.title='Статистика серии «'+series.title+'» · '+seriesPeriod(series)+' · участники и рейтинги по годам';
         st.setAttribute('aria-label',st.title);
         st.innerHTML=icon('chart');
         st.onclick=ev=>ev.stopPropagation();
@@ -434,7 +435,7 @@
     const linksHtml=links.length?'<div class="detail-links"><div class="detail-links-title">Информация о турнире</div>'+
       links.map(l=>'<a class="detail-link" href="'+esc(l.url)+'" target="_blank" rel="noopener noreferrer">'+icon('link')+'<span>'+esc(l.title||l.url)+'</span></a>').join('')+'</div>':'';
     const series=window.DKR_STATS&&e.series&&window.DKR_STATS.series[e.series];
-    const statsHtml=series?'<button type="button" class="stats-open" id="seriesStats">'+icon('chart')+'<span><b>Статистика серии</b><small>'+series.years[0]+'–'+series.years[series.years.length-1]+' · участники и рейтинги по годам</small></span></button>':'';
+    const statsHtml=series?'<button type="button" class="stats-open" id="seriesStats">'+icon('chart')+'<span><b>Статистика серии</b><small>'+seriesPeriod(series)+' · участники и рейтинги по годам</small></span></button>':'';
     dialog('<div class="eyebrow">'+(e.final?'Финал':'Этап')+' ДКР 2027</div>'+
       '<h2 id="modalHeading">'+e.title+'</h2><div class="info-line">'+icon('marker')+locationName(e)+'</div>'+
       '<div class="detail-dates"><div><span>Приезд</span><b>'+fullDate(e.s)+'</b></div><div><span>Отъезд</span><b>'+fullDate(e.e)+'</b></div></div>'+
@@ -488,7 +489,7 @@
       '<p>Число на метке показывает, сколько турниров находится рядом. В оранжевой группе есть финал. Нажмите на группу, чтобы увидеть места проведения.</p>'+
       '<p>Для «Подмосковной весны» указан Одинцовский район, для «Шоколадного кубка» — Чувашская Республика. Ромбами отмечены примерные места проведения.</p>'+
       '<p>В карточках этапов собраны ссылки на сайты турниров, положения и другие материалы организаторов, если они уже опубликованы. Значок ссылки в списке показывает, что в карточке турнира есть дополнительные материалы.</p>'+
-      '<p>Для «Снежной королевы», «Кубка Снегурочки», «Кубка Титанов», «Кубка Камчатки», «Кубка Минина и Пожарского», «Мемориала В. П. Яндемирова», «Имени Петра Великого», «Града креста», «Кубка Алтая» и «Кубка дельты Волги» в карточке этапа открывается статистика серии: участники, рейтинги и возрастные группы по годам, а также список турниров по годам со ссылками на ФШР.</p>'+
+      '<p>Значок графика рядом с турниром открывает статистику серии. В ней можно сравнить число участников и рейтинги по годам, выбрать возрастную группу и пол. В разделе «Турниры по годам» собраны ссылки на исходные таблицы. Статистика доступна и из карточки этапа.</p>'+
       '<p>Сайт независимый. Данные не обновляются автоматически. Перед поездкой проверьте положение турнира на <a href="https://ruchess.ru/" target="_blank" rel="noopener noreferrer">сайте ФШР</a> или у организаторов.</p>'+
       '<p class="footnote">Географическая основа — <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener noreferrer">Natural Earth</a>. Координаты населённых пунктов предоставлены <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a> по лицензии <a href="https://creativecommons.org/licenses/by/4.0/" target="_blank" rel="noopener noreferrer">CC BY 4.0</a>. Для отображения данные спроецированы и упрощены.</p>');
   };
@@ -725,7 +726,7 @@
     const series=data.series[statsSeries],prelim=new Set(series.preliminaryYears||[]);
     id('statsTitle').textContent=series.title;
     const lastYear=series.years[series.years.length-1];
-    id('statsSub').textContent=series.place+' · '+series.years[0]+'–'+lastYear+' · только классика'+(prelim.size?' · '+lastYear+' — предварительно':'');
+    id('statsSub').textContent=series.place+' · '+seriesPeriod(series)+' · только классика'+(prelim.size?' · '+lastYear+' — предварительно':'');
     const factMap=statsFactMap(series),cats=data.categories,genders=data.genders||[{id:'all',label:'Все'}];
     const completed=series.years.filter(y=>!prelim.has(y)),curYear=completed[completed.length-1]||lastYear,prevYear=completed[completed.length-2];
     const fkey=(y,c,g)=>y+'|'+c+'|'+g;
@@ -752,10 +753,11 @@
     let tournamentRows='';
     for(const [year,list] of tournamentYears){
       const pre=prelim.has(year);
-      tournamentRows+='<details class="stats-tournament-year"><summary class="stats-tournament-year-head"><b>'+year+(pre?'*':'')+'</b><span>'+list.length+' '+(list.length===1?'турнир':'турниров')+(pre?' · предварительные заявки':'')+'</span></summary><ul class="stats-tournament-links">';
+      tournamentRows+='<details class="stats-tournament-year"><summary class="stats-tournament-year-head"><b>'+year+(pre?'*':'')+'</b><span>'+count(list.length)+(pre?' · предварительные заявки':'')+'</span></summary><ul class="stats-tournament-links">';
       for(const t of list){
         const isFshr=t.source==='fshr';
-        tournamentRows+='<li><span class="stats-tournament-band">'+esc(statsCategoryLabel(t.band))+'</span><a href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer"><span>'+esc(t.title)+'</span><small>'+(isFshr?'ФШР':'Chess-Results')+' ↗</small></a></li>';
+        const caption=t.section&&list.some(u=>u!==t&&u.title===t.title)?t.section+' · '+t.title:t.title;
+        tournamentRows+='<li><span class="stats-tournament-band">'+esc(statsCategoryLabel(t.band))+'</span><a href="'+esc(t.url)+'" target="_blank" rel="noopener noreferrer"><span>'+esc(caption)+'</span><small>'+(isFshr?'ФШР':'Chess-Results')+' ↗</small></a></li>';
       }
       tournamentRows+='</ul></details>';
     }
